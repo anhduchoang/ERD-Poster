@@ -75,7 +75,18 @@ images:
     online: "student laptop studying"
     science: "science class laboratory school"
     assessment: "students exam"
-    policy: "school building"
+    policy: "teachers meeting classroom"
     motivation: "students studying"
     language: "language class"
+  # When no matching photo is free, an open-licensed abstract painting that fits the topic is used,
+  # then the plain crimson card. Photos of buildings are never used.
+  art_queries:
+    mathematics: "abstract painting geometric"
+    science: "abstract painting geometric"
+    technology: "abstract painting geometric lines"
+    reading: "abstract painting letters"
+    literacy: "abstract painting letters"
+    language: "abstract painting letters"
+    early childhood: "abstract painting colourful"
+  default_art_query: "abstract painting"
 

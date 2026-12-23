@@ -145,7 +145,7 @@ def photo_query(p: dict, settings: dict) -> str:
 # A photo must match the search words AND show something about education, and must not be
 # about one of the off-topic subjects below (ships, courts, protests and the like).
 EDU_WORDS = ["classroom", "class", "school", "schoolhouse", "student", "pupil", "teacher", "teaching", "lesson",
-             "lecture", "university", "college", "campus", "library", "book", "reading", "learning", "education",
+             "lecture", "university", "college", "library", "book", "reading", "learning", "education",
              "kindergarten", "preschool", "nursery", "blackboard", "chalkboard", "whiteboard", "homework", "study",
              "studying", "exam", "desk", "notebook", "pencil", "mathematics", "math", "maths", "science lab",
              "laboratory", "seminar", "tutor", "children", "child", "kids", "graduation", "laptop", "computer lab"]
@@ -154,27 +154,93 @@ OFF_TOPIC = ["courtroom", "court", "protest", "demonstration", "rally", "militar
              "campaign", "politic", "funeral", "cemetery", "accident", "fire", "flood", "church service", "nude",
              "beer", "bar", "casino", "parliament", "graffiti", "sign", "poster", "banner", "map", "chart of",
              "diagram", "logo", "screenshot", "document", "letter", "stamp", "coin"]
-_STOP = {"and", "the", "of", "in", "a", "for", "with", "on", "at"}
+# No photos of buildings (Duc's rule): skip anything named as a building or an outside view,
+# unless it clearly shows people or a room inside.
+BUILDING_WORDS = ["building", "hall", "house", "facade", "façade", "exterior", "architecture", "tower", "dormitory",
+                  "residence", "entrance", "gate", "campus", "aerial", "street", "avenue", "road", "plaza", "square",
+                  "castle", "palace", "church", "cathedral", "museum", "station", "bridge", "skyline", "school building",
+                  "schoolhouse", "historic district", "national register", "landmark", "construction"]
+INSIDE_WORDS = ["classroom", "students", "pupils", "teacher", "teaching", "lesson", "interior", "inside", "desk",
+                "blackboard", "chalkboard", "whiteboard", "lecture theatre", "lecture theater", "seminar room"]
+ART_WORDS = ["painting", "abstract", "composition", "oil on canvas", "watercolour", "watercolor", "gouache", "artwork"]
+_STOP = {"and", "the", "of", "in", "a", "for", "with", "on", "at", "abstract", "painting"}
 
 
 def _has(text: str, word: str) -> bool:
     return re.search(r"\b" + re.escape(word) + r"(s|es)?\b", text) is not None
 
 
+def _text(c: dict) -> str:
+    text = " ".join(str(c.get(k) or "") for k in ("title", "text")).lower().replace("_", " ")
+    return re.sub(r"\.(jpe?g|png|gif|tiff?|webp)\b", " ", text)
+
+
+def is_building(c: dict) -> bool:
+    """Judged on the picture's own title (descriptions often mention classrooms inside a building),
+    plus clear outside-view words anywhere in its description or categories."""
+    title = _text({"title": c.get("title")})
+    if any(_has(title, w) for w in BUILDING_WORDS) and not any(_has(title, w) for w in INSIDE_WORDS):
+        return True
+    text = _text(c)
+    return any(w in text for w in ("exterior", "façade", "facade", "category:buildings", "buildings in ", "aerial view"))
+
+
 def relevant(c: dict, query: str) -> bool:
     """Strict check on a photo's own title, tags, description and categories."""
-    text = " ".join(str(c.get(k) or "") for k in ("title", "text")).lower().replace("_", " ")
-    text = re.sub(r"\.(jpe?g|png|gif|tiff?|webp)\b", " ", text)
+    if c.get("art"):
+        return relevant_art(c)
+    text = _text(c)
     words = [w for w in re.findall(r"[a-z]+", query.lower()) if w not in _STOP]
     if words and not any(_has(text, w) for w in words):
         return False
     if not any(_has(text, w) for w in EDU_WORDS):
         return False
+    if is_building(c):
+        return False
     return not any(_has(text, w) for w in OFF_TOPIC)
 
 
-EXTRA_QUERIES = ["classroom", "students learning", "teacher teaching", "school", "students studying",
-                 "library books", "university students", "children school", "lecture hall", "notebook pencil"]
+def relevant_art(c: dict) -> bool:
+    """An abstract painting: named as a painting or abstract work, not a photo of a place."""
+    text = _text(c)
+    if not any(_has(text, w) for w in ART_WORDS):
+        return False
+    if is_building(c) or any(_has(text, w) for w in ["photograph", "photo of", "portrait", "nude", "war", "battle",
+                                                       "crucifixion", "religious", "flag", "poster", "logo"]):
+        return False
+    return not any(_has(text, w) for w in OFF_TOPIC if w not in ("sign", "chart of", "diagram"))
+
+
+def art_query(p: dict, settings: dict) -> str:
+    hay = " ".join([p.get("title", "")] + p.get("keywords", []) + p.get("topics", [])).lower()
+    for key, q in (settings["images"].get("art_queries") or {}).items():
+        if key in hay:
+            return q
+    return settings["images"].get("default_art_query", "abstract painting")
+
+
+def find_art(p: dict, settings: dict) -> list[dict]:
+    """Open-licensed abstract paintings from Wikimedia Commons (same licence and AI checks as photos)."""
+    allowed = settings["images"]["allowed_licenses"]
+    out, seen = [], set()
+    for query in dict.fromkeys([art_query(p, settings), settings["images"].get("default_art_query", "abstract painting")]):
+        try:
+            got = commons_search(query, allowed, 40)
+        except Exception as e:
+            print(f"Painting search failed: {e}")
+            continue
+        for c in got:
+            c.update({"art": True, "query": query})
+            k = photo_key(c)
+            if k & seen or not relevant_art(c):
+                continue
+            seen |= k
+            out.append(c)
+    return out
+
+
+EXTRA_QUERIES = ["classroom", "students learning", "teacher teaching", "pupils classroom", "students studying",
+                 "library books", "university students", "children school", "lecture theatre", "notebook pencil"]
 
 
 def photo_key(c: dict) -> set[str]:
@@ -380,26 +446,33 @@ def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None 
         if cands is None:
             cands = find_photos(p, settings)
         start = photo_index or 0
-        for attempt in (0, 1):
+        for attempt in (0, 1, 2):
             for i in range(start, len(cands)):
                 c = cands[i]
                 if photo_key(c) & avoid:
-                    continue  # another post already uses this photo
+                    continue  # another post already uses this picture
                 if not relevant(c, c.get("query") or photo_query(p, settings)):
-                    continue  # off topic (checked again for candidates found before the strict search)
+                    continue  # off topic or a building (checked again for pictures found earlier)
                 pic = fetch_image(c["url"])
                 if pic is None:
                     continue
-                credit = f"Photo: {c['author']}, {c['license']}, via {c['source']}."
+                what = "Painting" if c.get("art") else "Photo"
+                credit = f"{what}: {c['author']}, {c['license']}, via {c['source']}."
                 render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p),
                        kind="photo", picture=pic, out=out)
                 return {"image": f"images/{name}", "image_kind": "photo", "image_credit": credit,
-                        "image_index": i, "image_source_url": c.get("source_url"),
+                        "image_index": i, "image_source_url": c.get("source_url"), "image_is_art": bool(c.get("art")),
                         "image_keys": sorted(photo_key(c)), "image_candidates": cands}
-            if attempt == 0:  # all used up: search more widely once, then fall back to the plain card
-                start = len(cands)
-                known = set().union(*[photo_key(c) for c in cands]) if cands else set()
-                cands = cands + [c for c in find_photos(p, settings, more=True) if not (photo_key(c) & known)]
+            # all used up: search more widely once, then try abstract paintings, then the plain card
+            start = len(cands)
+            known = set().union(*[photo_key(c) for c in cands]) if cands else set()
+            if attempt == 0:
+                more = find_photos(p, settings, more=True)
+            elif attempt == 1:
+                more = find_art(p, settings)
+            else:
+                break
+            cands = cands + [c for c in more if not (photo_key(c) & known)]
 
     credit = "Educational Research Digest"
     render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p), kind="plain",

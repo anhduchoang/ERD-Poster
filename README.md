@@ -77,9 +77,11 @@ too short or too long, the template writer is used, so a draft is always made. S
 
 1080 × 1350 px, crimson frame (#9E1B32), yellow title (#FFD23F), white text, Be Vietnam Pro (SIL OFL).
 The paper's full title is always printed in the frame: long titles get a smaller font and a
-shorter picture, and nothing is cut off. The picture inside is an open-licensed photo (CC0, public
-domain, CC BY, CC BY-SA) from Wikimedia Commons or Openverse, or a plain crimson card when none is
-found. Snapshots of the paper itself are never used. To keep out AI-generated pictures, the search drops files in
+shorter picture, and nothing is cut off. The picture inside is, in order: an open-licensed photo
+(CC0, public domain, CC BY, CC BY-SA) from Wikimedia Commons or Openverse whose title or tags match
+the paper's topic and show education; an open-licensed abstract painting from Wikimedia Commons that
+fits the topic; or a plain crimson card. Photos of buildings, off-topic subjects and snapshots of the
+paper itself are never used, and no picture is used for two posts. To keep out AI-generated pictures, the search drops files in
 Commons "AI-generated" categories, files whose title, tags or description name AI image tools, and
 Commons files with no camera data uploaded since 2022; Openverse is limited to its Flickr and
 Wikimedia sources. Check every photo before approving; the credit line names author, licence and source.
