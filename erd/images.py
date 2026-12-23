@@ -20,6 +20,8 @@ AI_WORDS = ["ai-generated", "ai generated", "ai-art", "ai art", "midjourney", "d
 
 FALLBACK_BOLD = ["/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf",
                  "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"]
+FALLBACK_SERIF = ["/System/Library/Fonts/Supplemental/Georgia Bold.ttf", "/Library/Fonts/Georgia Bold.ttf",
+                  "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", "DejaVuSerif-Bold.ttf"]
 FALLBACK_REG = ["/System/Library/Fonts/Supplemental/Arial.ttf", "/Library/Fonts/Arial.ttf",
                 "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "DejaVuSans.ttf"]
 
@@ -310,7 +312,8 @@ def fetch_image(url: str) -> Image.Image | None:
 
 # --- the frame ---------------------------------------------------------------------------------
 
-PIC_BOTTOMS = [820, 780, 740, 700, 660, 620, 580, 540]
+PIC_BOTTOMS = [800, 760, 720, 680, 640, 600, 560, 520]
+TITLE_GAP = 108          # space under the picture for the gold quote mark before the title
 
 
 def fit_title(measure, title: str, bold, max_w: int, H: int, meta_count: int):
@@ -320,13 +323,13 @@ def fit_title(measure, title: str, bold, max_w: int, H: int, meta_count: int):
     Returns (lines, size, pic_bottom).
     """
     title = " ".join((title or "").split())
-    bottom_limit = H - 120                      # room left for the credit line
-    meta_h = 14 + 38 * meta_count
+    bottom_limit = H - 110                      # room left for the credit line
+    meta_h = 16 + 38 * meta_count
     for min_size in (40, 26):
         for pic_bottom in PIC_BOTTOMS:
-            for size in range(64, min_size - 1, -2):
+            for size in range(62, min_size - 1, -2):
                 lines = _wrap_m(measure, title, bold(size), max_w)
-                if pic_bottom + 50 + len(lines) * int(size * 1.2) + meta_h <= bottom_limit:
+                if pic_bottom + TITLE_GAP + len(lines) * int(size * 1.18) + meta_h <= bottom_limit:
                     return lines, size, pic_bottom
     return _wrap_m(measure, title, bold(24), max_w), 24, PIC_BOTTOMS[-1]
 
@@ -345,69 +348,95 @@ def _wrap_m(measure, text, font, width):
     return lines
 
 
+_LOGO_CACHE: dict = {}
+
+
+def _logo(size: int) -> Image.Image | None:
+    """The Page's avatar (assets/logo.png), as a circle with a thin gold ring."""
+    if size in _LOGO_CACHE:
+        return _LOGO_CACHE[size]
+    path = ROOT / "assets" / "logo.png"
+    if not path.exists():
+        return None
+    big = size * 4
+    logo = Image.open(path).convert("RGB").resize((big, big), Image.LANCZOS)
+    mask = Image.new("L", (big, big), 0)
+    ImageDraw.Draw(mask).ellipse((0, 0, big - 1, big - 1), fill=255)
+    out = Image.new("RGBA", (big, big), (0, 0, 0, 0))
+    out.paste(logo, (0, 0), mask)
+    ImageDraw.Draw(out).ellipse((6, 6, big - 7, big - 7), outline=(248, 196, 88, 255), width=12)
+    _LOGO_CACHE[size] = out.resize((size, size), Image.LANCZOS)
+    return _LOGO_CACHE[size]
+
+
 def render(settings: dict, *, title: str, meta: str, credit: str, badge: str, kind: str,
            picture: Image.Image | None, out: Path) -> Path:
+    """The frame, matched to the Page's logo: deep crimson, gold quote marks, cream serif title."""
     b = settings["brand"]
     W, H = b["width"], b["height"]
-    crimson, dark, yellow, white = (_hex(b[k]) for k in ("crimson", "crimson_dark", "yellow", "white"))
+    crimson, dark, gold, cream = (_hex(b[k]) for k in ("crimson", "crimson_dark", "yellow", "white"))
     img = Image.new("RGB", (W, H), crimson)
     d = ImageDraw.Draw(img)
-    bold = lambda s: _font(b["font_bold"], FALLBACK_BOLD, s)
+    serif = lambda s: _font(b.get("font_serif", ""), FALLBACK_SERIF, s)
+    sans_b = lambda s: _font(b["font_bold"], FALLBACK_BOLD, s)
     reg = lambda s: _font(b["font_regular"], FALLBACK_REG, s)
-
-    top = 140
-    max_w = W - 120
-    meta_f = reg(30)
+    M = 60
+    max_w = W - 2 * M
+    meta_f = reg(28)
     meta_lines = _wrap(d, meta, meta_f, max_w)[:2] if meta else []
-    title_lines, size, pic_bottom = fit_title(lambda t, f: d.textlength(t, font=f), title, bold, max_w,
+    title_lines, size, pic_bottom = fit_title(lambda t, f: d.textlength(t, font=f), title, serif, max_w,
                                               H, len(meta_lines))
-    # Header band
-    d.text((60, 44), settings["site_name"].upper(), font=bold(40), fill=white)
-    d.rectangle((60, 108, 180, 114), fill=yellow)
 
-    # Picture area
-    area_w, area_h = W, pic_bottom - top
-    d.rectangle((0, top, W, pic_bottom), fill=dark)
+    # Header: the avatar and the name in the logo's cream serif
+    top = 168
+    logo = _logo(104)
+    x = M
+    if logo is not None:
+        img.paste(logo, (M, 32), logo)
+        x = M + 104 + 24
+    d.text((x, 84), settings["site_name"], font=serif(44), fill=cream, anchor="lm")
+
+    # Picture, set inside a thin gold line
+    px0, px1 = M - 20, W - M + 20
+    area_w, area_h = px1 - px0, pic_bottom - top
+    d.rectangle((px0, top, px1, pic_bottom), fill=dark)
     if picture is not None:
-        img.paste(_cover(picture, area_w, area_h), (0, top))
-        # darken the bottom edge slightly so the band reads cleanly
-        grad = Image.new("L", (1, 120))
-        for y in range(120):
-            grad.putpixel((0, y), int(150 * y / 119))
-        grad = grad.resize((W, 120))
-        img.paste(Image.new("RGB", (W, 120), dark), (0, pic_bottom - 120), grad)
+        img.paste(_cover(picture, area_w, area_h), (px0, top))
     else:
-        for i in range(-area_h, W, 46):  # quiet diagonal pattern for the plain card
-            d.line((i, pic_bottom, i + area_h, top), fill=tuple(min(255, c + 14) for c in dark), width=3)
-        d.text((W // 2, (top + pic_bottom) // 2), "“", font=bold(320), fill=crimson, anchor="mm")
+        card = Image.new("RGB", (area_w, area_h), dark)  # quiet diagonal pattern for the plain card
+        cd = ImageDraw.Draw(card)
+        for i in range(-area_h, area_w, 46):
+            cd.line((i, area_h, i + area_h, 0), fill=tuple(min(255, c + 12) for c in dark), width=3)
+        img.paste(card, (px0, top))
+        d.text(((px0 + px1) // 2, (top + pic_bottom) // 2 + 40), "\u201C", font=serif(300), fill=gold, anchor="mm")
+    d.rectangle((px0 - 6, top - 6, px1 + 6, pic_bottom + 6), outline=gold, width=3)
 
-    # Badge
+    # Badge on the picture
     if badge:
-        bf = bold(28)
+        bf = sans_b(26)
         tw = d.textlength(badge, font=bf)
-        d.rounded_rectangle((60, top + 30, 60 + tw + 36, top + 82), radius=10, fill=yellow)
-        d.text((60 + 18, top + 56), badge, font=bf, fill=crimson, anchor="lm")
+        d.rounded_rectangle((px0 + 22, top + 22, px0 + 22 + tw + 34, top + 70), radius=24, fill=gold)
+        d.text((px0 + 22 + 17, top + 46), badge, font=bf, fill=crimson, anchor="lm")
 
-    d.rectangle((0, pic_bottom, W, pic_bottom + 8), fill=yellow)
-
-    # Title: always the whole title, made smaller (and the picture shorter) until it fits
-    tf, lh = bold(size), int(size * 1.2)
-    y = pic_bottom + 50
+    # Gold opening quote, then the whole paper title in cream serif
+    d.text((M - 4, pic_bottom + 22), "\u201C", font=serif(110), fill=gold)
+    tf, lh = serif(size), int(size * 1.18)
+    y = pic_bottom + TITLE_GAP
     for line in title_lines:
-        d.text((60, y), line, font=tf, fill=yellow)
+        d.text((M, y), line, font=tf, fill=cream)
         y += lh
-    y += 14
+    y += 16
     for ml in meta_lines:
-        d.text((60, y), ml, font=meta_f, fill=white)
+        d.text((M, y), ml, font=meta_f, fill=gold)
         y += 38
 
     # Credit line
-    cf = reg(20)
+    cf = reg(19)
     credit_lines = _wrap(d, credit, cf, max_w)[:2]
-    cy = H - 40 - 26 * len(credit_lines)
+    cy = H - 36 - 25 * len(credit_lines)
     for cl in credit_lines:
-        d.text((60, cy), cl, font=cf, fill=(255, 235, 238))
-        cy += 26
+        d.text((M, cy), cl, font=cf, fill=(240, 215, 200))
+        cy += 25
 
     out.parent.mkdir(parents=True, exist_ok=True)
     img.save(out, "JPEG", quality=90)

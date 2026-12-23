@@ -328,7 +328,8 @@
       "text": "File:Teacher in Seattle classroom, circa 1980s (53971134951).jpg Teacher in public school classroom, Seattle, Washington, circa 1980s. Category:CC-BY-2.0 Category:Children of Washington (state) Category:Flickr images reviewed by FlickreviewR 2 Category:Male educators from the United States Category:Men at work in Washington (state) Category:School classrooms in the United States Category:Seattle Municipal Archives via Flickr Category:Seattle Public Schools Category:Seattle in the 1980s Category:Unidentified locations in Seattle, Washington",
       "query": "teacher classroom"
      }
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1186/s40594-026-00670-7": {
@@ -1089,7 +1090,8 @@
       "text": "File:University students in meeting when schools resumed after Covid-19 lockdown in Rwanda.jpg University students in meeting when schools resumed after Covid-19 lockdown in Rwanda Category:CC-BY-SA-4.0 Category:COVID-19 pandemic in Rwanda Category:Images from Wiki Loves Africa 2021 Category:Images from Wiki Loves Africa 2021 in Rwanda Category:Images from Wiki Loves Africa 2021 to check Category:Self-published work Category:University of Rwanda",
       "query": "university students"
      }
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -1369,7 +1371,8 @@
       "query": "mathematics classroom"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -1536,7 +1539,8 @@
      "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "series:barchart math classroom",
      "title:barchart math classroom 001"
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1016/j.tate.2026.105960": {
@@ -1703,7 +1707,8 @@
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:classroom in nesin matematik k y",
      "title:classroom in nesin matematik k y"
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1111/bjet.70105": {
@@ -1869,7 +1874,8 @@
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:classroom blackboard at cornell university ithaca ny",
      "title:classroom blackboard at cornell university ithaca ny 25"
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1038/s41539-026-00478-8": {
@@ -2627,7 +2633,8 @@
       "text": "File:Teaching in a new way- KMC teacher adapts to digital learning (6210330).jpg A dry erase board noting important tasks for Shannon Blakely, third grade teacher, sits at her home in Landstuhl, Germany, May 12, 2020. Blakely reviews math assignments for her third grade students at Kaiserslautern Elementary School. (U.S. Air Force photo by Airman 1st Class Taylor D. Slater) Category:DVIDS files uploaded by OptimusPrimeBot Category:Files created by the United States Air Force with known IDs Category:Germany photographs taken on 2020-05-12 Category:Milimedia files, Germany (review needed) Catego",
       "query": "teacher teaching"
      }
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1007/s10649-026-10596-0": {
@@ -2961,7 +2968,8 @@
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:north florida community college mathematics classrooms",
      "title:north florida community college mathematics classrooms"
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -3836,7 +3844,8 @@
      "series:a public high school teacher in a classroom in the united states",
      "title:a public high school teacher in a classroom in the united states 08"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -4075,7 +4084,8 @@
       "text": "File:Western Lecture Theatre, University of Leeds West Campus (geograph 6770797).jpg Western Lecture Theatre, University of Leeds West Campus Category:2021 at the University of Leeds Category:CC-BY-SA-2.0 Category:Images from Geograph Britain and Ireland Category:Information field template with formatting Category:March 2021 in Leeds Category:Photographs by Stephen Craven Category:United Kingdom photographs taken on 2021-03-05 Category:Western Lecture Theatre, University of Leeds",
       "query": "university lecture"
      }
-    ]
+    ],
+    "rerender": "image"
    }
   },
   "10.1186/s41239-019-0176-8": {
@@ -4243,7 +4253,8 @@
      "https://upload.wikimedia.org/wikipedia/commons/f/f6/Anatomy_Lecture_Theatre%2C_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "series:anatomy lecture theatre edinburgh university geograph org uk",
      "title:anatomy lecture theatre edinburgh university geograph org uk 1518594"
-    ]
+    ],
+    "rerender": "image"
    }
   }
  },

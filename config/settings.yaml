@@ -48,14 +48,16 @@ writing:
   claude_model: ""
 
 brand:
-  crimson: "#9E1B32"
-  crimson_dark: "#6E1023"
-  yellow: "#FFD23F"
-  white: "#FFFFFF"
+  # Colours taken from the Page logo (assets/logo.png)
+  crimson: "#9C0217"
+  crimson_dark: "#6A0110"
+  yellow: "#F8C458"
+  white: "#FEF0E0"
   width: 1080
   height: 1350
   font_bold: "assets/fonts/BeVietnamPro-Bold.ttf"
   font_regular: "assets/fonts/BeVietnamPro-Regular.ttf"
+  font_serif: "assets/fonts/DMSerifText-Regular.ttf"
 
 images:
   # Picture inside the frame: an open-licensed, non-AI photo, or a plain card. Never a snapshot of the paper.

@@ -29,6 +29,7 @@ jobs:
           cp -r site/* _site/
           cp -r data images _site/
           cp config/journals.yaml _site/config/
+          mkdir -p _site/assets && cp assets/logo.png _site/assets/
           [ -f config/studio_lock.json ] && cp config/studio_lock.json _site/config/ || true
           [ -f data/cfp.json ] || echo '{"calls":{},"runs":[]}' > _site/data/cfp.json
       - uses: actions/configure-pages@v5

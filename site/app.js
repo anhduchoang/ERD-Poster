@@ -756,45 +756,60 @@ async function saveCustom() {
   document.querySelector('[data-tab="drafts"]').click();
 }
 /* Draw the frame in the browser; mirrors erd/images.py (the final photo is made by the Action). */
+let LOGO_IMG = null;
+function frameLogo(cb) {
+  if (LOGO_IMG) return LOGO_IMG.complete ? LOGO_IMG : null;
+  LOGO_IMG = new Image(); LOGO_IMG.onload = cb; LOGO_IMG.src = "assets/logo.png"; return null;
+}
 function drawFrame(cv, o) {
-  // Same layout as erd/images.py: the whole title always shows; the picture gets shorter for long titles.
+  // Same layout as erd/images.py: logo colours, cream serif title shown in full, picture shrinks for long titles.
   const g = cv && cv.getContext && cv.getContext("2d"); if (!g) return;
-  const W = 1080, H = 1350, top = 140, maxW = W - 120;
-  const C = { crimson: "#9E1B32", dark: "#6E1023", yellow: "#FFD23F", white: "#FFFFFF" };
-  const font = (w, s) => `${w} ${s}px "Be Vietnam Pro", "DejaVu Sans", sans-serif`;
+  const W = 1080, H = 1350, M = 60, maxW = W - 2 * M, top = 168, GAP = 108;
+  const C = { crimson: "#9C0217", dark: "#6A0110", gold: "#F8C458", cream: "#FEF0E0" };
+  const serif = (s) => `${s}px "DM Serif Text", Georgia, serif`;
+  const sans = (w, s) => `${w} ${s}px "Be Vietnam Pro", "DejaVu Sans", sans-serif`;
   const wrap = (text, f, max) => { g.font = f; const out = []; let line = ""; for (const w of String(text || "").split(/\s+/).filter(Boolean)) { const t = line ? `${line} ${w}` : w; if (!line || g.measureText(t).width <= max) line = t; else { out.push(line); line = w; } } if (line) out.push(line); return out; };
-  const metaLines = o.meta ? wrap(o.meta, font(400, 30), maxW).slice(0, 2) : [];
-  const metaH = 14 + 38 * metaLines.length, limit = H - 120;
-  let lines = null, size = 24, picB = 540;
-  outer: for (const minSize of [40, 26]) for (const pb of [820, 780, 740, 700, 660, 620, 580, 540]) for (let sz = 64; sz >= minSize; sz -= 2) {
-    const ls = wrap(o.title, font(700, sz), maxW);
-    if (pb + 50 + ls.length * Math.floor(sz * 1.2) + metaH <= limit) { lines = ls; size = sz; picB = pb; break outer; }
+  const metaLines = o.meta ? wrap(o.meta, sans(400, 28), maxW).slice(0, 2) : [];
+  const metaH = 16 + 38 * metaLines.length, limit = H - 110;
+  let lines = null, size = 24, picB = 520;
+  outer: for (const minSize of [40, 26]) for (const pb of [800, 760, 720, 680, 640, 600, 560, 520]) for (let sz = 62; sz >= minSize; sz -= 2) {
+    const ls = wrap(o.title, serif(sz), maxW);
+    if (pb + GAP + ls.length * Math.floor(sz * 1.18) + metaH <= limit) { lines = ls; size = sz; picB = pb; break outer; }
   }
-  if (!lines) lines = wrap(o.title, font(700, 24), maxW);
+  if (!lines) lines = wrap(o.title, serif(24), maxW);
+  g.textBaseline = "top"; g.textAlign = "left";
   g.fillStyle = C.crimson; g.fillRect(0, 0, W, H);
-  g.fillStyle = C.white; g.font = font(700, 40); g.textBaseline = "top"; g.fillText("EDUCATIONAL RESEARCH DIGEST", 60, 46);
-  g.fillStyle = C.yellow; g.fillRect(60, 108, 120, 6);
-  g.fillStyle = C.dark; g.fillRect(0, top, W, picB - top);
+  const logo = frameLogo(() => drawFrame(cv, o));
+  let x = M;
+  if (logo) {
+    g.save(); g.beginPath(); g.arc(M + 52, 84, 52, 0, Math.PI * 2); g.clip(); g.drawImage(logo, M, 32, 104, 104); g.restore();
+    g.strokeStyle = C.gold; g.lineWidth = 3; g.beginPath(); g.arc(M + 52, 84, 50.5, 0, Math.PI * 2); g.stroke();
+    x = M + 128;
+  }
+  g.fillStyle = C.cream; g.font = serif(44); g.textBaseline = "middle"; g.fillText("Educational Research Digest", x, 84); g.textBaseline = "top";
+  const px0 = M - 20, px1 = W - M + 20, aw = px1 - px0, ah = picB - top;
+  g.fillStyle = C.dark; g.fillRect(px0, top, aw, ah);
+  g.save(); g.beginPath(); g.rect(px0, top, aw, ah); g.clip();
   if (o.img) {
-    const iw = o.img.naturalWidth, ih = o.img.naturalHeight, s = Math.max(W / iw, (picB - top) / ih);
-    const sw = W / s, sh = (picB - top) / s; g.drawImage(o.img, (iw - sw) / 2, (ih - sh) / 3, sw, sh, 0, top, W, picB - top);
+    const iw = o.img.naturalWidth, ih = o.img.naturalHeight, s = Math.max(aw / iw, ah / ih);
+    const sw = aw / s, sh = ah / s; g.drawImage(o.img, (iw - sw) / 2, (ih - sh) / 3, sw, sh, px0, top, aw, ah);
   } else {
-    g.save(); g.beginPath(); g.rect(0, top, W, picB - top); g.clip();
-    g.strokeStyle = "#7c1e31"; g.lineWidth = 3;
-    for (let i = -(picB - top); i < W; i += 46) { g.beginPath(); g.moveTo(i, picB); g.lineTo(i + (picB - top), top); g.stroke(); }
-    g.restore();
-    g.fillStyle = C.crimson; g.font = font(700, 320); g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("\u201C", W / 2, (top + picB) / 2 + 60); g.textAlign = "left"; g.textBaseline = "top";
+    g.strokeStyle = "#76091a"; g.lineWidth = 3;
+    for (let i = -ah; i < aw; i += 46) { g.beginPath(); g.moveTo(px0 + i, picB); g.lineTo(px0 + i + ah, top); g.stroke(); }
+    g.fillStyle = C.gold; g.font = serif(300); g.textAlign = "center"; g.textBaseline = "middle"; g.fillText("\u201C", (px0 + px1) / 2, (top + picB) / 2 + 60); g.textAlign = "left"; g.textBaseline = "top";
   }
+  g.restore();
+  g.strokeStyle = C.gold; g.lineWidth = 3; g.strokeRect(px0 - 6, top - 6, aw + 12, ah + 12);
   if (o.badge) {
-    g.font = font(700, 28); const tw = g.measureText(o.badge).width;
-    g.fillStyle = C.yellow; g.beginPath(); (g.roundRect ? g.roundRect(60, top + 30, tw + 36, 52, 10) : g.rect(60, top + 30, tw + 36, 52)); g.fill();
-    g.fillStyle = C.crimson; g.textBaseline = "middle"; g.fillText(o.badge, 78, top + 57); g.textBaseline = "top";
+    g.font = sans(700, 26); const tw = g.measureText(o.badge).width;
+    g.fillStyle = C.gold; g.beginPath(); (g.roundRect ? g.roundRect(px0 + 22, top + 22, tw + 34, 48, 24) : g.rect(px0 + 22, top + 22, tw + 34, 48)); g.fill();
+    g.fillStyle = C.crimson; g.textBaseline = "middle"; g.fillText(o.badge, px0 + 39, top + 46); g.textBaseline = "top";
   }
-  g.fillStyle = C.yellow; g.fillRect(0, picB, W, 8);
-  g.font = font(700, size); let y = picB + 50;
-  for (const l of lines) { g.fillText(l, 60, y); y += Math.floor(size * 1.2); }
-  y += 14; g.fillStyle = C.white; g.font = font(400, 30);
-  for (const l of metaLines) { g.fillText(l, 60, y); y += 38; }
-  const cl = wrap(o.credit || "", font(400, 20), maxW).slice(0, 2);
-  g.fillStyle = "#FFEBEE"; g.font = font(400, 20); let cy = H - 40 - 26 * cl.length; for (const l of cl) { g.fillText(l, 60, cy); cy += 26; }
+  g.fillStyle = C.gold; g.font = serif(110); g.fillText("\u201C", M - 4, picB + 22);
+  g.fillStyle = C.cream; g.font = serif(size); let y = picB + GAP;
+  for (const l of lines) { g.fillText(l, M, y); y += Math.floor(size * 1.18); }
+  y += 16; g.fillStyle = C.gold; g.font = sans(400, 28);
+  for (const l of metaLines) { g.fillText(l, M, y); y += 38; }
+  const cl = wrap(o.credit || "", sans(400, 19), maxW).slice(0, 2);
+  g.fillStyle = "#F0D7C8"; g.font = sans(400, 19); let cy = H - 36 - 25 * cl.length; for (const l of cl) { g.fillText(l, M, cy); cy += 25; }
 }
