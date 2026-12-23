@@ -140,16 +140,58 @@ def photo_query(p: dict, settings: dict) -> str:
     return settings["images"]["default_photo_query"]
 
 
-def find_photos(p: dict, settings: dict) -> list[dict]:
+EXTRA_QUERIES = ["classroom", "students learning", "teacher teaching", "school", "students studying",
+                 "library books", "university students", "children school", "lecture hall", "notebook pencil"]
+
+
+def photo_key(c: dict) -> set[str]:
+    """Ways to recognise the same picture: its page, its file and its normalised title
+    (Openverse also lists Wikimedia files, so one photo can arrive twice)."""
+    keys = {k for k in (c.get("source_url"), c.get("url")) if k}
+    t = re.sub(r"\.(jpe?g|png|gif|tiff?|webp)$", "", (c.get("title") or "").lower()).strip()
+    t = re.sub(r"[^a-z0-9]+", " ", t).strip()
+    if len(t) >= 8:
+        keys.add("title:" + t)
+    return keys
+
+
+def used_photo_keys(lib: dict, except_key: str | None = None) -> set[str]:
+    """Every photo already in use by another post (drafts, approved, posted, custom posts)."""
+    used = set()
+    for key, q in lib.get("papers", {}).items():
+        po = q.get("post") or {}
+        if key == except_key or po.get("image_kind") != "photo":
+            continue
+        used |= set(po.get("image_keys") or [])
+        if po.get("image_source_url"):
+            used.add(po["image_source_url"])
+        cands, i = po.get("image_candidates") or [], po.get("image_index")
+        if not po.get("image_keys") and isinstance(i, int) and 0 <= i < len(cands):
+            used |= photo_key(cands[i])  # posts made before keys were stored
+    return used
+
+
+def find_photos(p: dict, settings: dict, more: bool = False) -> list[dict]:
     q = photo_query(p, settings)
     allowed = settings["images"]["allowed_licenses"]
-    found = []
-    for src in settings["images"]["photo_sources"]:
-        try:
-            found += commons_search(q, allowed) if src == "wikimedia" else openverse_search(q, allowed)
-        except Exception as e:
-            print(f"Photo search {src} failed: {e}")
-    return found[:12]
+    queries = [q] if not more else [x for x in EXTRA_QUERIES if x != q]
+    found, seen = [], set()
+    for query in queries:
+        for src in settings["images"]["photo_sources"]:
+            try:
+                got = commons_search(query, allowed, 30) if src == "wikimedia" else openverse_search(query, allowed, 30)
+            except Exception as e:
+                print(f"Photo search {src} failed: {e}")
+                continue
+            for c in got:
+                k = photo_key(c)
+                if k & seen:
+                    continue
+                seen |= k
+                found.append(c)
+        if more and len(found) >= 60:
+            break
+    return found
 
 
 def fetch_image(url: str) -> Image.Image | None:
@@ -282,10 +324,14 @@ def paper_title(p: dict) -> str:
 
 
 def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None = None,
-                force_kind: str | None = None) -> dict:
-    """Make the framed photo for a post and return the image fields to store with it."""
+                force_kind: str | None = None, avoid: set[str] | None = None) -> dict:
+    """Make the framed photo for a post and return the image fields to store with it.
+
+    `avoid` holds photos other posts already use; a photo is never used twice.
+    """
     if p.get("kind") == "custom":
         return build_custom_image(p, post, settings)
+    avoid = avoid or set()
     meta = f"{p.get('journal', '')} · {p.get('year', '')}".strip(" ·")
     name = f"{slugify(p['doi'], 60)}.jpg"
     out = IMAGES_DIR / name
@@ -296,21 +342,30 @@ def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None 
         if cands is None:
             cands = find_photos(p, settings)
         start = photo_index or 0
-        for i in range(start, len(cands)):
-            pic = fetch_image(cands[i]["url"])
-            if pic is None:
-                continue
-            c = cands[i]
-            credit = f"Photo: {c['author']}, {c['license']}, via {c['source']}."
-            render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p),
-                   kind="photo", picture=pic, out=out)
-            return {"image": f"images/{name}", "image_kind": "photo", "image_credit": credit,
-                    "image_index": i, "image_source_url": c.get("source_url"), "image_candidates": cands}
+        for attempt in (0, 1):
+            for i in range(start, len(cands)):
+                c = cands[i]
+                if photo_key(c) & avoid:
+                    continue  # another post already uses this photo
+                pic = fetch_image(c["url"])
+                if pic is None:
+                    continue
+                credit = f"Photo: {c['author']}, {c['license']}, via {c['source']}."
+                render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p),
+                       kind="photo", picture=pic, out=out)
+                return {"image": f"images/{name}", "image_kind": "photo", "image_credit": credit,
+                        "image_index": i, "image_source_url": c.get("source_url"),
+                        "image_keys": sorted(photo_key(c)), "image_candidates": cands}
+            if attempt == 0:  # all used up: search more widely once, then fall back to the plain card
+                start = len(cands)
+                known = set().union(*[photo_key(c) for c in cands]) if cands else set()
+                cands = cands + [c for c in find_photos(p, settings, more=True) if not (photo_key(c) & known)]
 
     credit = "Educational Research Digest"
     render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p), kind="plain",
            picture=None, out=out)
-    return {"image": f"images/{name}", "image_kind": "plain", "image_credit": credit, "image_candidates": cands or []}
+    return {"image": f"images/{name}", "image_kind": "plain", "image_credit": credit, "image_candidates": cands or [],
+            "image_keys": []}
 
 
 def build_custom_image(p: dict, post: dict, settings: dict) -> dict:

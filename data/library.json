@@ -319,7 +319,8 @@
      }
     ],
     "updated": "2026-12-23T08:40:31+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -800,7 +801,8 @@
      }
     ],
     "updated": "2026-12-23T08:40:48+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1111/bjet.70105": {
@@ -1248,7 +1250,8 @@
      }
     ],
     "updated": "2026-12-23T08:41:08+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01883-4": {
@@ -1407,7 +1410,8 @@
      }
     ],
     "updated": "2026-12-23T08:41:14+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -1565,7 +1569,8 @@
      }
     ],
     "updated": "2026-12-23T08:41:20+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1186/s41239-023-00392-8": {
