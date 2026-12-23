@@ -38,7 +38,7 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
    "proposed_date": "2026-12-24T20:00:00+07:00"
   },
@@ -80,7 +80,7 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
    "proposed_date": "2026-12-25T20:00:00+07:00"
   },
@@ -120,9 +120,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-24T20:00:00+07:00"
   },
   "10.1007/s11858-026-01876-3": {
    "doi": "10.1007/s11858-026-01876-3",
@@ -162,9 +162,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.9,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-25T20:00:00+07:00"
   },
   "10.1016/j.tate.2026.105960": {
    "doi": "10.1016/j.tate.2026.105960",
@@ -204,9 +204,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.9,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-25T20:00:00+07:00"
   },
   "10.1111/bjet.70105": {
    "doi": "10.1111/bjet.70105",
@@ -245,9 +245,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.4,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-25T20:00:00+07:00"
   },
   "10.1038/s41539-026-00478-8": {
    "doi": "10.1038/s41539-026-00478-8",
@@ -284,9 +284,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.4,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-26T20:00:00+07:00"
   },
   "10.1007/s10649-026-10596-0": {
    "doi": "10.1007/s10649-026-10596-0",
@@ -327,9 +327,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-26T20:00:00+07:00"
   },
   "10.1007/s11858-026-01883-4": {
    "doi": "10.1007/s11858-026-01883-4",
@@ -367,9 +367,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-26T20:00:00+07:00"
   },
   "10.1007/s11858-026-01878-1": {
    "doi": "10.1007/s11858-026-01878-1",
@@ -406,9 +406,9 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-25T20:00:00+07:00"
   },
   "10.1186/s41239-023-00392-8": {
    "doi": "10.1186/s41239-023-00392-8",
@@ -446,7 +446,7 @@
    "source": "older",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 8.25,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
    "proposed_date": "2026-12-26T20:00:00+07:00"
   },
@@ -489,9 +489,9 @@
    "source": "older",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 6.98,
-   "status": "suggested",
+   "status": "picked",
    "week": "2026-W52",
-   "proposed_date": null
+   "proposed_date": "2026-12-26T20:00:00+07:00"
   }
  },
  "weeks": {
@@ -516,7 +516,7 @@
     "2026-12-26T20:00:00+07:00"
    ],
    "scanned": "2026-12-23T13:53:24.525616+07:00",
-   "confirmed": false
+   "confirmed": true
   }
  },
  "log": [
@@ -525,5 +525,5 @@
    "msg": "Scan 2026-W52: 65 recent works found, 12 suggested (2 older)."
   }
  ],
- "updated": "2026-12-23T06:53:26+00:00"
+ "updated": "2026-12-23T08:39:48+00:00"
 }
