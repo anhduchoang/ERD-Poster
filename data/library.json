@@ -375,8 +375,8 @@
    "post": {
     "intro": "Many real-world challenges call for science, technology, engineering and mathematics to work together. Yet in K–8 classrooms, science and math are often taught separately, and teachers frequently lack the knowledge and structured support needed to bring them together. So how might professional development help teachers make meaningful connections between them?\n\nTeruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo and Mitchell Nathan explored this question in the International Journal of STEM Education (2026). Using design-based research, an approach in which a design is developed and refined iteratively, they studied a professional development model with 107 K–8 teachers at four sites in a western U.S. state. Nanoscience provided an authentic setting for making links between math and science visible. The researchers compared teachers' integrated science and math knowledge before and after, and analyzed videos, reflections, instructional artifacts and field notes.\n\nTeachers showed statistically significant knowledge gains at all four sites. The qualitative findings showed mathematical reasoning helping to explain scientific phenomena, while science gave math ideas a sense of purpose. These patterns were associated with scaffolded tasks, authentic contexts, technological tools and a planned sequence for bringing each discipline to the foreground. Teachers also reported greater confidence and identified concrete possibilities for their classrooms.\n\nFor those planning professional learning, the study offers two frameworks, one for content integration and one for pedagogical integration. They are not a single recipe. Instead, they describe how context, sequencing, disciplinary practices and teaching supports might be coordinated, with pedagogy embedded in rich content.\n\n**Over to you:** Where have you seen science and math connect in a way that truly deepened understanding of both, and what made it work?",
     "title": "Connecting Science and Math: What Helped K–8 Teachers Learn",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
-    "image_index": 4,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
+    "image_index": 3,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -390,13 +390,13 @@
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
     "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
-    "updated": "2026-12-23T08:57:09+00:00",
-    "image_version": 3,
+    "updated": "2026-12-23T09:03:15+00:00",
+    "image_version": 4,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
-     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 41258590985"
+     "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:hill house north carolina school of science and mathematics watts hillandale durham nc",
+     "title:hill house north carolina school of science and mathematics watts hillandale durham nc 48954318903"
     ],
     "image_candidates": [
      {
@@ -609,8 +609,7 @@
       "text": "File:東京女子高等師範学校数学教室.jpg 東京女子高等師範学校数学教室 Category:Classrooms in Japan Category:Japan in the 1930s Category:Mathematical education in Japan Category:PD-1996 (with a reason) Category:PD-Japan-oldphoto Category:Template Unknown (author) Category:Tokyo Women's Higher Normal School",
       "query": "mathematics classroom"
      }
-    ],
-    "rerender": "new_photo"
+    ]
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -2360,8 +2359,8 @@
    "post": {
     "intro": "Digital assessment systems open up new ways of giving feedback in mathematics. But what do students actually do with it? In a 2026 paper in ZDM, George Kinnear and Igor’ Kontorovich note that we still know little about how students interact with these systems, and set out to explore this question.\n\nThe researchers studied undergraduate students working with feedback in STACK, an interactive e-assessment environment, on tasks that ask students to generate examples. They analysed think-aloud interviews with 17 mathematics students in the UK and New Zealand, in which students voiced their thinking as they worked. To make sense of what they saw, the authors drew on the idea of the “didactical contract” from the theory of didactical situations. They introduce the notion of “e-didactical contracts” to describe the approaches students adopt when working with systems that give feedback.\n\nThree types of contract emerged: Affirmation, Guidance and Outsourcing. They differ in the roles students give to the system and to themselves, where mathematical knowledge is seen to sit, and how students expect to interact with the system. Students did not always stick to one approach. They shifted between contracts within a single session, and these shifts occurred alongside the demands of particular tasks and the features the system offered.\n\nWhy does this matter? The findings show that students can interact with feedback in ways that challenge task designers’ assumptions. If you design or assign online tasks, it is worth asking how students might actually use the feedback, as well as how you intend them to use it. Keep in mind that this was an interview study with undergraduates, so consider carefully how it relates to your own setting.\n\nOver to you: have you seen students use automated feedback in ways you didn’t expect? Tell us what happened in the comments.",
     "title": "How Do Students Really Use Feedback From Digital Assessment Systems?",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
-    "image_index": 8,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG",
+    "image_index": 10,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -2374,7 +2373,7 @@
     "image": "images/10-1007-s11858-026-01883-4.jpg",
     "writer": "claude",
     "footer": "Paper: George Kinnear, Igor’ Kontorovich (2026). E-didactical contracts in students’ interactions with feedback-providing systems. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01883-4 (open access)",
-    "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
+    "image_credit": "Photo: Michael Rivera, CC BY-SA 3.0, via Wikimedia Commons.",
     "image_candidates": [
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -2473,15 +2472,14 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T08:58:12+00:00",
-    "image_version": 3,
+    "updated": "2026-12-23T09:03:16+00:00",
+    "image_version": 4,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
-     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954960421"
-    ],
-    "rerender": "new_photo"
+     "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:north florida community college mathematics classrooms",
+     "title:north florida community college mathematics classrooms"
+    ]
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -2525,8 +2523,8 @@
    "post": {
     "intro": "Generative AI lets students produce and polish graphs in very little time. But when they use it for mathematical modelling, do they question, adapt and justify what appears on screen, or simply reproduce it? Aldo Peres Campos e Lopes explores this in a new article in ZDM (2026).\n\nThe mixed-methods study involved 129 engineering students, whose graphicacy (broadly, their ability to read and make sense of graphs) and computational thinking were measured with established scales and tests. The author then analysed the work of seven groups with contrasting profiles, looking at how they read graphs and how they interacted with generative AI.\n\nStudents with stronger computational thinking tended to do somewhat better on both graphicacy measures, although the relationship was weak to moderate. High-performing groups tended to create more elaborate representations and to use AI to refine and validate their work. In low-performing groups, descriptive readings of graphs tended to go hand in hand with passive dependence on the tool. The picture was not always so tidy. In some mixed cases, high scores sat alongside uncritical reproduction of AI-generated content. One group showed critical reading only in its oral presentation.\n\nFor those of us who teach, this is a useful reminder that a polished graph, or a high test score, may not tell the whole story about students' critical thinking. The author suggests, as an idea still to be examined further, that the main demand on students may be shifting from building graphs to validating graphs and interpretations produced with AI. It may be worth asking students to explain why a graph can be trusted, and listening to what they say as well as reading what they submit.\n\n**How do you ask your students to check and justify graphs made with AI? Share your experiences in the comments.**",
     "title": "When AI Helps Make the Graph, Who Checks It?",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg",
-    "image_index": 6,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
+    "image_index": 11,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -2638,15 +2636,14 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T08:49:43+00:00",
-    "image_version": 2,
+    "updated": "2026-12-23T09:03:17+00:00",
+    "image_version": 3,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
-     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954419543"
-    ],
-    "rerender": "new_photo"
+     "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:watts hall north carolina school of science and mathematics watts hillandale durham nc",
+     "title:watts hall north carolina school of science and mathematics watts hillandale durham nc 48955023671"
+    ]
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -3182,7 +3179,19 @@
   {
    "at": "2026-12-23T08:58:24+00:00",
    "msg": "Updated (new_photo): 10.1186/s41239-023-00392-8"
+  },
+  {
+   "at": "2026-12-23T09:03:15+00:00",
+   "msg": "Updated (new_photo): 10.1186/s40594-026-00670-7"
+  },
+  {
+   "at": "2026-12-23T09:03:16+00:00",
+   "msg": "Updated (new_photo): 10.1007/s11858-026-01883-4"
+  },
+  {
+   "at": "2026-12-23T09:03:17+00:00",
+   "msg": "Updated (new_photo): 10.1007/s11858-026-01878-1"
   }
  ],
- "updated": "2026-12-23T08:58:24+00:00"
+ "updated": "2026-12-23T09:03:17+00:00"
 }
