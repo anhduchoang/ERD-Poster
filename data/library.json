@@ -390,7 +390,7 @@
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
     "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:03:15+00:00",
+    "updated": "2026-12-23T09:05:05+00:00",
     "image_version": 4,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
@@ -609,7 +609,8 @@
       "text": "File:東京女子高等師範学校数学教室.jpg 東京女子高等師範学校数学教室 Category:Classrooms in Japan Category:Japan in the 1930s Category:Mathematical education in Japan Category:PD-1996 (with a reason) Category:PD-Japan-oldphoto Category:Template Unknown (author) Category:Tokyo Women's Higher Normal School",
       "query": "mathematics classroom"
      }
-    ]
+    ],
+    "rerender": "next_photo"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -3193,5 +3194,5 @@
    "msg": "Updated (new_photo): 10.1007/s11858-026-01878-1"
   }
  ],
- "updated": "2026-12-23T09:03:17+00:00"
+ "updated": "2026-12-23T09:05:05+00:00"
 }
