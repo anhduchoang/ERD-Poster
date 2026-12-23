@@ -1134,8 +1134,8 @@
    "post": {
     "intro": "How does teachers' professional knowledge grow when they plan, discuss and reflect on lessons together, especially across schools, roles and countries? In a new article in ZDM, Arne Jakobsen and Mercy Kazima explore this question through Lesson Study, an approach to professional development built around collaborative work on lessons.\n\nThe study draws on a North–South collaboration between Norwegian and Malawian project teams, which ran from 2016 to 2022 and aimed to strengthen mathematics teaching in the early years of primary education in Malawi. The project involved 138 teachers from a rural area. The authors analysed teachers' lesson plans and notebook reflections, along with written reflections from project team members. They looked at learning at four levels: within Lesson Study groups, between groups, between teachers and the project team, and between the two national teams.\n\nThe findings show learning at each level. Within their groups, teachers moved from seeing teaching mainly as passing on knowledge towards approaches that emphasise learners' active engagement with mathematical tasks. Sharing research lessons across groups helped teachers pick up instructional strategies and reflect on their own practice. Working with the project team refined lesson design and brought context-specific practices to light. The Norwegian and Malawian teams also learned from each other about carrying out Lesson Study and teaching mathematics where resources are limited.\n\nWhy does this matter? The study highlights Lesson Study as a shared space where people with different professional perspectives can meet and learn from one another. For school leaders and teacher educators, it suggests that opportunities for exchange beyond a single teacher group may be worth planning for. It also shows the potential of Lesson Study in international teacher education partnerships, where learning can travel in more than one direction.\n\nOver to you: when you have worked with colleagues on a lesson, whose perspective changed your thinking the most, and what did you do differently afterwards?",
     "title": "What Can Teachers Learn Together Through Lesson Study in Malawi?",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
-    "image_index": 6,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
+    "image_index": 10,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -1148,14 +1148,14 @@
     "image": "images/10-1007-s11858-026-01879-0.jpg",
     "writer": "claude",
     "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
-    "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
-    "updated": "2026-12-23T08:57:21+00:00",
-    "image_version": 2,
+    "image_credit": "Photo: Johnston, Frances Benjamin, 1864-1952, photographer, Public domain, via Wikimedia Commons.",
+    "updated": "2026-12-23T09:14:38+00:00",
+    "image_version": 3,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
-     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954959071"
+     "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
+     "https://upload.wikimedia.org/wikipedia/commons/f/f3/Washington%2C_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "series:washington d c public school classroom scenes mathematical geography lccn",
+     "title:washington d c public school classroom scenes mathematical geography lccn2001703707"
     ],
     "image_candidates": [
      {
@@ -1369,7 +1369,7 @@
       "query": "mathematics classroom"
      }
     ],
-    "rerender": "new_photo"
+    "image_is_art": false
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -3005,8 +3005,8 @@
    "post": {
     "intro": "Generative AI lets students produce and polish graphs in very little time. But when they use it for mathematical modelling, do they question, adapt and justify what appears on screen, or simply reproduce it? Aldo Peres Campos e Lopes explores this in a new article in ZDM (2026).\n\nThe mixed-methods study involved 129 engineering students, whose graphicacy (broadly, their ability to read and make sense of graphs) and computational thinking were measured with established scales and tests. The author then analysed the work of seven groups with contrasting profiles, looking at how they read graphs and how they interacted with generative AI.\n\nStudents with stronger computational thinking tended to do somewhat better on both graphicacy measures, although the relationship was weak to moderate. High-performing groups tended to create more elaborate representations and to use AI to refine and validate their work. In low-performing groups, descriptive readings of graphs tended to go hand in hand with passive dependence on the tool. The picture was not always so tidy. In some mixed cases, high scores sat alongside uncritical reproduction of AI-generated content. One group showed critical reading only in its oral presentation.\n\nFor those of us who teach, this is a useful reminder that a polished graph, or a high test score, may not tell the whole story about students' critical thinking. The author suggests, as an idea still to be examined further, that the main demand on students may be shifting from building graphs to validating graphs and interpretations produced with AI. It may be worth asking students to explain why a graph can be trusted, and listening to what they say as well as reading what they submit.\n\n**How do you ask your students to check and justify graphs made with AI? Share your experiences in the comments.**",
     "title": "When AI Helps Make the Graph, Who Checks It?",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
-    "image_index": 11,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+    "image_index": 13,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -3019,7 +3019,7 @@
     "image": "images/10-1007-s11858-026-01878-1.jpg",
     "writer": "claude",
     "footer": "Paper: Aldo Peres Campos e Lopes (2026). Who produces and who validates the graph? Students’ graphicacy when working with generative AI. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01878-1 (open access)",
-    "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
+    "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
     "image_candidates": [
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -3116,17 +3116,727 @@
       "license": "CC0",
       "source": "Wikimedia Commons",
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_high_school_classroom_in_North_Carolina_04.jpg/1920px-A_high_school_classroom_in_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A high school classroom in North Carolina 04.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
+      "text": "File:A high school classroom in North Carolina 04.jpg A high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:High schools and secondary schools in the United States Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 08.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 08.jpg A public high school teacher surrounded by students in a classroom in the United States Category:CC-BY-4.0 Category:Classrooms Category:Secondary school teachers Category:Self-published work Category:Students",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_01.jpg/1920px-A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A science classroom at Lee University in Cleveland, Tennessee, United States 01.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_science_classroom_at_Lee_University_in_Cleveland,_Tennessee,_United_States_01.jpg",
+      "text": "File:A science classroom at Lee University in Cleveland, Tennessee, United States 01.jpg A science classroom at Lee University in Cleveland, Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Lee University Category:Science education Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Classroom%2C_local_museum_Dossenheim_02.jpg/1920px-Classroom%2C_local_museum_Dossenheim_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom, local museum Dossenheim 02.jpg",
+      "author": "Nemracc",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom,_local_museum_Dossenheim_02.jpg",
+      "text": "File:Classroom, local museum Dossenheim 02.jpg Schulzimmer, Schultisch im Dachgeschoss des Heimatmuseums Dossenheim. Category:CC-BY-SA-4.0 Category:Classrooms in Rhein-Neckar-Kreis Category:Classrooms in museums Category:Heimatmuseum Dossenheim Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Classroom_at_Rensselaer_Polytechnic_Institute.jpg/1920px-Classroom_at_Rensselaer_Polytechnic_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom at Rensselaer Polytechnic Institute.jpg",
+      "author": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_at_Rensselaer_Polytechnic_Institute.jpg",
+      "text": "File:Classroom at Rensselaer Polytechnic Institute.jpg Classroom in Russell Sage Laboratory, Rensselaer Polytechnic Institute in 2019 Category:August 2019 in New York (state) Category:CC-BY-SA-4.0 Category:Classrooms in New York (state) Category:Empty rooms Category:Files with coordinates missing SDC location of creation Category:Images by kzirkel Category:Russell Sage Laboratory Category:Self-published work Category:United States photographs taken on 2019-08-14 Category:Ventilation",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg/1920px-Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom at the Maihaugen Open Air Museum Lillehammer Norway.jpg",
+      "author": "אמא של",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg",
+      "text": "File:Classroom at the Maihaugen Open Air Museum Lillehammer Norway.jpg Classroom at the Maihaugen Open Air Museum Lillehammer Norway Category:CC-Zero Category:Classrooms in Norway Category:Files with coordinates missing SDC location of creation Category:Maihaugen school Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Empty_classroom_2020.jpg/1920px-Empty_classroom_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Empty classroom 2020.jpg",
+      "author": "Dobrislava",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_classroom_2020.jpg",
+      "text": "File:Empty classroom 2020.jpg Primary school Djura Jaksic in Kikinda, empty classroom in 2020 Category:CC-BY-SA-4.0 Category:Classrooms in Serbia Category:Files with coordinates missing SDC location of creation Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Empty_interior_half_portable_modular_classroom_IMG_7277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Empty interior half portable modular classroom IMG 7277.jpg",
+      "author": "Germsteel",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_interior_half_portable_modular_classroom_IMG_7277.jpg",
+      "text": "File:Empty interior half portable modular classroom IMG 7277.jpg empty interior half portable modular classroom Category:CC-BY-SA-4.0 Category:Classrooms Category:Portable buildings Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grande_salle_ENC_n1.jpg/1920px-Grande_salle_ENC_n1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Grande salle ENC n1.jpg",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg",
+      "text": "File:Grande salle ENC n1.jpg Main room of the École nationale des chartes, Paris. Category:CC-BY-2.5 Category:Classrooms in France Category:Empty classrooms Category:Featured pictures by Jastrow Category:Featured pictures of Paris Category:Featured pictures on Wikimedia Commons Category:Featured pictures supported by Wikimedia France Category:Files with coordinates missing SDC location of creation (48° N, 2° E) Category:Fluorescent lamps Category:Images made by courtesy of the École Nationale des Chartes Category:Images used in valued image sets Category:Images with annotations Category:Inform",
+      "query": "classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hanoi_classroom%2C_summer_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Hanoi classroom, summer 2003.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanoi_classroom,_summer_2003.jpg",
+      "text": "File:Hanoi classroom, summer 2003.jpg Hanoi classroom, summer 2003  Category:Bạch Mai Category:CC-Zero Category:Classrooms Category:Self-published work Category:Uploaded with Mobile/Android",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Palamuse_kihelkonnakooli_klassiruum.jpg/1920px-Palamuse_kihelkonnakooli_klassiruum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Palamuse kihelkonnakooli klassiruum.jpg",
+      "author": "Rauno Kalda",
+      "license": "CC BY-SA 3.0 ee",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palamuse_kihelkonnakooli_klassiruum.jpg",
+      "text": "File:Palamuse kihelkonnakooli klassiruum.jpg Palamuse Parish School's classroom. This 19th century classroom is now a part of a museum that bears the name of writer Oskar Luts, who studied there and wrote the book Kevade about his schooldays. It remains his best know work and the film adaption of the novel (that was also shot in Palamuse) is regarded as the best Estonian film in the 20th century. Category:CC-BY-SA-3.0-EE Category:Classrooms in Estonia Category:Classrooms in museums Category:Cultural heritage monuments in Estonia (with known IDs) Category:Cultural heritage monuments in Estonia ",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Professor_and_students_in_a_university_classroom_in_Tennessee.jpg/1920px-Professor_and_students_in_a_university_classroom_in_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Professor and students in a university classroom in Tennessee.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Professor_and_students_in_a_university_classroom_in_Tennessee.jpg",
+      "text": "File:Professor and students in a university classroom in Tennessee.jpg Professor and students in a university classroom in Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Professors Category:Self-published work Category:Students",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Reconstructed_classroom%2C_Storer_College.jpg/1920px-Reconstructed_classroom%2C_Storer_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Reconstructed classroom, Storer College.jpg",
+      "author": "National Park Service",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reconstructed_classroom,_Storer_College.jpg",
+      "text": "File:Reconstructed classroom, Storer College.jpg This is a reconstruction. Exact location on the former Storer campus unknown. Category:CC-PD-Mark Category:Classrooms in West Virginia Category:PD US Government Category:Storer College",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg/1920px-Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students and teacher in a high school classroom in North Carolina 07.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg",
+      "text": "File:Students and teacher in a high school classroom in North Carolina 07.jpg Students and teacher in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Educators Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Students_in_a_high_school_classroom_in_North_Carolina_02.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 02.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_02.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 02.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Students_in_a_university_classroom_in_Tennessee_05.jpg/1920px-Students_in_a_university_classroom_in_Tennessee_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a university classroom in Tennessee 05.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_university_classroom_in_Tennessee_05.jpg",
+      "text": "File:Students in a university classroom in Tennessee 05.jpg Students in a university classroom in Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Higher education institutions in Tennessee Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 01.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_01.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 01.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_teacher_teaching_in_Bor_town.jpg/1920px-A_teacher_teaching_in_Bor_town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A teacher teaching in Bor town.jpg",
+      "author": "Romeotoday",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_teacher_teaching_in_Bor_town.jpg",
+      "text": "File:A teacher teaching in Bor town.jpg a teacher in a science experiment in Bor town school Category:Bor, South Sudan Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Schools in South Sudan Category:Self-published work",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Primary_school_teacher_teaching_online.jpg/1920px-Primary_school_teacher_teaching_online.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Primary school teacher teaching online.jpg",
+      "author": "Basak",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Primary_school_teacher_teaching_online.jpg",
+      "text": "File:Primary school teacher teaching online.jpg A primary school teacher teaching online during the COVID-19 crisis,  Turkey Category:CC-BY-SA-4.0 Category:COVID-19 pandemic in Turkey Category:Distance education Category:Educators from Turkey Category:Primary education in Turkey Category:Self-published work",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Teacher_teaching_Iran_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching Iran woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_Iran_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching Iran woman calligraphy.jpg Teacher teaching Iran woman calligraphy in Holland Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands Category:Women of Iran",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Teacher_teaching_black_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching black woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_black_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching black woman calligraphy.jpg Teacher teaching calligraphy in the Netherlands Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Teacher_teaching_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching woman calligraphy.jpg Teacher teaching woman calligraphy Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg/1920px-Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teacher with Tasbih Teaching the Holy Qur’an.jpg",
+      "author": "Pharouqenr",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg",
+      "text": "File:Teacher with Tasbih Teaching the Holy Qur’an.jpg A Qur’anic teacher sits on a carpet holding a tasbih (prayer beads) while teaching the Holy Qur’an. The scene reflects dedication to Islamic education and spiritual guidance, as the teacher combines remembrance of Allah with instruction. Such moments highlight the enduring tradition of Qur’anic learning, especially emphasized during the blessed month of Ramadan. Category:CC-BY-SA-4.0 Category:Images from Wiki Loves Ramadan 2026 Category:Images from Wiki Loves Ramadan 2026 in Nigeria Category:Images from Wiki Loves Ramadan are missing SDC pa",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_%286210330%29.jpg/1920px-Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_%286210330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teaching in a new way- KMC teacher adapts to digital learning (6210330).jpg",
+      "author": "U.S. Air Force photo by Airman 1st Class Taylor Slater",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_(6210330).jpg",
+      "text": "File:Teaching in a new way- KMC teacher adapts to digital learning (6210330).jpg A dry erase board noting important tasks for Shannon Blakely, third grade teacher, sits at her home in Landstuhl, Germany, May 12, 2020. Blakely reviews math assignments for her third grade students at Kaiserslautern Elementary School. (U.S. Air Force photo by Airman 1st Class Taylor D. Slater) Category:DVIDS files uploaded by OptimusPrimeBot Category:Files created by the United States Air Force with known IDs Category:Germany photographs taken on 2020-05-12 Category:Milimedia files, Germany (review needed) Catego",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/7th_Division_grade_school_pupils_working_in_classroom%2C_Washington%2C_D.C._LCCN2001703628.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "7th Division grade school pupils working in classroom, Washington, D.C. LCCN2001703628.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:7th_Division_grade_school_pupils_working_in_classroom,_Washington,_D.C._LCCN2001703628.jpg",
+      "text": "File:7th Division grade school pupils working in classroom, Washington, D.C. LCCN2001703628.jpg Title: 7th Division grade school pupils working in classroom, Washington, D.C.\nAbstract/medium: 1 photographic print : cyanotype. Category:CC-PD-Mark Category:Images from the Library of Congress Category:Images uploaded by Fæ Category:PD-old-70-expired Category:PD-old missing SDC copyright status Category:Photographs by Frances Benjamin Johnston",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Classroom_Schoolteacher_behind_his_Desk%2C_Pupils_around_him_PK-1951-T-2%2C_PK-T-AW-856.tiff/lossy-page1-1920px-Classroom_Schoolteacher_behind_his_Desk%2C_Pupils_around_him_PK-1951-T-2%2C_PK-T-AW-856.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom Schoolteacher behind his Desk, Pupils around him PK-1951-T-2, PK-T-AW-856.tiff",
+      "author": "Kikkert, Pieter (1775-1855)",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_Schoolteacher_behind_his_Desk,_Pupils_around_him_PK-1951-T-2,_PK-T-AW-856.tiff",
+      "text": "File:Classroom Schoolteacher behind his Desk, Pupils around him PK-1951-T-2, PK-T-AW-856.tiff Title: Classroom: Schoolteacher behind his Desk, Pupils around him PK-1951-T-2Author/creator: Kikkert, Pieter (1775-1855)Shelfmark: PK-1951-T-2Language: No linguistic contentCountry: No place, unknown, or undeterminedOwnership: R.Th. Bijleveld, The Hague; sale Amsterdam (Brandt), 9 May 1951, no. 483; purchased by the Print Room. NL-LeUPublished: 19e eeuwPersistent URL: http://hdl.handle.net/1887.1/item:1546095Published (digital): Universitaire Bibliotheken Leiden,Extent: elektronische bron Category:CC",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Gillis_van_Tilborch_-_A_classroom_interior_with_a_schoolmistress_scolding_a_pupil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Gillis van Tilborch - A classroom interior with a schoolmistress scolding a pupil.jpg",
+      "author": "Gillis van Tilborgh",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Gillis_van_Tilborch_-_A_classroom_interior_with_a_schoolmistress_scolding_a_pupil.jpg",
+      "text": "File:Gillis van Tilborch - A classroom interior with a schoolmistress scolding a pupil.jpg  Category:Author died more than 100 years ago public domain images Category:Baroque genre paintings Category:CC-PD-Mark Category:Education in the 17th century Category:Paintings by Gillis van Tilborgh Category:Paintings without Wikidata item",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Pupil_writing.jpg/1920px-Pupil_writing.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Pupil writing.jpg",
+      "author": "Amuzujoe",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pupil_writing.jpg",
+      "text": "File:Pupil writing.jpg A school pupil writing in a school in Ghana. Category:CC-BY-SA-4.0 Category:Classrooms in Germany Category:People writing Category:Self-published work",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rochester_schoolroom_and_pupils_c1906.jpg/1920px-Rochester_schoolroom_and_pupils_c1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Rochester schoolroom and pupils c1906.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rochester_schoolroom_and_pupils_c1906.jpg",
+      "text": "File:Rochester schoolroom and pupils c1906.jpg Photograph is of Rochester borstal Kent, England. c1906 Original photograph owned by the National Justice Museum Category:1906 in education Category:Author died more than 70 years ago public domain images Category:Black and white photographs of Kent Category:Black and white photographs of classrooms Category:Borstal, Kent Category:CC-PD-Mark Category:Collections of the National Justice Museum Category:PD-old missing SDC copyright status Category:Template Unknown (author)",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Rwanda_Classroom_edited.png/1920px-Rwanda_Classroom_edited.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Rwanda Classroom edited.png",
+      "author": "Rwanda_Classroom.jpg: Colleen Taugher from Lewiston Idaho, USA\nderivative work: ",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Rwanda_Classroom_edited.png",
+      "text": "File:Rwanda Classroom edited.png Pupils at a Rwandan secondary school Category:CC-BY-2.0 Category:Classrooms in Rwanda Category:People of Rwanda Category:Retouched pictures Category:Secondary schools in Rwanda Category:Self-published work Category:Uploaded with derivativeFX",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/SAM_Labs_classroom_lesson%2C_UK_primary_school_%282017%29.jpg/1920px-SAM_Labs_classroom_lesson%2C_UK_primary_school_%282017%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "SAM Labs classroom lesson, UK primary school (2017).jpg",
+      "author": "SAM Labs",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:SAM_Labs_classroom_lesson,_UK_primary_school_(2017).jpg",
+      "text": "File:SAM Labs classroom lesson, UK primary school (2017).jpg Primary school pupils build and code projects with SAM Labs kits in a UK classroom (2017) Category:All media needing categories as of 2026 Category:CC-BY-SA-4.0 Category:Creative Commons Attribution-Share Alike 4.0 missing SDC copyright license Category:Creative Commons Attribution-Share Alike missing SDC copyright status Category:Media needing categories as of 3 December 2026 Category:Permission received as of 3 December 2026",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Saudi_female_pupils_in_classroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Saudi female pupils in classroom.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Saudi_female_pupils_in_classroom.jpg",
+      "text": "File:Saudi female pupils in classroom.jpg Young female pupils interact in a classroom in this undated picture. Category:Education in Saudi Arabia Category:PD-Saudi Arabia Category:Template Unknown (author)",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Seating_space%2C_Children%27s_Bible_studies_classroom%2C_Zion_Hill_Methodist_Church.jpg/1920px-Seating_space%2C_Children%27s_Bible_studies_classroom%2C_Zion_Hill_Methodist_Church.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Seating space, Children's Bible studies classroom, Zion Hill Methodist Church.jpg",
+      "author": "Bjankuloski06",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Seating_space,_Children%27s_Bible_studies_classroom,_Zion_Hill_Methodist_Church.jpg",
+      "text": "File:Seating space, Children's Bible studies classroom, Zion Hill Methodist Church.jpg Pupil's seating space inside the Children's Bible studies classroom of Zion Hill Methodist Church in Birkenhead, Auckland. Category:CC-BY-4.0 Category:Files with coordinates missing SDC location of creation Category:June 2025 in Auckland Category:New Zealand photographs taken on 2025-06-17 Category:Self-published work Category:Zion Hill Methodist Church",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Teachers_from_EU_with_pupils_in_the_classroom.jpg/1920px-Teachers_from_EU_with_pupils_in_the_classroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teachers from EU with pupils in the classroom.jpg",
+      "author": "BLIS Cameroon",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teachers_from_EU_with_pupils_in_the_classroom.jpg",
+      "text": "File:Teachers from EU with pupils in the classroom.jpg BLIS pupils in the care of teachers from Hungary, Italy and Spain Category:BLIS Cameroon Category:CC-BY-SA-4.0 Category:Self-published work",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Tule_Lake_Relocation_Center%2C_Newell%2C_California._Sixth_grade_pupils_in_th_classroom._Miss_Mae_Hert_._._._-_NARA_-_536353.jpg/1920px-Tule_Lake_Relocation_Center%2C_Newell%2C_California._Sixth_grade_pupils_in_th_classroom._Miss_Mae_Hert_._._._-_NARA_-_536353.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Tule Lake Relocation Center, Newell, California. Sixth grade pupils in th classroom. Miss Mae Hert . . . - NARA - 536353.jpg",
+      "author": "Francis Stewart",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tule_Lake_Relocation_Center,_Newell,_California._Sixth_grade_pupils_in_th_classroom._Miss_Mae_Hert_._._._-_NARA_-_536353.jpg",
+      "text": "File:Tule Lake Relocation Center, Newell, California. Sixth grade pupils in th classroom. Miss Mae Hert . . . - NARA - 536353.jpg \nScope and content:  The full caption for this photograph reads: Tule Lake Relocation Center, Newell, California. Sixth grade pupils in th classroom. Miss Mae Hert is the teacher. Category:Artworks without Wikidata item Category:CC-PD-Mark Category:Images from the National Archives and Records Administration Category:Media contributed by the National Archives and Records Administration Category:November 1942 in California Category:PD US Government Category:Sixth gra",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tule_Lake_Relocation_Center%2C_Newell%2C_California._Sixth_grade_pupils_in_the_classroom._Miss_Mae_Her_._._._-_NARA_-_536355.jpg/1920px-Tule_Lake_Relocation_Center%2C_Newell%2C_California._Sixth_grade_pupils_in_the_classroom._Miss_Mae_Her_._._._-_NARA_-_536355.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Tule Lake Relocation Center, Newell, California. Sixth grade pupils in the classroom. Miss Mae Her . . . - NARA - 536355.jpg",
+      "author": "Francis Stewart",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Tule_Lake_Relocation_Center,_Newell,_California._Sixth_grade_pupils_in_the_classroom._Miss_Mae_Her_._._._-_NARA_-_536355.jpg",
+      "text": "File:Tule Lake Relocation Center, Newell, California. Sixth grade pupils in the classroom. Miss Mae Her . . . - NARA - 536355.jpg \nScope and content:  The full caption for this photograph reads: Tule Lake Relocation Center, Newell, California. Sixth grade pupils in the classroom. Miss Mae Hert is the teacher. Category:Artworks without Wikidata item Category:CC-PD-Mark Category:Images from the National Archives and Records Administration Category:Media contributed by the National Archives and Records Administration Category:November 1942 in California Category:PD US Government Category:Sixth gr",
+      "query": "pupils classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Arlington_State_College_Library%2C_students_studying_%2810010394%29.jpg/1920px-Arlington_State_College_Library%2C_students_studying_%2810010394%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Arlington State College Library, students studying (10010394).jpg",
+      "author": "University of Texas at Arlington Photograph Collection",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Arlington_State_College_Library,_students_studying_(10010394).jpg",
+      "text": "File:Arlington State College Library, students studying (10010394).jpg Arlington State College Library, students studying. Category:1965 in Texas Category:CC-BY-4.0 Category:History of the University of Texas at Arlington Category:Interior of Central Library (University of Texas at Arlington) Category:Media contributed by the University of Texas at Arlington Libraries Category:University of Texas at Arlington Photograph Collection at the University of Texas at Arlington Libraries",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/BW_Students_studying_insects_%2842622059001%29.jpg/1920px-BW_Students_studying_insects_%2842622059001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "BW Students studying insects (42622059001).jpg",
+      "author": "Region 5 Photography",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:BW_Students_studying_insects_(42622059001).jpg",
+      "text": "File:BW Students studying insects (42622059001).jpg Blue Waters Exchange students study insects found on the Ablizia plant. This is an invasive plant to the Hawaiian Islands. Category:CC-BY-2.0 Category:Files from the U.S. Forest Service Pacific Southwest Region Flickr stream Category:Flickr images missing SDC published in Category:Flickr images reviewed by FlickreviewR 2 Category:PD US USDA FS Category:U.S. Forest Service Flickr files uploaded by OptimusPrimeBot Category:United States Forest Service images (review needed) Category:United States photographs taken on 2018-06-03",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Four_Tulane_University_Students_Studying_January_2008.jpg/1920px-Four_Tulane_University_Students_Studying_January_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Four Tulane University Students Studying January 2008.jpg",
+      "author": "Tulane Public Relations",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Four_Tulane_University_Students_Studying_January_2008.jpg",
+      "text": "File:Four Tulane University Students Studying January 2008.jpg Studying Category:2008 in Tulane University Category:4 men in the United States Category:CC-BY-2.0 Category:Flickr images reviewed by File Upload Bot (Magnus Manske) Category:Images deleted from Flickr Category:January 2008 in New Orleans Category:Learning Category:Men sitting Category:People with calculators Category:Students in the United States in 2008 Category:Study groups Category:Taken with Nikon D50 Category:Tulane University students",
+      "query": "students studying"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/75/Kagenori_Ueno_with_the_Japanese_students_studying_in_U.S.A.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Kagenori Ueno with the Japanese students studying in U.S.A.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kagenori_Ueno_with_the_Japanese_students_studying_in_U.S.A.jpg",
+      "text": "File:Kagenori Ueno with the Japanese students studying in U.S.A.jpg Kagenori Ueno with the Japanese students studying in U.S.A. (at San Francisco in January 1870, on the way to Hawaii on his business trip). Category:1870 photographs Category:1870 photographs of the United States Category:1870 portrait photographs of men Category:6 men in the United States Category:Black and white group photographs of men Category:Black and white group portrait photographs of students Category:Black and white portrait photographs of men of Japan Category:Hirayama Tarō Category:PD-1996 (with a reason) Category:P",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Manzanar_Relocation_Center%2C_Manzanar%2C_California._Young_sixth-grade_students_studying_their_lessons_._._._-_NARA_-_537957.jpg/1920px-Manzanar_Relocation_Center%2C_Manzanar%2C_California._Young_sixth-grade_students_studying_their_lessons_._._._-_NARA_-_537957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Manzanar Relocation Center, Manzanar, California. Young sixth-grade students studying their lessons . . . - NARA - 537957.jpg",
+      "author": "Dorothea Lange",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Manzanar_Relocation_Center,_Manzanar,_California._Young_sixth-grade_students_studying_their_lessons_._._._-_NARA_-_537957.jpg",
+      "text": "File:Manzanar Relocation Center, Manzanar, California. Young sixth-grade students studying their lessons . . . - NARA - 537957.jpg \nScope and content:  The full caption for this photograph reads: Manzanar Relocation Center, Manzanar, California. Young sixth-grade students studying their lessons in the shade of the barracks at this first voluntary elementary school. Category:Artworks without Wikidata item Category:Black and white photographs of California Category:Black and white photographs of children Category:Black and white photographs of classrooms Category:CC-PD-Mark Category:Children of ",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Navajo_students_studying_mathematics_at_day_school_-_NARA_-_295155.jpg/1920px-Navajo_students_studying_mathematics_at_day_school_-_NARA_-_295155.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Navajo students studying mathematics at day school - NARA - 295155.jpg",
+      "author": "Unknown authorUnknown author or not provided",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Navajo_students_studying_mathematics_at_day_school_-_NARA_-_295155.jpg",
+      "text": "File:Navajo students studying mathematics at day school - NARA - 295155.jpg  Category:Artworks without Wikidata item Category:CC-PD-Mark Category:Historical photographs of Navajo people Category:Images from the National Archives and Records Administration Category:Mathematics lectures Category:Media contributed by the National Archives and Records Administration Category:PD US Government Category:Study groups Category:Template Unknown (author) Category:US National Archives location: other Category:US National Archives series: Central Classified Files, compiled 1924 - 1954",
+      "query": "students studying"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Ponevezh_Yeshiva_students_studying%2C_1960_%286100.0009.021%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Ponevezh Yeshiva students studying, 1960 (6100.0009.021).jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ponevezh_Yeshiva_students_studying,_1960_(6100.0009.021).jpg",
+      "text": "File:Ponevezh Yeshiva students studying, 1960 (6100.0009.021).jpg חיים לקבורניק יושב עם הסטנדר ולומד עם חברו בישיבת פוניבז' בבני ברק. Category:1967 in Israel Category:Bnei Brak in the 1960s Category:Images with watermarks Category:PD-old missing SDC copyright status Category:PD Israel Category:Ponevezh Yeshiva Category:Template Unknown (author) Category:Yeshiva students",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/QSI_Dushanbe_students_studying_in_one_of_the_classrooms.jpg/1920px-QSI_Dushanbe_students_studying_in_one_of_the_classrooms.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "QSI Dushanbe students studying in one of the classrooms.jpg",
+      "author": "KalvinKalvin",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:QSI_Dushanbe_students_studying_in_one_of_the_classrooms.jpg",
+      "text": "File:QSI Dushanbe students studying in one of the classrooms.jpg Class picture 2 Category:CC-BY-SA-4.0 Category:ISO speed rating 400 Category:People of Dushanbe Category:Primary school students Category:Quality Schools International Category:School classrooms Category:Schools in Tajikistan Category:Self-published work Category:Students from Tajikistan",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Retinue_of_envoy_for_the_Exposition_Universelle_de_Paris_and_students_studying_abroad.jpg/1920px-Retinue_of_envoy_for_the_Exposition_Universelle_de_Paris_and_students_studying_abroad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Retinue of envoy for the Exposition Universelle de Paris and students studying abroad.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Retinue_of_envoy_for_the_Exposition_Universelle_de_Paris_and_students_studying_abroad.jpg",
+      "text": "File:Retinue of envoy for the Exposition Universelle de Paris and students studying abroad.jpg Retinue of envoy for the Exposition Universelle de Paris and students studying abroad (photograph owned by Kagoshima City Historical Museum).\nFront row (from left): Matsumura Junzō, Sameshima Naonobu, Yoshida Kiyonari, Nakamura Hakuai.\nBack row (from left): Minoda Shinpei, Mori Arinori, Ichiki Masakiyo, Hatakeyama Yoshinari. Category:1860s portrait photographs Category:Black and white group portrait photographs of students Category:Black and white portrait photographs of men of Japan Category:Exposit",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sias_Library_-_Students_Studying_2017.jpg/1920px-Sias_Library_-_Students_Studying_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Sias Library - Students Studying 2017.jpg",
+      "author": "Gary Todd",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Sias_Library_-_Students_Studying_2017.jpg",
+      "text": "File:Sias Library - Students Studying 2017.jpg Sias International University, Xinzheng, Henan, China. Complete indexed photo collection at WorldHistoryPics.com. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:Shawn Chen Library, Sias University Category:Students in China in the 2010s",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Student_studying_Honduras.jpg/1920px-Student_studying_Honduras.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Student studying Honduras.jpg",
+      "author": "Oa.coello",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Student_studying_Honduras.jpg",
+      "text": "File:Student studying Honduras.jpg A Honduran student making use of virtual classes in coronavirus pandemic in Honduras. Category:CC-BY-SA-4.0 Category:COVID-19 pandemic in Honduras Category:Distance education during the COVID-19 pandemic Category:Protective masks during the COVID-19 pandemic Category:Self-published work Category:Students during the COVID-19 pandemic Category:Students in Honduras",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Students_Studying_along_Ocean_Road_-_Dar_es_Salaam_-_Tanzania.jpg/1920px-Students_Studying_along_Ocean_Road_-_Dar_es_Salaam_-_Tanzania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students Studying along Ocean Road - Dar es Salaam - Tanzania.jpg",
+      "author": "Adam Jones, Ph.D.",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_Studying_along_Ocean_Road_-_Dar_es_Salaam_-_Tanzania.jpg",
+      "text": "File:Students Studying along Ocean Road - Dar es Salaam - Tanzania.jpg Students studying along Ocean Road - Dar es Salaam - Tanzania Category:2013 in Dar es Salaam Category:CC-BY-SA-3.0 Category:Education in Tanzania Category:May 2013 in Tanzania Category:People reading while sitting Category:Photographs by Adam Jones Category:Photographs taken on 2013-05-23 Category:Self-published work Category:Students Category:Taken with Sony DSC-HX100V",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Students_studying_005.jpg/1920px-Students_studying_005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students studying 005.jpg",
+      "author": "KSULib",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_studying_005.jpg",
+      "text": "File:Students studying 005.jpg Students using the Kent State University library Category:CC-BY-2.0 Category:Flickr images reviewed by FlickreviewR 2 Category:Kent State University Library",
+      "query": "students studying"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/97/Students_studying_at_Huntly_Castle_-_geograph.org.uk_-_2954254.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Students studying at Huntly Castle - geograph.org.uk - 2954254.jpg",
+      "author": "Stanley Howe",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_studying_at_Huntly_Castle_-_geograph.org.uk_-_2954254.jpg",
+      "text": "File:Students studying at Huntly Castle - geograph.org.uk - 2954254.jpg Students studying at Huntly Castle  Category:CC-BY-SA-2.0 Category:Huntly Castle Category:Images from Geograph Britain and Ireland",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Students_studying_media.jpg/1920px-Students_studying_media.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students studying media.jpg",
+      "author": "AiClassEland at English Wikibooks",
+      "license": "CC BY-SA 2.5",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_studying_media.jpg",
+      "text": "File:Students studying media.jpg Two male students in a classroom Category:CC-BY-SA-2.5 Category:Media studies Category:Self-published work Category:Students in unidentified countries Category:Taken with Canon EOS 20D",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Taiwanese_students_studying_English.jpg/1920px-Taiwanese_students_studying_English.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Taiwanese students studying English.jpg",
+      "author": "Everlong",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Taiwanese_students_studying_English.jpg",
+      "text": "File:Taiwanese students studying English.jpg Two students studying English at a Taiwanese cram school (buxiban). Category:2 boys Category:2 boys in Taiwan Category:CC-BY-SA-3.0 Category:Cram schools in Taiwan Category:GFDL Category:License migration redundant Category:Personality rights warning Category:Self-published work Category:Taken with Ricoh Caplio R6",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/USFWS_Graduate_students_studying_wings_%2816385858547%29.jpg/1920px-USFWS_Graduate_students_studying_wings_%2816385858547%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "USFWS Graduate students studying wings (16385858547).jpg",
+      "author": "USFWS - Pacific Region",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:USFWS_Graduate_students_studying_wings_(16385858547).jpg",
+      "text": "File:USFWS Graduate students studying wings (16385858547).jpg The Wing Bee is an opportunity to train field biologists and students on how to use hunter-harvested wings to derive estimates of the percent of chicks in the harvest by male and female as well as the percent of yearlings and adults in the harvest. Category:CC-BY-2.0 Category:Files from the United States Fish and Wildlife Service Pacific Region Flickr stream Category:Flickr images reviewed by FlickreviewR Category:PD US FWS Category:Students in the United States",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/University_Students_Studying_before_exams.jpg/1920px-University_Students_Studying_before_exams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "University Students Studying before exams.jpg",
+      "author": "Dinesh De Alwis",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_Students_Studying_before_exams.jpg",
+      "text": "File:University Students Studying before exams.jpg University Students Studying before exams - Japura campus Sri Lanka Category:CC-BY-SA-3.0 Category:Education in Sri Lanka Category:GFDL Category:License migration redundant Category:People studying for examinations Category:Self-published work Category:Taken with Nokia N9 Category:Uploaded with en.wp upload wizard",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Young-Thai-Students-Study-Buddhism.jpg/1920px-Young-Thai-Students-Study-Buddhism.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Young-Thai-Students-Study-Buddhism.jpg",
+      "author": "Vsdharo",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Young-Thai-Students-Study-Buddhism.jpg",
+      "text": "File:Young-Thai-Students-Study-Buddhism.jpg Every year as much as 100,000 students nationwide came together to study Buddhism in the biggest Buddhist Temple in the world called Dhammakaya Temple in Pathumthani, THAILAND Category:Buddhism in Thailand Category:Buddhist children Category:Buddhists from Thailand Category:CC-BY-SA-4.0 Category:Dhammakaya tradition Category:Images from Wiki Loves Folklore 2024 Category:Images from Wiki Loves Folklore 2024 in Thailand Category:Images from Wiki Loves Folklore 2024 to check Category:Self-published work Category:Students in Thailand Category:Uploaded vi",
+      "query": "students studying"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2024-Library_staff_removing_books_from_book_drop_at_Mirror_Lake_Library%2C_St._Petersburg%2C_FL-01.jpg/1920px-2024-Library_staff_removing_books_from_book_drop_at_Mirror_Lake_Library%2C_St._Petersburg%2C_FL-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "2024-Library staff removing books from book drop at Mirror Lake Library, St. Petersburg, FL-01.jpg",
+      "author": "Myotus",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2024-Library_staff_removing_books_from_book_drop_at_Mirror_Lake_Library,_St._Petersburg,_FL-01.jpg",
+      "text": "File:2024-Library staff removing books from book drop at Mirror Lake Library, St. Petersburg, FL-01.jpg Library staff removing books from book drop\nMirror Lake Library, St. Petersburg, Florida, United States Category:CC-BY-4.0 Category:Files with coordinates missing SDC location of creation Category:Mirror Lake Library Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/A_machine_for_retrieving_and_returning_books_to_the_library%2C_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg/1920px-A_machine_for_retrieving_and_returning_books_to_the_library%2C_Tomasz%C3%B3w_Mazowiecki%2C_Poland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A machine for retrieving and returning books to the library, Tomaszów Mazowiecki, Poland.jpg",
+      "author": "WrS.tm.pl",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_machine_for_retrieving_and_returning_books_to_the_library,_Tomasz%C3%B3w_Mazowiecki,_Poland.jpg",
+      "text": "File:A machine for retrieving and returning books to the library, Tomaszów Mazowiecki, Poland.jpg A machine for retrieving and returning books to the library, Tomaszów Mazowiecki, Poland Category:2024 in Tomaszów Mazowiecki Category:Files with coordinates missing SDC location of creation Category:Libraries in Tomaszów Mazowiecki Category:Library book machines Category:PD-user Category:Taken with T-Mobile T Phone",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Austria_-_G%C3%B6ttweig_Abbey_-_2015.jpg/1920px-Austria_-_G%C3%B6ttweig_Abbey_-_2015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Austria - Göttweig Abbey - 2015.jpg",
+      "author": "Jorge Royan",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Austria_-_G%C3%B6ttweig_Abbey_-_2015.jpg",
+      "text": "File:Austria - Göttweig Abbey - 2015.jpg Göttweig Abbey library, Austria. Category:CC-BY-SA-3.0 Category:Cultural heritage monuments in Austria with known IDs Category:Featured pictures by Jorge Royan Category:Featured pictures of Lower Austria Category:Featured pictures of building interiors Category:Featured pictures of libraries Category:Featured pictures on Wikimedia Commons Category:Featured pictures on Wikipedia, English Category:Information field template with formatting Category:Interior of the library of Stift Göttweig Category:Library bookshelves in Austria Category:Men reading while",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Books_in_Sanko_Library.jpg/1920px-Books_in_Sanko_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Books in Sanko Library.jpg",
+      "author": "Eugene Ormandy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Books_in_Sanko_Library.jpg",
+      "text": "File:Books in Sanko Library.jpg Books in Sanko Library, Tokyo. Taken in WikipediaSanko vol.1 Category:CC-BY-SA-4.0 Category:Japan photographs taken on 2023-06-09 Category:June 2023 in Shinjuku Category:Libraries in Japan photographed in 2023 Category:Sanko Library Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Books_in_the_library%2C_Coleton_Fishacre_-_geograph.org.uk_-_5719042.jpg/1920px-Books_in_the_library%2C_Coleton_Fishacre_-_geograph.org.uk_-_5719042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Books in the library, Coleton Fishacre - geograph.org.uk - 5719042.jpg",
+      "author": "Derek Harper",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Books_in_the_library,_Coleton_Fishacre_-_geograph.org.uk_-_5719042.jpg",
+      "text": "File:Books in the library, Coleton Fishacre - geograph.org.uk - 5719042.jpg Books in the library, Coleton Fishacre  Category:CC-BY-SA-2.0 Category:Images from Geograph Britain and Ireland Category:Interior of Coleton Fishacre",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Box_for_returning_books_outside_Brastad_Public_Library_1.jpg/1920px-Box_for_returning_books_outside_Brastad_Public_Library_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Box for returning books outside Brastad Public Library 1.jpg",
+      "author": "W.carter",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Box_for_returning_books_outside_Brastad_Public_Library_1.jpg",
+      "text": "File:Box for returning books outside Brastad Public Library 1.jpg Box for returning books outside Brastad Public Library in Brastad, Lysekil Municipality, Sweden. Category:Brastads bibliotek Category:CC-BY-SA-4.0 Category:Door keypads Category:Files with coordinates missing SDC location of creation Category:Images by W.carter Category:Library book drop boxes Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bunch_of_colorful_books_at_library_rack.jpg/1920px-Bunch_of_colorful_books_at_library_rack.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Bunch of colorful books at library rack.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bunch_of_colorful_books_at_library_rack.jpg",
+      "text": "File:Bunch of colorful books at library rack.jpg Bunch of colorful books at library rack Category:Books Category:CC-BY-2.0 Category:Libraries Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/International_books_at_Kent_Library.jpg/1920px-International_books_at_Kent_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "International books at Kent Library.jpg",
+      "author": "Roc0ast3r",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:International_books_at_Kent_Library.jpg",
+      "text": "File:International books at Kent Library.jpg Shelves of international books at the Kent Library in the city of Kent, Washington. Category:2024 photographs by Roc0ast3r Category:Bookshelves in Washington (state) Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Gain-mapped HDR images of interiors Category:Interiors of libraries in Washington (state) Category:Kent Regional Library Category:Photographs by Roc0ast3r Category:Photographs by Roc0ast3r taken with iPhone 14 Plus Category:Photographs of Kent, Washington by Roc0ast3r Category:Quality images Categ",
+      "query": "library books"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Library_books%5E_-_geograph.org.uk_-_574015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Library books^ - geograph.org.uk - 574015.jpg",
+      "author": "Steve  F",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Library_books%5E_-_geograph.org.uk_-_574015.jpg",
+      "text": "File:Library books^ - geograph.org.uk - 574015.jpg Library books? No these are the names of towns and cities served by the railways from Euston, including God's own in Yorkshire! Category:2007 at Euston station Category:CC-BY-SA-2.0 Category:Images by Steve Fareham Category:Images from Geograph Britain and Ireland Category:October 2007 in London Category:Portland stone entrance lodges, Euston Square Category:United Kingdom photographs taken on 2007-10-03",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Library_stacks_of_books_and_bookshelf.jpg/1920px-Library_stacks_of_books_and_bookshelf.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Library stacks of books and bookshelf.jpg",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Library_stacks_of_books_and_bookshelf.jpg",
+      "text": "File:Library stacks of books and bookshelf.jpg Library stacks of books and bookshelf Category:CC-BY-2.0 Category:Libraries Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Pahrump%2C_Nevada_-_Pahrump_Community_Library%2C_aisle_of_books.jpg/1920px-Pahrump%2C_Nevada_-_Pahrump_Community_Library%2C_aisle_of_books.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Pahrump, Nevada - Pahrump Community Library, aisle of books.jpg",
+      "author": "Alexis Jazz",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pahrump,_Nevada_-_Pahrump_Community_Library,_aisle_of_books.jpg",
+      "text": "File:Pahrump, Nevada - Pahrump Community Library, aisle of books.jpg Aisle of books in the Pahrump Community Library Category:CC-BY-4.0 Category:Files uploaded by Alexis Jazz Category:Files with coordinates missing SDC location of creation Category:Images by Alexis Jazz Category:Library bookshelves in Nevada Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Picture_of_the_RDA%2C_AACR2%2C_and_DDC22_books_in_FIMS_Gradate_Library.jpg/1920px-Picture_of_the_RDA%2C_AACR2%2C_and_DDC22_books_in_FIMS_Gradate_Library.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Picture of the RDA, AACR2, and DDC22 books in FIMS Gradate Library.jpg",
+      "author": "Gogerr",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Picture_of_the_RDA,_AACR2,_and_DDC22_books_in_FIMS_Gradate_Library.jpg",
+      "text": "File:Picture of the RDA, AACR2, and DDC22 books in FIMS Gradate Library.jpg Picture of the RDA, AACR2, and DDC22 books in FIMS Gradate Library Category:CC-BY-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:University libraries in Canada",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Reference_books_in_Sanko_Library_1.jpg/1920px-Reference_books_in_Sanko_Library_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Reference books in Sanko Library 1.jpg",
+      "author": "Eugene Ormandy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reference_books_in_Sanko_Library_1.jpg",
+      "text": "File:Reference books in Sanko Library 1.jpg Reference books in Sanko Library. Taken in WikipediaSanko vol.1 Category:CC-BY-SA-4.0 Category:Japan photographs taken on 2023-06-09 Category:June 2023 in Tokyo Category:Libraries in Japan photographed in 2023 Category:Sanko Library Category:Self-published work",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Serpentine_Gallery_Pavilion_2024%2C_%22Library_of_unread_books%22_-_geograph.org.uk_-_7797373.jpg/1920px-Serpentine_Gallery_Pavilion_2024%2C_%22Library_of_unread_books%22_-_geograph.org.uk_-_7797373.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Serpentine Gallery Pavilion 2024, \"Library of unread books\" - geograph.org.uk - 7797373.jpg",
+      "author": "David Hawgood",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Serpentine_Gallery_Pavilion_2024,_%22Library_of_unread_books%22_-_geograph.org.uk_-_7797373.jpg",
+      "text": "File:Serpentine Gallery Pavilion 2024, \"Library of unread books\" - geograph.org.uk - 7797373.jpg Serpentine Gallery Pavilion 2024, \"Library of unread books\"  Category:CC-BY-SA-2.0 Category:Images from Geograph Britain and Ireland Category:Serpentine Gallery Pavilion 2024",
+      "query": "library books"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/South_Dade_Regional_Library_damaged_books.jpg/1920px-South_Dade_Regional_Library_damaged_books.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "South Dade Regional Library damaged books.jpg",
+      "author": "Miami-Dade Public Library System: Annual report, 1991-92-https://cdm17273.conten",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:South_Dade_Regional_Library_damaged_books.jpg",
+      "text": "File:South Dade Regional Library damaged books.jpg Wind swept books at South Dade Regional foliage in the aftermath of Hurricane Andrew. Cropped image from Miami-Dade Public Library System: Annual report, 1991-1992 Category:1992 in Miami Category:CC-BY-3.0 Category:Cutler Bay, Florida Category:Damaged books Category:Files with coordinates missing SDC location of creation Category:Hurricane Andrew aftermath in Florida Category:Libraries in Miami, Florida Category:Libraries photographed in 1992 Category:Photographs taken on 1992-08-25",
+      "query": "library books"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Zevulun_Hammer_library_books_2_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Zevulun Hammer library books 2 2019.jpg",
+      "author": "DGtal",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Zevulun_Hammer_library_books_2_2019.jpg",
+      "text": "File:Zevulun Hammer library books 2 2019.jpg Books in Zevulun Hammer library in Lod. Some of the books belong to \"Ledorot' main library that was being renovated at the time. Category:2019 in Lod Category:CC-BY-SA-4.0 Category:Israel photographs taken on 2019-08-06 Category:Libraries in Israel photographed in 2019 Category:Library bookshelves in Israel Category:Self-published work Category:Zevulun Hammer library",
+      "query": "library books"
      }
     ],
-    "updated": "2026-12-23T09:03:17+00:00",
-    "image_version": 3,
+    "updated": "2026-12-23T09:15:54+00:00",
+    "image_version": 4,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "series:watts hall north carolina school of science and mathematics watts hillandale durham nc",
-     "title:watts hall north carolina school of science and mathematics watts hillandale durham nc 48955023671"
+     "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:a public high school teacher in a classroom in the united states",
+     "title:a public high school teacher in a classroom in the united states 08"
     ],
-    "rerender": "new_photo"
+    "image_is_art": false
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -3678,7 +4388,15 @@
   {
    "at": "2026-12-23T09:05:56+00:00",
    "msg": "Updated (next_photo): 10.1186/s40594-026-00670-7"
+  },
+  {
+   "at": "2026-12-23T09:14:38+00:00",
+   "msg": "Updated (new_photo): 10.1007/s11858-026-01879-0"
+  },
+  {
+   "at": "2026-12-23T09:15:54+00:00",
+   "msg": "Updated (new_photo): 10.1007/s11858-026-01878-1"
   }
  ],
- "updated": "2026-12-23T09:05:56+00:00"
+ "updated": "2026-12-23T09:15:54+00:00"
 }
