@@ -349,6 +349,7 @@ function renderDrafts() {
         <div class="actions">
           ${p.kind === "custom" ? "" : `<button data-act="next_photo" ${po.rerender ? "disabled" : ""}>Next photo</button>`}
           <button data-act="plain" ${po.rerender ? "disabled" : ""}>${p.kind === "custom" ? "Rebuild photo" : "Plain card"}</button>
+          <button data-act="upload" ${po.rerender ? "disabled" : ""}>Upload photo</button><input type="file" accept="image/*" data-upload hidden>
           <a class="btn" href="${esc(imageUrl(p))}" download="${esc((po.image || "photo.jpg").split("/").pop())}">Download photo</a></div></div>
       <div>${paperHead(p)}
         <label>Post title</label><input type="text" data-f="title" value="${esc(po.title)}">
@@ -377,6 +378,35 @@ function renderDrafts() {
   }));
   el.querySelectorAll("[data-act]").forEach((b) => (b.onclick = () => draftAction(b.closest(".card"), b.dataset.act, b)));
 }
+/* Your own photo for a draft: it goes into the same frame, in place of the found photo. */
+function uploadDraftPhoto(card, doi, apply) {
+  const input = card.querySelector("[data-upload]");
+  input.value = "";
+  input.onchange = async () => {
+    const file = input.files[0]; if (!file) return;
+    if (state.mode === "preview") return toast("Connect the Studio to GitHub first, so the photo can be saved.", 5000);
+    const credit = (window.prompt("Photo credit, shown small at the bottom (who took it, licence). Leave empty for none.", "") || "").trim();
+    const img = new Image();
+    img.onload = async () => {
+      const stamp = new Date().toISOString().replace(/[-:T]/g, "").slice(0, 12);
+      const path = `images/uploads/${doi.toLowerCase().replace(/[^a-z0-9]+/g, "-").slice(0, 50)}-${stamp}.jpg`;
+      toast("Uploading your photo…", 3000);
+      try {
+        const content = await imageToJpegB64(img);
+        if (state.mode === "local") await api("/api/upload", { path, content });
+        else { const c = cfg(); await gh(`/repos/${c.repo}/contents/${path}`, { method: "PUT", body: JSON.stringify({ message: `Studio: your photo for ${doi}`, content, branch: c.branch }) }); }
+      } catch (e) { return toast(`Photo not uploaded: ${e.message}`, 6000); }
+      await mutate(`your photo for ${doi}`, (lib) => {
+        const p = lib.papers[doi]; apply(p);
+        Object.assign(p.post, { custom_image: path, photo_credit: credit || null, rerender: p.kind === "custom" ? "image" : "upload" });
+      });
+      toast("Photo uploaded. It shows in the frame here in about two minutes.", 5000); watchRerenders();
+    };
+    img.onerror = () => toast("That file could not be read as a picture.", 5000);
+    img.src = URL.createObjectURL(file);
+  };
+  input.click();
+}
 function fullText(po) { return `${po.title}\n\n${po.intro}\n\n${po.footer}\n\n${(po.hashtags || []).join(" ")}`; }
 function readDraft(card) {
   const get = (f) => card.querySelector(`[data-f=${f}]`).value.trim();
@@ -398,8 +428,9 @@ function draftAction(card, act, btn) {
       return mutate(`approve ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].status = "approved"; });
     case "unapprove": return mutate(`unapprove ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].status = "drafted"; });
     case "rewrite": return mutate(`rewrite text ${doi}`, (lib) => { lib.papers[doi].post.rerender = "both"; });
+    case "upload": return uploadDraftPhoto(card, doi, apply);
     case "next_photo": case "title_page": case "plain":
-      return mutate(`photo (${act}) ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].post.rerender = lib.papers[doi].kind === "custom" ? "image" : act; })
+      return mutate(`photo (${act}) ${doi}`, (lib) => { const p = lib.papers[doi]; apply(p); if (p.kind !== "custom") { delete p.post.custom_image; delete p.post.photo_credit; } p.post.rerender = p.kind === "custom" ? "image" : act; })
         .then(() => { toast(act === "next_photo" ? "Finding another photo. It replaces this one here in about two minutes." : "Making the plain card. It shows here in about two minutes.", 5000); watchRerenders(); });
     case "copy": navigator.clipboard.writeText(fullText(d)).then(() => toast("Post text copied"), () => toast("Copying is blocked here; select the text and copy it by hand.")); return;
     case "posted": return mutate(`mark posted ${doi}`, (lib) => { const p = lib.papers[doi]; apply(p); p.status = "posted"; p.posted_at = nowIso(); });

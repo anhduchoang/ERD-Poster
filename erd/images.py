@@ -474,6 +474,17 @@ def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None 
     cands = post.get("image_candidates")
     title = paper_title(p)
 
+    if force_kind == "upload" and post.get("custom_image") and (ROOT / post["custom_image"]).exists():
+        try:
+            pic = Image.open(ROOT / post["custom_image"]).convert("RGB")
+            credit = post.get("photo_credit") or settings["site_name"]
+            render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p), kind="photo",
+                   picture=pic, out=out)
+            return {"image": f"images/{name}", "image_kind": "upload", "image_credit": credit,
+                    "image_source_url": None, "image_keys": [], "image_candidates": cands or []}
+        except Exception as e:
+            print(f"Your photo could not be used: {e}")
+
     if force_kind in (None, "photo", "title_page"):
         if cands is None:
             cands = find_photos(p, settings)

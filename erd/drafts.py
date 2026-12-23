@@ -39,8 +39,10 @@ def work(p: dict, what: str, settings: dict, avoid: set | None = None) -> tuple[
         idx, kind = post.get("image_index", -1) + 1, "photo"
     elif what == "new_photo":  # first photo no other post uses
         idx, kind = 0, "photo"
-    elif what in ("title_page", "plain"):
+    elif what in ("title_page", "plain", "upload"):
         kind = what
+    elif what != "new" and post.get("image_kind") == "upload":
+        kind = "upload"
     elif what != "new" and post.get("image_kind") == "photo":
         idx, kind = post.get("image_index", 0), "photo"
     elif what != "new" and post.get("image_kind") == "plain":
