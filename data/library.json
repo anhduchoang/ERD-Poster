@@ -329,7 +329,8 @@
       "query": "teacher classroom"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1186/s40594-026-00670-7": {
@@ -1091,7 +1092,8 @@
       "query": "university students"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -1371,7 +1373,8 @@
       "query": "mathematics classroom"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -1539,7 +1542,8 @@
      "series:barchart math classroom",
      "title:barchart math classroom 001"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1016/j.tate.2026.105960": {
@@ -1707,7 +1711,8 @@
      "series:classroom in nesin matematik k y",
      "title:classroom in nesin matematik k y"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1111/bjet.70105": {
@@ -1874,7 +1879,8 @@
      "series:classroom blackboard at cornell university ithaca ny",
      "title:classroom blackboard at cornell university ithaca ny 25"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1038/s41539-026-00478-8": {
@@ -2633,7 +2639,8 @@
       "query": "teacher teaching"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1007/s10649-026-10596-0": {
@@ -2968,7 +2975,8 @@
      "series:north florida community college mathematics classrooms",
      "title:north florida community college mathematics classrooms"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -3843,7 +3851,8 @@
      "series:a public high school teacher in a classroom in the united states",
      "title:a public high school teacher in a classroom in the united states 08"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -4083,7 +4092,8 @@
       "query": "university lecture"
      }
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   },
   "10.1186/s41239-019-0176-8": {
@@ -4252,7 +4262,8 @@
      "series:anatomy lecture theatre edinburgh university geograph org uk",
      "title:anatomy lecture theatre edinburgh university geograph org uk 1518594"
     ],
-    "image_is_art": false
+    "image_is_art": false,
+    "rerender": "image"
    }
   }
  },
