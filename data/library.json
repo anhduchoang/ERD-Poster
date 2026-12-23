@@ -44,7 +44,7 @@
    "post": {
     "intro": "Teachers are expected to keep learning throughout their careers, and that depends partly on being able to take an honest, thoughtful look at their own strengths and gaps. Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen and Reeta Neittaanmäki explore this in Teaching and Teacher Education (2026). They ask about Finnish student teachers' capacity to develop self-assessment literacy: the ability to reflect on one's competence and development using assessment criteria, assessment data and feedback.\n\nThe researchers used mixed methods, looking at both accuracy and reflection. They analysed self-assessments and teacher assessments of 253 students. They also examined reflections from a selected focus group of 28, collected before and after the teacher assessment.\n\nSelf-assessment accuracy increased with competence level. However, even high-performing student teachers showed some miscalibration, meaning their own judgements did not fully match their competence as assessed. The reflections also revealed deficiencies in the student teachers' levels of reflection, even though they had external feedback to support them.\n\nFor those of us who work with future teachers, this is a useful reminder that giving feedback may not be enough on its own to prompt deeper reflection. The authors conclude that teacher education needs further development around self-assessment literacy. This is something to consider when planning how students work with criteria, assessment information and feedback.\n\nHow do you help student teachers, or your own colleagues and learners, move from receiving feedback to really reflecting on it? Share your experiences in the comments.",
     "title": "How Well Can Student Teachers Assess Their Own Competence?",
-    "image_source_url": "https://www.flickr.com/photos/46021126@N00/15226908608",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg",
     "image_index": 0,
     "hashtags": [
      "#EducationalResearch",
@@ -58,10 +58,276 @@
     "image": "images/10-1016-j-tate-2026-105951.jpg",
     "writer": "claude",
     "footer": "Paper: Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen et al. (2026). Exploring Student Teachers’ Capacity for Developing Their Self-Assessment Literacy. Teaching and Teacher Education.\nRead it: https://doi.org/10.1016/j.tate.2026.105951 (open access)",
-    "image_credit": "Photo: IQRemix, CC BY-SA 2.0, via Openverse (flickr).",
-    "updated": "2026-12-23T08:40:24+00:00",
-    "image_version": 1,
-    "rerender": "new_photo"
+    "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+    "updated": "2026-12-23T08:56:56+00:00",
+    "image_version": 2,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg/1920px-A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:a public high school math teacher in a classroom in the united states 11"
+    ],
+    "image_candidates": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg/1920px-A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school math teacher in a classroom in the United States 11.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg",
+      "text": "File:A public high school math teacher in a classroom in the United States 11.jpg A public high school math teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/A_public_high_school_science_teacher_in_a_classroom_in_the_United_States_15.jpg/1920px-A_public_high_school_science_teacher_in_a_classroom_in_the_United_States_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school science teacher in a classroom in the United States 15.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_science_teacher_in_a_classroom_in_the_United_States_15.jpg",
+      "text": "File:A public high school science teacher in a classroom in the United States 15.jpg A public high school science teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/A_public_high_school_teacher_in_a_classroom_in_the_United_States_01.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 01.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_01.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 01.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/A_public_high_school_teacher_in_a_classroom_in_the_United_States_03.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 03.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_03.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 03.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/A_public_high_school_teacher_in_a_classroom_in_the_United_States_04.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 04.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_04.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 04.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/A_public_high_school_teacher_in_a_classroom_in_the_United_States_05.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 05.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_05.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 05.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/A_public_high_school_teacher_in_a_classroom_in_the_United_States_06.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 06.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_06.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 06.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/A_public_high_school_teacher_in_a_classroom_in_the_United_States_07.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 07.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_07.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 07.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 08.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 08.jpg A public high school teacher surrounded by students in a classroom in the United States Category:CC-BY-4.0 Category:Classrooms Category:Secondary school teachers Category:Self-published work Category:Students",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/A_public_high_school_teacher_in_a_classroom_in_the_United_States_12.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 12.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_12.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 12.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/A_public_high_school_teacher_in_a_classroom_in_the_United_States_13.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 13.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_13.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 13.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/A_public_high_school_teacher_in_a_classroom_in_the_United_States_16.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 16.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_16.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 16.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/A_public_high_school_teacher_in_a_classroom_in_the_United_States_17.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_17.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 17.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_17.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 17.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/A_public_high_school_teacher_in_a_classroom_in_the_United_States_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "A public high school teacher in a classroom in the United States 18.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_18.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 18.jpg A public high school teacher in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_teacher_present_on_the_day_for_the_reading_Wikipedia_in_the_classroom_program.jpg/1920px-A_teacher_present_on_the_day_for_the_reading_Wikipedia_in_the_classroom_program.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A teacher present on the day for the reading Wikipedia in the classroom program.jpg",
+      "author": "Zilzy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_teacher_present_on_the_day_for_the_reading_Wikipedia_in_the_classroom_program.jpg",
+      "text": "File:A teacher present on the day for the reading Wikipedia in the classroom program.jpg a teacher present on the day for the reading Wikipedia in the classroom program Category:CC-BY-SA-4.0 Category:Reading Wikipedia in the Classroom Abuja Category:Reading Wikipedia in the classroom Category:Reading Wikipedia in the classroom in Nigeria 2023 Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Classroom_-_Teacher_with_Hat_On_-_Loxton_Historical_Village_%282020-10-22_09.30.09_by_Michael_Coghlan%29.jpg/1920px-Classroom_-_Teacher_with_Hat_On_-_Loxton_Historical_Village_%282020-10-22_09.30.09_by_Michael_Coghlan%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom - Teacher with Hat On - Loxton Historical Village (2020-10-22 09.30.09 by Michael Coghlan).jpg",
+      "author": "Michael Coghlan from Adelaide, Australia",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_-_Teacher_with_Hat_On_-_Loxton_Historical_Village_(2020-10-22_09.30.09_by_Michael_Coghlan).jpg",
+      "text": "File:Classroom - Teacher with Hat On - Loxton Historical Village (2020-10-22 09.30.09 by Michael Coghlan).jpg  Category:Australia photographs taken on 2020-10-22 Category:CC-BY-SA-2.0 Category:Classrooms in South Australia Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:Loxton Historical Village Category:October 2020 in South Australia Category:Photographs by Michael Coghlan Category:School desks Category:Teacher's desk",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Classroom_people_with_teacher.jpg/1920px-Classroom_people_with_teacher.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom people with teacher.jpg",
+      "author": "Ryan Hagerty",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_people_with_teacher.jpg",
+      "text": "File:Classroom people with teacher.jpg \nImage title: Classroom people with teacher\nImage from Public domain images website, http://www.public-domain-image.com/full-image/people-public-domain-images-pictures/crowd-public-domain-images-pictures/classroom-people-with-teacher.jpg.html Category:Classrooms Category:Images by Ryan Hagerty Category:Images uploaded by Fæ Category:PD US FWS Category:Public-domain-image.com",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Education%2C_school%2C_classroom%2C_blackboard%2C_teacher_Fortepan_3612.jpg/1920px-Education%2C_school%2C_classroom%2C_blackboard%2C_teacher_Fortepan_3612.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Education, school, classroom, blackboard, teacher Fortepan 3612.jpg",
+      "author": "FOTO:Fortepan — ID 3612: Adományozó/Donor: Unknown.",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Education,_school,_classroom,_blackboard,_teacher_Fortepan_3612.jpg",
+      "text": "File:Education, school, classroom, blackboard, teacher Fortepan 3612.jpg Tags: education, school, classroom, blackboard, teacher Category:1923 black and white photographs Category:Classrooms Category:Images from Fortepan Category:Images uploaded by Fæ Category:PD-anon-70-EU Category:PD-anon-expired Category:People with blackboards",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Image_of_the_Reading_Wikipedia_in_the_Classroom_teachers_guide_in_Dagbani.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Image of the Reading Wikipedia in the Classroom teachers guide in Dagbani.jpg",
+      "author": "Fatawu25",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Image_of_the_Reading_Wikipedia_in_the_Classroom_teachers_guide_in_Dagbani.jpg",
+      "text": "File:Image of the Reading Wikipedia in the Classroom teachers guide in Dagbani.jpg Image of the Reading Wikipedia in the Classroom teachers guide in Dagbani language in the Northern Region of Ghana Category:CC-BY-SA-4.0 Category:Reading Wikipedia in the classroom in Ghana 2022 Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Localizing_Reading_Wikipedia_in_the_Classroom_Teacher%27s_Guide.jpg/1920px-Localizing_Reading_Wikipedia_in_the_Classroom_Teacher%27s_Guide.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Localizing Reading Wikipedia in the Classroom Teacher's Guide.jpg",
+      "author": "Irvin Parco Sto. Tomas",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Localizing_Reading_Wikipedia_in_the_Classroom_Teacher%27s_Guide.jpg",
+      "text": "File:Localizing Reading Wikipedia in the Classroom Teacher's Guide.jpg Localizing Reading Wikipedia in the Classroom Teacher's Guide Category:CC-BY-SA-4.0 Category:Reading Wikipedia in the Classroom in the Philippines initiatives Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Public_high_school_teachers_in_a_classroom_in_the_United_States_10.jpg/1920px-Public_high_school_teachers_in_a_classroom_in_the_United_States_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Public high school teachers in a classroom in the United States 10.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Public_high_school_teachers_in_a_classroom_in_the_United_States_10.jpg",
+      "text": "File:Public high school teachers in a classroom in the United States 10.jpg Public high school teachers in a classroom in the United States Category:CC-BY-4.0 Category:Secondary school teachers Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Reading_Wikipedia_in_the_Classroom_Morocco_-_Visiting_teacher_-_AL_HOCEIMA_city_-_Dec_2022_-_Brahim_FARAJI_8.jpg/1920px-Reading_Wikipedia_in_the_Classroom_Morocco_-_Visiting_teacher_-_AL_HOCEIMA_city_-_Dec_2022_-_Brahim_FARAJI_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Reading Wikipedia in the Classroom Morocco - Visiting teacher - AL HOCEIMA city - Dec 2022 - Brahim FARAJI 8.jpg",
+      "author": "Brahim FARAJI",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reading_Wikipedia_in_the_Classroom_Morocco_-_Visiting_teacher_-_AL_HOCEIMA_city_-_Dec_2022_-_Brahim_FARAJI_8.jpg",
+      "text": "File:Reading Wikipedia in the Classroom Morocco - Visiting teacher - AL HOCEIMA city - Dec 2022 - Brahim FARAJI 8.jpg Reading Wikipedia in the Classroom Morocco - Visiting teacher - AL HOCEIMA city - Dec 2022 - Brahim FARAJI 8 Category:Al-Khwarizmi High School - Al Hoceima Directorate Category:CC-BY-SA-4.0 Category:Reading Wikipedia in the Classroom in Morocco 2022 Category:Reading Wikipedia in the classroom Category:Self-published work Category:Taken with Infinix Note 7 Lite Category:Teacher Visits: Assessing the Impact of RWC in Morocco",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/School%2C_classroom%2C_bench%2C_teacher_Fortepan_25484.jpg/1920px-School%2C_classroom%2C_bench%2C_teacher_Fortepan_25484.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "School, classroom, bench, teacher Fortepan 25484.jpg",
+      "author": "FOTO:Fortepan — ID 25484: Adományozó/Donor: Angyalföldi Helytörténeti Gyűjtemény",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:School,_classroom,_bench,_teacher_Fortepan_25484.jpg",
+      "text": "File:School, classroom, bench, teacher Fortepan 25484.jpg Tags: school, classroom, bench, teacher Category:1960 black and white photographs of people Category:CC-BY-SA-3.0 Category:Classrooms Category:Images from Fortepan Category:Images uploaded by Fæ Category:Unidentified schools",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg/1920px-Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students and teacher in a high school classroom in North Carolina 07.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg",
+      "text": "File:Students and teacher in a high school classroom in North Carolina 07.jpg Students and teacher in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Educators Category:Secondary school students Category:Self-published work",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Teacher_and_students_in_day_school_classroom_-_NARA_-_295151.tif/lossy-page1-1920px-Teacher_and_students_in_day_school_classroom_-_NARA_-_295151.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teacher and students in day school classroom - NARA - 295151.tif",
+      "author": "Unknown authorUnknown author or not provided",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_and_students_in_day_school_classroom_-_NARA_-_295151.tif",
+      "text": "File:Teacher and students in day school classroom - NARA - 295151.tif  Category:Artworks without Wikidata item Category:CC-PD-Mark Category:High-resolution TIFF images from the National Archives and Records Administration Category:Images from the National Archives and Records Administration Category:Media contributed by the National Archives and Records Administration Category:NARA TIF images with categorized JPGs Category:PD US Government Category:Template Unknown (author) Category:US National Archives location: other Category:US National Archives series: Central Classified Files, compiled 19",
+      "query": "teacher classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Teacher_in_Seattle_classroom%2C_circa_1980s_%2853971134951%29.jpg/1920px-Teacher_in_Seattle_classroom%2C_circa_1980s_%2853971134951%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teacher in Seattle classroom, circa 1980s (53971134951).jpg",
+      "author": "Seattle Municipal Archives from Seattle, WA",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_in_Seattle_classroom,_circa_1980s_(53971134951).jpg",
+      "text": "File:Teacher in Seattle classroom, circa 1980s (53971134951).jpg Teacher in public school classroom, Seattle, Washington, circa 1980s. Category:CC-BY-2.0 Category:Children of Washington (state) Category:Flickr images reviewed by FlickreviewR 2 Category:Male educators from the United States Category:Men at work in Washington (state) Category:School classrooms in the United States Category:Seattle Municipal Archives via Flickr Category:Seattle Public Schools Category:Seattle in the 1980s Category:Unidentified locations in Seattle, Washington",
+      "query": "teacher classroom"
+     }
+    ]
    }
   },
   "10.1186/s40594-026-00670-7": {
@@ -108,8 +374,8 @@
    "post": {
     "intro": "Many real-world challenges call for science, technology, engineering and mathematics to work together. Yet in K–8 classrooms, science and math are often taught separately, and teachers frequently lack the knowledge and structured support needed to bring them together. So how might professional development help teachers make meaningful connections between them?\n\nTeruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo and Mitchell Nathan explored this question in the International Journal of STEM Education (2026). Using design-based research, an approach in which a design is developed and refined iteratively, they studied a professional development model with 107 K–8 teachers at four sites in a western U.S. state. Nanoscience provided an authentic setting for making links between math and science visible. The researchers compared teachers' integrated science and math knowledge before and after, and analyzed videos, reflections, instructional artifacts and field notes.\n\nTeachers showed statistically significant knowledge gains at all four sites. The qualitative findings showed mathematical reasoning helping to explain scientific phenomena, while science gave math ideas a sense of purpose. These patterns were associated with scaffolded tasks, authentic contexts, technological tools and a planned sequence for bringing each discipline to the foreground. Teachers also reported greater confidence and identified concrete possibilities for their classrooms.\n\nFor those planning professional learning, the study offers two frameworks, one for content integration and one for pedagogical integration. They are not a single recipe. Instead, they describe how context, sequencing, disciplinary practices and teaching supports might be coordinated, with pedagogy embedded in rich content.\n\n**Over to you:** Where have you seen science and math connect in a way that truly deepened understanding of both, and what made it work?",
     "title": "Connecting Science and Math: What Helped K–8 Teachers Learn",
-    "image_source_url": "https://www.flickr.com/photos/22490717@N02/52770780865",
-    "image_index": 1,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
+    "image_index": 4,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -122,15 +388,226 @@
     "image": "images/10-1186-s40594-026-00670-7.jpg",
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
-    "image_credit": "Photo: archer10 (Dennis), CC BY-SA 2.0, via Openverse (flickr).",
-    "updated": "2026-12-23T08:49:42+00:00",
-    "image_version": 2,
+    "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
+    "updated": "2026-12-23T08:57:09+00:00",
+    "image_version": 3,
     "image_keys": [
-     "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
-     "https://www.flickr.com/photos/22490717@N02/52770780865",
-     "title:ri 01644 ssv oliver hazard perry"
+     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 41258590985"
     ],
-    "rerender": "new_photo"
+    "image_candidates": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg",
+      "text": "File:Classroom blackboard at Cornell University, Ithaca, NY 25.jpg A classroom, Cornell University. Ithaca, New York, United States Category:Blackboards in New York (state) Category:CC-BY-SA-4.0 Category:Photographs by LBM1948 Category:Photographs of mathematical formulas Category:Rockefeller Hall (Cornell University) Category:Self-published work",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg",
+      "text": "File:Classroom in Nesin Matematik Köyü.jpg Classroom in Nesin Matematik Köyü Category:2018 in İzmir Category:CC-BY-SA-4.0 Category:Classrooms in Turkey Category:Files with coordinates missing SDC location of creation Category:Nesin Mathematics Village Category:Self-published work Category:Taken with iPhone 8 Category:Turkey photographs taken on 2018-02-18",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg",
+      "text": "File:Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg Title: Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class\nAbstract/medium: 1 photographic print : cyanotype. Category:CC-PD-Mark Category:Images from the Library of Congress Category:Images uploaded by Fæ Category:PD-old-70-expired Category:Photographs by Frances Benjamin Johnston",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
+      "text": "File:Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg Built in 1945 as a dorm for nurses and classroom space for the nursing school.  Today a dormitory and language classrooms. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (41258590985).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (41258590985).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG",
+      "text": "File:North Florida Community College Mathematics Classrooms.JPG North Florida Community College, Madison, Madison County, Florida Category:2014 Florida photos by Mjrmtg taken with Sony DSC-W620 Category:2014 in Madison, Florida Category:CC-BY-SA-3.0 Category:Educational institutions in the United States photographed in 2014 Category:Files with coordinates missing SDC location of creation Category:Higher education mathematics buildings Category:January 2014 in Florida Category:Lamp posts in Florida Category:North Florida College Category:Self-published work Category:United States photographs ta",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Washington%2C_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Washington, D.C. public school classroom scenes - \"mathematical geography\" LCCN2001703707.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
+      "text": "File:Washington, D.C. public school classroom scenes - \"mathematical geography\" LCCN2001703707.jpg Title: Washington, D.C. public school classroom scenes - \"mathematical geography\"\nAbstract/medium: 1 photographic print : cyanotype. Category:CC-PD-Mark Category:Images from the Library of Congress Category:Images uploaded by Fæ Category:PD-old-70-expired Category:PD-old missing SDC copyright status Category:Photographs by Frances Benjamin Johnston",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954397863%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954397863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954397863).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954397863).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954397863).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954498328%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954498328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954498328).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954498328).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954498328).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954949051%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954949051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954949051).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954949051).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954949051).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955036791%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955036791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955036791).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955036791).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955036791).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955053376%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955053376%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955053376).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955053376).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955053376).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955213417%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955213417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955213417).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955213417).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955213417).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955244662%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955244662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955244662).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955244662).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955244662).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955245417%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955245417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955245417).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955245417).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955245417).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E6%9D%B1%E4%BA%AC%E5%A5%B3%E5%AD%90%E9%AB%98%E7%AD%89%E5%B8%AB%E7%AF%84%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%AD%A6%E6%95%99%E5%AE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "東京女子高等師範学校数学教室.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E5%A5%B3%E5%AD%90%E9%AB%98%E7%AD%89%E5%B8%AB%E7%AF%84%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%AD%A6%E6%95%99%E5%AE%A4.jpg",
+      "text": "File:東京女子高等師範学校数学教室.jpg 東京女子高等師範学校数学教室 Category:Classrooms in Japan Category:Japan in the 1930s Category:Mathematical education in Japan Category:PD-1996 (with a reason) Category:PD-Japan-oldphoto Category:Template Unknown (author) Category:Tokyo Women's Higher Normal School",
+      "query": "mathematics classroom"
+     }
+    ]
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -175,8 +652,8 @@
    "post": {
     "intro": "How does teachers' professional knowledge grow when they plan, discuss and reflect on lessons together, especially across schools, roles and countries? In a new article in ZDM, Arne Jakobsen and Mercy Kazima explore this question through Lesson Study, an approach to professional development built around collaborative work on lessons.\n\nThe study draws on a North–South collaboration between Norwegian and Malawian project teams, which ran from 2016 to 2022 and aimed to strengthen mathematics teaching in the early years of primary education in Malawi. The project involved 138 teachers from a rural area. The authors analysed teachers' lesson plans and notebook reflections, along with written reflections from project team members. They looked at learning at four levels: within Lesson Study groups, between groups, between teachers and the project team, and between the two national teams.\n\nThe findings show learning at each level. Within their groups, teachers moved from seeing teaching mainly as passing on knowledge towards approaches that emphasise learners' active engagement with mathematical tasks. Sharing research lessons across groups helped teachers pick up instructional strategies and reflect on their own practice. Working with the project team refined lesson design and brought context-specific practices to light. The Norwegian and Malawian teams also learned from each other about carrying out Lesson Study and teaching mathematics where resources are limited.\n\nWhy does this matter? The study highlights Lesson Study as a shared space where people with different professional perspectives can meet and learn from one another. For school leaders and teacher educators, it suggests that opportunities for exchange beyond a single teacher group may be worth planning for. It also shows the potential of Lesson Study in international teacher education partnerships, where learning can travel in more than one direction.\n\nOver to you: when you have worked with colleagues on a lesson, whose perspective changed your thinking the most, and what did you do differently afterwards?",
     "title": "What Can Teachers Learn Together Through Lesson Study in Malawi?",
-    "image_source_url": "https://www.flickr.com/photos/66944824@N05/16790311779",
-    "image_index": 0,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
+    "image_index": 6,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -189,10 +666,226 @@
     "image": "images/10-1007-s11858-026-01879-0.jpg",
     "writer": "claude",
     "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
-    "image_credit": "Photo: Ittmust, CC BY 2.0, via Openverse (flickr).",
-    "updated": "2026-12-23T08:40:37+00:00",
-    "image_version": 1,
-    "rerender": "new_photo"
+    "image_credit": "Photo: Warren LeMay from Cullowhee, NC, United States, CC0, via Wikimedia Commons.",
+    "updated": "2026-12-23T08:57:21+00:00",
+    "image_version": 2,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954959071"
+    ],
+    "image_candidates": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg",
+      "text": "File:Classroom blackboard at Cornell University, Ithaca, NY 25.jpg A classroom, Cornell University. Ithaca, New York, United States Category:Blackboards in New York (state) Category:CC-BY-SA-4.0 Category:Photographs by LBM1948 Category:Photographs of mathematical formulas Category:Rockefeller Hall (Cornell University) Category:Self-published work",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg",
+      "text": "File:Classroom in Nesin Matematik Köyü.jpg Classroom in Nesin Matematik Köyü Category:2018 in İzmir Category:CC-BY-SA-4.0 Category:Classrooms in Turkey Category:Files with coordinates missing SDC location of creation Category:Nesin Mathematics Village Category:Self-published work Category:Taken with iPhone 8 Category:Turkey photographs taken on 2018-02-18",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg",
+      "text": "File:Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg Title: Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class\nAbstract/medium: 1 photographic print : cyanotype. Category:CC-PD-Mark Category:Images from the Library of Congress Category:Images uploaded by Fæ Category:PD-old-70-expired Category:Photographs by Frances Benjamin Johnston",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
+      "text": "File:Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg Built in 1945 as a dorm for nurses and classroom space for the nursing school.  Today a dormitory and language classrooms. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (41258590985).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (41258590985).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg",
+      "text": "File:Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg Constructed in 1986, Hunt Hall was built as a residence hall for students, and also contains a large classroom.  The building was named for Governor Hunt, whom oversaw the founding of the school and expansion of the state's expansive public university system. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG",
+      "text": "File:North Florida Community College Mathematics Classrooms.JPG North Florida Community College, Madison, Madison County, Florida Category:2014 Florida photos by Mjrmtg taken with Sony DSC-W620 Category:2014 in Madison, Florida Category:CC-BY-SA-3.0 Category:Educational institutions in the United States photographed in 2014 Category:Files with coordinates missing SDC location of creation Category:Higher education mathematics buildings Category:January 2014 in Florida Category:Lamp posts in Florida Category:North Florida College Category:Self-published work Category:United States photographs ta",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Washington%2C_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Washington, D.C. public school classroom scenes - \"mathematical geography\" LCCN2001703707.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
+      "text": "File:Washington, D.C. public school classroom scenes - \"mathematical geography\" LCCN2001703707.jpg Title: Washington, D.C. public school classroom scenes - \"mathematical geography\"\nAbstract/medium: 1 photographic print : cyanotype. Category:CC-PD-Mark Category:Images from the Library of Congress Category:Images uploaded by Fæ Category:PD-old-70-expired Category:PD-old missing SDC copyright status Category:Photographs by Frances Benjamin Johnston",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954397863%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954397863%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954397863).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954397863).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954397863).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954498328%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954498328%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954498328).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954498328).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954498328).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954949051%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954949051%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954949051).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954949051).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954949051).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955036791%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955036791%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955036791).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955036791).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955036791).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955053376%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955053376%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955053376).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955053376).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955053376).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955213417%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955213417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955213417).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955213417).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955213417).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955244662%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955244662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955244662).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955244662).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955244662).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955245417%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955245417%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955245417).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955245417).jpg",
+      "text": "File:Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955245417).jpg Built in 1909, this was the original main building of the hospital, home to the lobby, offices, and support facilities for the complex.  Today, it is a large classroom and office building, and still maintains its original, exquisitely detailed lobby and exterior details. Category:CC-Zero Category:Files with coordinates missing SDC location of creation Category:Flickr images reviewed by FlickreviewR 2 Category:North Carolina School of Science and Mathematics",
+      "query": "mathematics classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/%E6%9D%B1%E4%BA%AC%E5%A5%B3%E5%AD%90%E9%AB%98%E7%AD%89%E5%B8%AB%E7%AF%84%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%AD%A6%E6%95%99%E5%AE%A4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "東京女子高等師範学校数学教室.jpg",
+      "author": "Unknown authorUnknown author",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E4%BA%AC%E5%A5%B3%E5%AD%90%E9%AB%98%E7%AD%89%E5%B8%AB%E7%AF%84%E5%AD%A6%E6%A0%A1%E6%95%B0%E5%AD%A6%E6%95%99%E5%AE%A4.jpg",
+      "text": "File:東京女子高等師範学校数学教室.jpg 東京女子高等師範学校数学教室 Category:Classrooms in Japan Category:Japan in the 1930s Category:Mathematical education in Japan Category:PD-1996 (with a reason) Category:PD-Japan-oldphoto Category:Template Unknown (author) Category:Tokyo Women's Higher Normal School",
+      "query": "mathematics classroom"
+     }
+    ]
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -723,7 +1416,7 @@
    "post": {
     "intro": "What happens when generative AI meets embodied learning, where learners' actions and experiences are part of how they learn? HuanHuan Yin, Kaidan Deng and Xiaoqing Gu ask how GenAI is being used in this area, how these learning experiences are designed, and what outcomes researchers are measuring. Their review appears in npj Science of Learning (2026).\n\nThe authors systematically reviewed 39 empirical studies, found by searching four databases and tracking citations. All were published in 2025 or 2026, and nearly three-quarters took place in higher education.\n\nThree design patterns kept appearing: AI-mediated simulation and role-play, AI-scaffolded exploration and inquiry, and AI-enabled feedback and regulation. GenAI most often acted as an instructional support or as a role-play partner in virtual settings. Richer forms of physical, sensory and movement-based engagement remained uncommon.\n\nThe studies were mostly experimental, used small to medium samples and involved brief interventions. They most often reported cognitive and perception-related outcomes, while behaviour was assessed less often.\n\nWhy does this matter for practice? The three patterns offer a useful vocabulary for planning or discussing activities: are learners rehearsing a role, investigating something, or receiving feedback to guide what they do? The review also invites care. With so much of the research based in higher education and on brief interventions, we should be cautious about assuming the same applies in other settings or lasts over time. The authors highlight the need to examine how learners' actions and use of AI support during these tasks relate to longer-term learning.\n\n💬 Where could an AI role-play partner, inquiry support or feedback tool fit into your teaching, and what would you want learners to actually do?",
     "title": "Generative AI and Embodied Learning: What Do 39 Studies Show?",
-    "image_source_url": "https://www.flickr.com/photos/88876166@N00/51938459461",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
     "image_index": 0,
     "hashtags": [
      "#EducationalResearch",
@@ -737,10 +1430,706 @@
     "image": "images/10-1038-s41539-026-00478-8.jpg",
     "writer": "claude",
     "footer": "Paper: HuanHuan Yin, Kaidan Deng, Xiaoqing Gu (2026). Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies. npj Science of Learning.\nRead it: https://doi.org/10.1038/s41539-026-00478-8 (open access)",
-    "image_credit": "Photo: Phil Roeder, CC BY 2.0, via Openverse (flickr).",
-    "updated": "2026-12-23T08:41:02+00:00",
-    "image_version": 1,
-    "rerender": "new_photo"
+    "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
+    "updated": "2026-12-23T08:58:11+00:00",
+    "image_version": 2,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_high_school_classroom_in_North_Carolina_04.jpg/1920px-A_high_school_classroom_in_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:a high school classroom in north carolina 04"
+    ],
+    "image_candidates": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_high_school_classroom_in_North_Carolina_04.jpg/1920px-A_high_school_classroom_in_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A high school classroom in North Carolina 04.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
+      "text": "File:A high school classroom in North Carolina 04.jpg A high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:High schools and secondary schools in the United States Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A public high school teacher in a classroom in the United States 08.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
+      "text": "File:A public high school teacher in a classroom in the United States 08.jpg A public high school teacher surrounded by students in a classroom in the United States Category:CC-BY-4.0 Category:Classrooms Category:Secondary school teachers Category:Self-published work Category:Students",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_01.jpg/1920px-A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A science classroom at Lee University in Cleveland, Tennessee, United States 01.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_science_classroom_at_Lee_University_in_Cleveland,_Tennessee,_United_States_01.jpg",
+      "text": "File:A science classroom at Lee University in Cleveland, Tennessee, United States 01.jpg A science classroom at Lee University in Cleveland, Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Lee University Category:Science education Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_03.jpg/1920px-A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A science classroom at Lee University in Cleveland, Tennessee, United States 03.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_science_classroom_at_Lee_University_in_Cleveland,_Tennessee,_United_States_03.jpg",
+      "text": "File:A science classroom at Lee University in Cleveland, Tennessee, United States 03.jpg A science classroom at Lee University in Cleveland, Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Lee University Category:Science education Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_04.jpg/1920px-A_science_classroom_at_Lee_University_in_Cleveland%2C_Tennessee%2C_United_States_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A science classroom at Lee University in Cleveland, Tennessee, United States 04.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_science_classroom_at_Lee_University_in_Cleveland,_Tennessee,_United_States_04.jpg",
+      "text": "File:A science classroom at Lee University in Cleveland, Tennessee, United States 04.jpg A science classroom at Lee University in Cleveland, Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Lee University Category:Science education Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Classroom%2C_local_museum_Dossenheim_02.jpg/1920px-Classroom%2C_local_museum_Dossenheim_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom, local museum Dossenheim 02.jpg",
+      "author": "Nemracc",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom,_local_museum_Dossenheim_02.jpg",
+      "text": "File:Classroom, local museum Dossenheim 02.jpg Schulzimmer, Schultisch im Dachgeschoss des Heimatmuseums Dossenheim. Category:CC-BY-SA-4.0 Category:Classrooms in Rhein-Neckar-Kreis Category:Classrooms in museums Category:Heimatmuseum Dossenheim Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Classroom_at_Rensselaer_Polytechnic_Institute.jpg/1920px-Classroom_at_Rensselaer_Polytechnic_Institute.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom at Rensselaer Polytechnic Institute.jpg",
+      "author": "Kenneth C. Zirkel",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_at_Rensselaer_Polytechnic_Institute.jpg",
+      "text": "File:Classroom at Rensselaer Polytechnic Institute.jpg Classroom in Russell Sage Laboratory, Rensselaer Polytechnic Institute in 2019 Category:August 2019 in New York (state) Category:CC-BY-SA-4.0 Category:Classrooms in New York (state) Category:Empty rooms Category:Files with coordinates missing SDC location of creation Category:Images by kzirkel Category:Russell Sage Laboratory Category:Self-published work Category:United States photographs taken on 2019-08-14 Category:Ventilation",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg/1920px-Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom at the Maihaugen Open Air Museum Lillehammer Norway.jpg",
+      "author": "אמא של",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_at_the_Maihaugen_Open_Air_Museum_Lillehammer_Norway.jpg",
+      "text": "File:Classroom at the Maihaugen Open Air Museum Lillehammer Norway.jpg Classroom at the Maihaugen Open Air Museum Lillehammer Norway Category:CC-Zero Category:Classrooms in Norway Category:Files with coordinates missing SDC location of creation Category:Maihaugen school Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Empty_classroom_2020.jpg/1920px-Empty_classroom_2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Empty classroom 2020.jpg",
+      "author": "Dobrislava",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_classroom_2020.jpg",
+      "text": "File:Empty classroom 2020.jpg Primary school Djura Jaksic in Kikinda, empty classroom in 2020 Category:CC-BY-SA-4.0 Category:Classrooms in Serbia Category:Files with coordinates missing SDC location of creation Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Empty_interior_half_portable_modular_classroom_IMG_7277.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Empty interior half portable modular classroom IMG 7277.jpg",
+      "author": "Germsteel",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Empty_interior_half_portable_modular_classroom_IMG_7277.jpg",
+      "text": "File:Empty interior half portable modular classroom IMG 7277.jpg empty interior half portable modular classroom Category:CC-BY-SA-4.0 Category:Classrooms Category:Portable buildings Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Grande_salle_ENC_n1.jpg/1920px-Grande_salle_ENC_n1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Grande salle ENC n1.jpg",
+      "author": "Marie-Lan Nguyen",
+      "license": "CC BY 2.5",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grande_salle_ENC_n1.jpg",
+      "text": "File:Grande salle ENC n1.jpg Main room of the École nationale des chartes, Paris. Category:CC-BY-2.5 Category:Classrooms in France Category:Empty classrooms Category:Featured pictures by Jastrow Category:Featured pictures of Paris Category:Featured pictures on Wikimedia Commons Category:Featured pictures supported by Wikimedia France Category:Files with coordinates missing SDC location of creation (48° N, 2° E) Category:Fluorescent lamps Category:Images made by courtesy of the École Nationale des Chartes Category:Images used in valued image sets Category:Images with annotations Category:Inform",
+      "query": "classroom"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Hanoi_classroom%2C_summer_2003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Hanoi classroom, summer 2003.jpg",
+      "author": "Syced",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hanoi_classroom,_summer_2003.jpg",
+      "text": "File:Hanoi classroom, summer 2003.jpg Hanoi classroom, summer 2003  Category:Bạch Mai Category:CC-Zero Category:Classrooms Category:Self-published work Category:Uploaded with Mobile/Android",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Palamuse_kihelkonnakooli_klassiruum.jpg/1920px-Palamuse_kihelkonnakooli_klassiruum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Palamuse kihelkonnakooli klassiruum.jpg",
+      "author": "Rauno Kalda",
+      "license": "CC BY-SA 3.0 ee",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Palamuse_kihelkonnakooli_klassiruum.jpg",
+      "text": "File:Palamuse kihelkonnakooli klassiruum.jpg Palamuse Parish School's classroom. This 19th century classroom is now a part of a museum that bears the name of writer Oskar Luts, who studied there and wrote the book Kevade about his schooldays. It remains his best know work and the film adaption of the novel (that was also shot in Palamuse) is regarded as the best Estonian film in the 20th century. Category:CC-BY-SA-3.0-EE Category:Classrooms in Estonia Category:Classrooms in museums Category:Cultural heritage monuments in Estonia (with known IDs) Category:Cultural heritage monuments in Estonia ",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Professor_and_students_in_a_university_classroom_in_Tennessee.jpg/1920px-Professor_and_students_in_a_university_classroom_in_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Professor and students in a university classroom in Tennessee.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Professor_and_students_in_a_university_classroom_in_Tennessee.jpg",
+      "text": "File:Professor and students in a university classroom in Tennessee.jpg Professor and students in a university classroom in Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Professors Category:Self-published work Category:Students",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Reconstructed_classroom%2C_Storer_College.jpg/1920px-Reconstructed_classroom%2C_Storer_College.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Reconstructed classroom, Storer College.jpg",
+      "author": "National Park Service",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Reconstructed_classroom,_Storer_College.jpg",
+      "text": "File:Reconstructed classroom, Storer College.jpg This is a reconstruction. Exact location on the former Storer campus unknown. Category:CC-PD-Mark Category:Classrooms in West Virginia Category:PD US Government Category:Storer College",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg/1920px-Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students and teacher in a high school classroom in North Carolina 07.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg",
+      "text": "File:Students and teacher in a high school classroom in North Carolina 07.jpg Students and teacher in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Educators Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Students_in_a_high_school_classroom_in_North_Carolina_02.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 02.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_02.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 02.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Students_in_a_high_school_classroom_in_North_Carolina_03.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 03.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_03.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 03.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Students_in_a_high_school_classroom_in_North_Carolina_06.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 06.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_06.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 06.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Students_in_a_high_school_classroom_in_North_Carolina_09.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 09.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_09.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 09.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Students_in_a_high_school_classroom_in_North_Carolina_10.jpg/1920px-Students_in_a_high_school_classroom_in_North_Carolina_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a high school classroom in North Carolina 10.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_high_school_classroom_in_North_Carolina_10.jpg",
+      "text": "File:Students in a high school classroom in North Carolina 10.jpg Students in a high school classroom in North Carolina Category:CC-BY-4.0 Category:Classrooms in North Carolina Category:Secondary school students Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Students_in_a_university_classroom_in_Tennessee_05.jpg/1920px-Students_in_a_university_classroom_in_Tennessee_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a university classroom in Tennessee 05.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_university_classroom_in_Tennessee_05.jpg",
+      "text": "File:Students in a university classroom in Tennessee 05.jpg Students in a university classroom in Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Higher education institutions in Tennessee Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Students_in_a_university_classroom_in_Tennessee_08.jpg/1920px-Students_in_a_university_classroom_in_Tennessee_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students in a university classroom in Tennessee 08.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_in_a_university_classroom_in_Tennessee_08.jpg",
+      "text": "File:Students in a university classroom in Tennessee 08.jpg Students in a university classroom in Tennessee Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Higher education institutions in Tennessee Category:Self-published work",
+      "query": "classroom"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Ceiling_of_Ryerson_Student_Learning_Centre_%28Version_1%29.jpg/1920px-Ceiling_of_Ryerson_Student_Learning_Centre_%28Version_1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Ceiling of Ryerson Student Learning Centre (Version 1).jpg",
+      "author": "Maksim Sokolov (maxergon.com)",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling_of_Ryerson_Student_Learning_Centre_(Version_1).jpg",
+      "text": "File:Ceiling of Ryerson Student Learning Centre (Version 1).jpg Ceiling of Ryerson Student Learning Centre (Sepia) Category:Black and white photographs of Canada in the 2020s Category:Black and white photographs of Toronto Category:CC-BY-SA-4.0 Category:Ceilings in Ontario Category:Files with coordinates missing SDC location of creation Category:Minimalist photos of structures Category:Quality images Category:Quality images missing SDC depicts Category:Quality images of Toronto Category:Quality minimalist photos Category:Self-published work Category:Sepia photographs Category:Sepia photographs",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Ceiling_of_Ryerson_Student_Learning_Centre_%28Version_2%29.jpg/1920px-Ceiling_of_Ryerson_Student_Learning_Centre_%28Version_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Ceiling of Ryerson Student Learning Centre (Version 2).jpg",
+      "author": "Maksim Sokolov (maxergon.com)",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Ceiling_of_Ryerson_Student_Learning_Centre_(Version_2).jpg",
+      "text": "File:Ceiling of Ryerson Student Learning Centre (Version 2).jpg Ceiling of Ryerson Student Learning Centre (sepia) Category:Black and white photographs of Canada in the 2020s Category:Black and white photographs of Toronto Category:CC-BY-SA-4.0 Category:Ceilings in Ontario Category:Files with coordinates missing SDC location of creation Category:Minimalist photos of structures Category:Quality images Category:Quality images missing SDC depicts Category:Quality images of Toronto Category:Quality minimalist photos Category:Self-published work Category:Sepia photographs Category:Sepia photographs",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%281%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (1).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(1).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (1).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%282%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (2).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(2).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (2).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%283%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (3).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(3).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (3).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%284%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%284%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (4).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(4).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (4).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%285%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%285%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (5).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(5).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (5).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%286%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%286%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (6).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(6).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (6).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%287%29.jpg/1920px-Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_%287%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Enhancing Students' Learning through EDUWiki Initiatives (7).jpg",
+      "author": "Armineaghayan",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Enhancing_Students%27_Learning_through_EDUWiki_Initiatives_(7).jpg",
+      "text": "File:Enhancing Students' Learning through EDUWiki Initiatives (7).jpg Enhancing Students' Learning through EDUWiki Initiatives Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Sweden photographs taken on 2019-08-16 Category:Wikimania 2019 - Day 1 Category:Wikimania 2019 by ArmAg",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Fragment_of_Ryerson_Student_Learning_Centre_01.jpg/1920px-Fragment_of_Ryerson_Student_Learning_Centre_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Fragment of Ryerson Student Learning Centre 01.jpg",
+      "author": "Moskito The Great",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_Ryerson_Student_Learning_Centre_01.jpg",
+      "text": "File:Fragment of Ryerson Student Learning Centre 01.jpg Fragment of Ryerson Student Learning Centre Category:CC-BY-SA-4.0 Category:Quality images Category:Quality images missing SDC depicts Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Fragment_of_Ryerson_Student_Learning_Centre_02.jpg/1920px-Fragment_of_Ryerson_Student_Learning_Centre_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Fragment of Ryerson Student Learning Centre 02.jpg",
+      "author": "Moskito The Great",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_Ryerson_Student_Learning_Centre_02.jpg",
+      "text": "File:Fragment of Ryerson Student Learning Centre 02.jpg Fragment of Ryerson Student Learning Centre Category:CC-BY-SA-4.0 Category:Quality images Category:Quality images missing SDC depicts Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Fragment_of_Ryerson_Student_Learning_Centre_03.jpg/1920px-Fragment_of_Ryerson_Student_Learning_Centre_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Fragment of Ryerson Student Learning Centre 03.jpg",
+      "author": "Moskito The Great",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_Ryerson_Student_Learning_Centre_03.jpg",
+      "text": "File:Fragment of Ryerson Student Learning Centre 03.jpg Fragment of Ryerson Student Learning Centre Category:CC-BY-SA-4.0 Category:Quality images Category:Quality images missing SDC depicts Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Fragment_of_Ryerson_Student_Learning_Centre_04.jpg/1920px-Fragment_of_Ryerson_Student_Learning_Centre_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Fragment of Ryerson Student Learning Centre 04.jpg",
+      "author": "Moskito The Great",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fragment_of_Ryerson_Student_Learning_Centre_04.jpg",
+      "text": "File:Fragment of Ryerson Student Learning Centre 04.jpg Fragment of Ryerson Student Learning Centre Category:CC-BY-SA-4.0 Category:Quality images Category:Quality images missing SDC depicts Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Hands-on_learning_-_students_use_trigonometry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Hands-on learning - students use trigonometry.jpg",
+      "author": "Blue Plover",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hands-on_learning_-_students_use_trigonometry.jpg",
+      "text": "File:Hands-on learning - students use trigonometry.jpg Students at a high school on the outskirts of Vientiane, Laos, measure the angle from yellow line on the table, to a post some distance away. From that, using the tangent function, they’ll calculate the distance to the post, and then they'll measure the distance to check their accuracy.\nThis trigonometry experiment is one of many hands-on activities offered at \"Discovery Days\" which Big Brother Mouse, a literacy project in Laos, sponsors at schools and youth centers. Non-rote, interactive educational opportunities are rare in Laos. The Dis",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Little_Stars_Academy_students_learning.jpg/1920px-Little_Stars_Academy_students_learning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Little Stars Academy students learning.jpg",
+      "author": "Knowledge and philosophy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Little_Stars_Academy_students_learning.jpg",
+      "text": "File:Little Stars Academy students learning.jpg Students learning at clas Category:Africa Wiki Challenge 2024 Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work Category:Students in Ghana",
+      "query": "students learning"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ed/RU_Student_Learning_Centre_b.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "RU Student Learning Centre b.JPG",
+      "author": "Secondarywaltz",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:RU_Student_Learning_Centre_b.JPG",
+      "text": "File:RU Student Learning Centre b.JPG Ryerson Student Learning Centre Category:CC-BY-SA-4.0 Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Students_are_learning_computer.jpg/1920px-Students_are_learning_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students are learning computer.jpg",
+      "author": "Ferichandrap",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_are_learning_computer.jpg",
+      "text": "File:Students are learning computer.jpg This group of students are learning one of the skills needed for the future. It is the computer learning. Category:CC-BY-SA-4.0 Category:INS Kayutanam Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Students_are_learning_in_the_classroom.jpg/1920px-Students_are_learning_in_the_classroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students are learning in the classroom.jpg",
+      "author": "Ferichandrap",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_are_learning_in_the_classroom.jpg",
+      "text": "File:Students are learning in the classroom.jpg These students are learning through video presentation guided by their teacher Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:INS Kayutanam Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Students_learning_120998018.jpg/1920px-Students_learning_120998018.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students learning 120998018.jpg",
+      "author": "Kalispera Dell",
+      "license": "CC BY 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_120998018.jpg",
+      "text": "File:Students learning 120998018.jpg Saxon State and University Library, Dresden students Category:CC-BY-3.0 Category:Dresden photographs taken on 2015-06-28 Category:Dresden photographs taken on 2015-06-29 Category:Lesbian couples Category:Panoramio images reviewed by Panoramio Review Bot Category:Photographs by Kalispera Dell Category:Students in Dresden Category:Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Students_learning_ICT_in_Enchi_college_of_education.jpg/1920px-Students_learning_ICT_in_Enchi_college_of_education.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students learning ICT in Enchi college of education.jpg",
+      "author": "Afia Gracious Skies",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_ICT_in_Enchi_college_of_education.jpg",
+      "text": "File:Students learning ICT in Enchi college of education.jpg Students learning ICT in Enchi college of education Category:CC-BY-SA-4.0 Category:Enchicoe SRC Week Upload-a-thon 2026 Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Students_learning_calligraphy_Holland.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Students learning calligraphy Holland.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_calligraphy_Holland.jpg",
+      "text": "File:Students learning calligraphy Holland.jpg Students learning calligraphy in the Netherlands Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:Learning Category:License migration redundant Category:Self-published work Category:Students in the Netherlands",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Students_learning_in_class.jpg/1920px-Students_learning_in_class.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students learning in class.jpg",
+      "author": "Knowledge and philosophy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_in_class.jpg",
+      "text": "File:Students learning in class.jpg Students learning in class with their teacher Category:Africa Wiki Challenge 2024 Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Students_learning_in_class_together.jpg/1920px-Students_learning_in_class_together.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students learning in class together.jpg",
+      "author": "Knowledge and philosophy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_in_class_together.jpg",
+      "text": "File:Students learning in class together.jpg Nahadah Islamic School two female students learning  together Category:Africa Wiki Challenge 2024 Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Students_learning_together.jpg/1920px-Students_learning_together.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Students learning together.jpg",
+      "author": "Knowledge and philosophy",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Students_learning_together.jpg",
+      "text": "File:Students learning together.jpg Nahadah Islamic School Students learning together from a text book Category:Africa Wiki Challenge 2024 Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Self-published work",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/TMU_Student_Learning_Centre_2025.jpg/1920px-TMU_Student_Learning_Centre_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "TMU Student Learning Centre 2025.jpg",
+      "author": "Aknell4",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:TMU_Student_Learning_Centre_2025.jpg",
+      "text": "File:TMU Student Learning Centre 2025.jpg Exterior of the Sheldon and Tracy Levy Student Learning Centre as seen from the south-west corner of Yonge St. and Gould St. in 2025 Category:CC-BY-4.0 Category:October 2025 in Toronto Category:Self-published work Category:Sheldon & Tracy Levy Student Learning Centre",
+      "query": "students learning"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/University_students_in_a_technology_learning_classroom.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "University students in a technology learning classroom.jpg",
+      "author": "Ellamaria elshmod",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_students_in_a_technology_learning_classroom.jpg",
+      "text": "File:University students in a technology learning classroom.jpg The picture was taken in the classroom of a Chinese university. Classroom uses large overhead projectors. Category:CC-BY-SA-4.0 Category:Classrooms in China Category:Self-published work Category:Students in China in the 2020s",
+      "query": "students learning"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 01.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_01.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 01.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 02.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_02.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 02.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_03.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 03.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_03.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 03.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_04.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 04.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_04.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 04.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_05.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 05.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_05.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 05.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_06.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 06.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_06.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 06.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_07.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 07.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_07.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 07.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_08.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 08.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_08.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 08.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_09.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 09.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_09.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 09.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_10.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 10.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_10.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 10.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_11.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 11.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_11.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 11.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_12.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 12.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_12.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 12.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_13.jpg/1920px-A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee%2C_United_States_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A college professor teaching in a university classroom full of students in Tennessee, United States 13.jpg",
+      "author": "Harrison Keely",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_college_professor_teaching_in_a_university_classroom_full_of_students_in_Tennessee,_United_States_13.jpg",
+      "text": "File:A college professor teaching in a university classroom full of students in Tennessee, United States 13.jpg A college professor teaching in a university classroom full of students Category:CC-BY-4.0 Category:Classrooms in Tennessee Category:Faculty Category:Lee University Category:Self-published work Category:Teaching in the United States Category:University teachers from the United States",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/A_teacher_teaching_in_Bor_town.jpg/1920px-A_teacher_teaching_in_Bor_town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "A teacher teaching in Bor town.jpg",
+      "author": "Romeotoday",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:A_teacher_teaching_in_Bor_town.jpg",
+      "text": "File:A teacher teaching in Bor town.jpg a teacher in a science experiment in Bor town school Category:Bor, South Sudan Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Schools in South Sudan Category:Self-published work",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Primary_school_teacher_teaching_online.jpg/1920px-Primary_school_teacher_teaching_online.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Primary school teacher teaching online.jpg",
+      "author": "Basak",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Primary_school_teacher_teaching_online.jpg",
+      "text": "File:Primary school teacher teaching online.jpg A primary school teacher teaching online during the COVID-19 crisis,  Turkey Category:CC-BY-SA-4.0 Category:COVID-19 pandemic in Turkey Category:Distance education Category:Educators from Turkey Category:Primary education in Turkey Category:Self-published work",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/Teacher_teaching_Iran_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching Iran woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_Iran_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching Iran woman calligraphy.jpg Teacher teaching Iran woman calligraphy in Holland Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands Category:Women of Iran",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Teacher_teaching_black_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching black woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_black_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching black woman calligraphy.jpg Teacher teaching calligraphy in the Netherlands Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Teacher_teaching_woman_calligraphy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Teacher teaching woman calligraphy.jpg",
+      "author": "Peter van der Sluijs",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_teaching_woman_calligraphy.jpg",
+      "text": "File:Teacher teaching woman calligraphy.jpg Teacher teaching woman calligraphy Category:CC-BY-SA-3.0,2.5,2.0,1.0 Category:Calligraphers from the Netherlands Category:GFDL Category:License migration redundant Category:Self-published work Category:Teaching in the Netherlands",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg/1920px-Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teacher with Tasbih Teaching the Holy Qur’an.jpg",
+      "author": "Pharouqenr",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teacher_with_Tasbih_Teaching_the_Holy_Qur%E2%80%99an.jpg",
+      "text": "File:Teacher with Tasbih Teaching the Holy Qur’an.jpg A Qur’anic teacher sits on a carpet holding a tasbih (prayer beads) while teaching the Holy Qur’an. The scene reflects dedication to Islamic education and spiritual guidance, as the teacher combines remembrance of Allah with instruction. Such moments highlight the enduring tradition of Qur’anic learning, especially emphasized during the blessed month of Ramadan. Category:CC-BY-SA-4.0 Category:Images from Wiki Loves Ramadan 2026 Category:Images from Wiki Loves Ramadan 2026 in Nigeria Category:Images from Wiki Loves Ramadan are missing SDC pa",
+      "query": "teacher teaching"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_%286210330%29.jpg/1920px-Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_%286210330%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Teaching in a new way- KMC teacher adapts to digital learning (6210330).jpg",
+      "author": "U.S. Air Force photo by Airman 1st Class Taylor Slater",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Teaching_in_a_new_way-_KMC_teacher_adapts_to_digital_learning_(6210330).jpg",
+      "text": "File:Teaching in a new way- KMC teacher adapts to digital learning (6210330).jpg A dry erase board noting important tasks for Shannon Blakely, third grade teacher, sits at her home in Landstuhl, Germany, May 12, 2020. Blakely reviews math assignments for her third grade students at Kaiserslautern Elementary School. (U.S. Air Force photo by Airman 1st Class Taylor D. Slater) Category:DVIDS files uploaded by OptimusPrimeBot Category:Files created by the United States Air Force with known IDs Category:Germany photographs taken on 2020-05-12 Category:Milimedia files, Germany (review needed) Catego",
+      "query": "teacher teaching"
+     }
+    ]
    }
   },
   "10.1007/s10649-026-10596-0": {
@@ -952,8 +2341,8 @@
    "post": {
     "intro": "Digital assessment systems open up new ways of giving feedback in mathematics. But what do students actually do with it? In a 2026 paper in ZDM, George Kinnear and Igor’ Kontorovich note that we still know little about how students interact with these systems, and set out to explore this question.\n\nThe researchers studied undergraduate students working with feedback in STACK, an interactive e-assessment environment, on tasks that ask students to generate examples. They analysed think-aloud interviews with 17 mathematics students in the UK and New Zealand, in which students voiced their thinking as they worked. To make sense of what they saw, the authors drew on the idea of the “didactical contract” from the theory of didactical situations. They introduce the notion of “e-didactical contracts” to describe the approaches students adopt when working with systems that give feedback.\n\nThree types of contract emerged: Affirmation, Guidance and Outsourcing. They differ in the roles students give to the system and to themselves, where mathematical knowledge is seen to sit, and how students expect to interact with the system. Students did not always stick to one approach. They shifted between contracts within a single session, and these shifts occurred alongside the demands of particular tasks and the features the system offered.\n\nWhy does this matter? The findings show that students can interact with feedback in ways that challenge task designers’ assumptions. If you design or assign online tasks, it is worth asking how students might actually use the feedback, as well as how you intend them to use it. Keep in mind that this was an interview study with undergraduates, so consider carefully how it relates to your own setting.\n\nOver to you: have you seen students use automated feedback in ways you didn’t expect? Tell us what happened in the comments.",
     "title": "How Do Students Really Use Feedback From Digital Assessment Systems?",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
-    "image_index": 5,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
+    "image_index": 8,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -1065,14 +2454,13 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T08:53:33+00:00",
-    "image_version": 2,
+    "updated": "2026-12-23T08:58:12+00:00",
+    "image_version": 3,
     "image_keys": [
-     "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
-     "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-     "title:hill house north carolina school of science and mathematics watts hillandale durham nc 48954318903"
-    ],
-    "rerender": "next_photo"
+     "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954960421"
+    ]
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -1280,7 +2668,7 @@
    "post": {
     "intro": "Artificial intelligence is a big topic in colleges and universities. But what has research actually been looking at? In their article in the International Journal of Educational Technology in Higher Education (2023), Helen Crompton and Diane Burke ask how AI was used in higher education, and how this field of research has been changing.\n\nThe authors carried out a systematic review of research from 2016 to 2022. Following PRISMA principles and protocol, they identified 138 articles for full examination, then extracted, coded and analyzed information from each one.\n\nThey found rapid growth, with publications in 2021 and 2022 rising to nearly two to three times the number in previous years. Research came from six of the seven continents, and China had overtaken the US in number of publications. Education departments, previously lacking in this research, were now the most common researcher affiliation. Five main uses of AI emerged: assessment and evaluation, predicting, AI assistants, intelligent tutoring systems, and managing student learning.\n\nThe focus of the studies is worth noting. Undergraduates were the most studied group, at 72%. Language learning, including writing, reading and vocabulary, was the most common subject area. In terms of who the AI was intended for, 72% of studies focused on students, 17% on instructors and 11% on managers.\n\nFor educators and leaders, these five uses offer a practical map for discussing where AI might fit in their own setting, and where evidence may need a closer look. The review also points to gaps for future research, including new tools such as ChatGPT. Since it covers work up to 2022, it is best read as a picture of the field during those years.\n\n**Which of the five uses matters most in your teaching or institution, and where would you like to see more research? Share your thoughts in the comments.**",
     "title": "How Is AI Used in Higher Education? 138 Studies Reviewed",
-    "image_source_url": "https://www.flickr.com/photos/125156892@N05/14560295451",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7122).jpg",
     "image_index": 0,
     "hashtags": [
      "#EducationalResearch",
@@ -1294,10 +2682,186 @@
     "image": "images/10-1186-s41239-023-00392-8.jpg",
     "writer": "claude",
     "footer": "Paper: Helen Crompton, Diane Burke (2023). Artificial intelligence in higher education: the state of the field. International Journal of Educational Technology in Higher Education.\nRead it: https://doi.org/10.1186/s41239-023-00392-8 (open access)",
-    "image_credit": "Photo: ictyphotos, CC BY 2.0, via Openverse (flickr).",
-    "updated": "2026-12-23T08:41:26+00:00",
-    "image_version": 1,
-    "rerender": "new_photo"
+    "image_credit": "Photo: Yu Chu Chin, CC BY-SA 4.0, via Wikimedia Commons.",
+    "updated": "2026-12-23T08:58:24+00:00",
+    "image_version": 2,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7122).jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg/1920px-2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "title:2026 joseph fisher public lecture at adelaide university dscf7122"
+    ],
+    "image_candidates": [
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg/1920px-2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "2026 Joseph Fisher Public Lecture at Adelaide University (DSCF7122).jpg",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7122).jpg",
+      "text": "File:2026 Joseph Fisher Public Lecture at Adelaide University (DSCF7122).jpg The School of Economics organised the 2026 Joseph Fisher Public Lecture, delivered by Carolyn Hewson, at the Braggs Lecture Theatre at Adelaide University on 27 May 2026. Category:2026 Joseph Fisher Public Lecture Category:Australia photographs taken on 2026-05-27 Category:CC-BY-SA-4.0",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Anatomy_Lecture_Theatre%2C_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Anatomy Lecture Theatre, Edinburgh University - geograph.org.uk - 1518594.jpg",
+      "author": "ronnie leask",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_Lecture_Theatre,_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg",
+      "text": "File:Anatomy Lecture Theatre, Edinburgh University - geograph.org.uk - 1518594.jpg Anatomy Lecture Theatre, Edinburgh University This steeply-raked lecture theatre was designed by Robert Rowand Anderson in 1877 and is still used by medical students at the university. A classic of its kind it has also been used in some films and TV shows. The dissecting table in the centre is covered by a white sheet! Category:Anatomy Lecture Theatre, Teviot Place Category:CC-BY-SA-2.0 Category:Images by Ronnie Leask Category:Images from Geograph Britain and Ireland Category:Information field template with form",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CBN_Lecture_Theatre%2C_University_of_Ibadan.jpg/1920px-CBN_Lecture_Theatre%2C_University_of_Ibadan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "CBN Lecture Theatre, University of Ibadan.jpg",
+      "author": "IamMKO",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CBN_Lecture_Theatre,_University_of_Ibadan.jpg",
+      "text": "File:CBN Lecture Theatre, University of Ibadan.jpg One of the lecture theater at the University of Ibadan Category:CC-Zero Category:Self-published work Category:University of Ibadan",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7138%29.jpg/1920px-Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Carolyn Hewson at the 2026 Joseph Fisher Public Lecture at Adelaide University (DSCF7138).jpg",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7138).jpg",
+      "text": "File:Carolyn Hewson at the 2026 Joseph Fisher Public Lecture at Adelaide University (DSCF7138).jpg The School of Economics organised the 2026 Joseph Fisher Public Lecture, delivered by Carolyn Hewson, at the Braggs Lecture Theatre at Adelaide University on 27 May 2026. Category:2026 Joseph Fisher Public Lecture Category:Australia photographs taken on 2026-05-27 Category:CC-BY-SA-4.0 Category:Carolyn Hewson Category:Quality images Category:Quality images by Pangalau Category:Quality images missing SDC Commons quality assessment Category:Quality images missing SDC creator Category:Quality images",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Innopolis_University_Lecture_Hall.jpg/1920px-Innopolis_University_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Innopolis University Lecture Hall.jpg",
+      "author": "WWELNUR",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Innopolis_University_Lecture_Hall.jpg",
+      "text": "File:Innopolis University Lecture Hall.jpg An engaging academic environment as students gather in a lecture hall at Innopolis University. Category:CC-BY-4.0 Category:Files with coordinates missing SDC location of creation Category:Innopolis University Category:Lecture halls in Russia Category:Self-published work",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lakeside_lecture_theatre%2C_University_of_Ibadan.jpg/1920px-Lakeside_lecture_theatre%2C_University_of_Ibadan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lakeside lecture theatre, University of Ibadan.jpg",
+      "author": "IamMKO",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lakeside_lecture_theatre,_University_of_Ibadan.jpg",
+      "text": "File:Lakeside lecture theatre, University of Ibadan.jpg Lecture theater at the Faculty of Science, University of Ibadan Category:CC-Zero Category:Self-published work Category:University of Ibadan",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Lecture_Block_of_University_of_Surrey_-_geograph.org.uk_-_2585309.jpg/1920px-Lecture_Block_of_University_of_Surrey_-_geograph.org.uk_-_2585309.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lecture Block of University of Surrey - geograph.org.uk - 2585309.jpg",
+      "author": "David Hawgood",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_Block_of_University_of_Surrey_-_geograph.org.uk_-_2585309.jpg",
+      "text": "File:Lecture Block of University of Surrey - geograph.org.uk - 2585309.jpg Lecture Block of University of Surrey  Category:CC-BY-SA-2.0 Category:Images from Geograph Britain and Ireland Category:University of Surrey",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Lecture_Hall_TH325_at_Brock_University.jpg/1920px-Lecture_Hall_TH325_at_Brock_University.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lecture Hall TH325 at Brock University.jpg",
+      "author": "AvroInterceptor",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_Hall_TH325_at_Brock_University.jpg",
+      "text": "File:Lecture Hall TH325 at Brock University.jpg Taken on December 9th, 2022. Originally, an outdoor amphitheatre was located here. It was eventually renovated and closed in, becoming room 325 in the Thistle Complex. Category:2022 in St. Catharines Category:Brock University Category:CC-BY-SA-4.0 Category:December 2022 in Ontario Category:Files with coordinates missing SDC location of creation Category:Lecture halls in Canada Category:Self-published work",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lecture_hall_2%2C_Henan_University_of_Chinese_Medicine.jpg/1920px-Lecture_hall_2%2C_Henan_University_of_Chinese_Medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lecture hall 2, Henan University of Chinese Medicine.jpg",
+      "author": "ARandomName123",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_hall_2,_Henan_University_of_Chinese_Medicine.jpg",
+      "text": "File:Lecture hall 2, Henan University of Chinese Medicine.jpg Lecture hall 2 in a building at the Henan University of Chinese Medicine in August 2024. (Forgot which building.) Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Henan University of Chinese Medicine Category:Lecture halls in China Category:Self-published work",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/Lecture_hall_at_Lash_Miller%2C_University_of_Toronto.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Lecture hall at Lash Miller, University of Toronto.jpg",
+      "author": "Nayuki",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_hall_at_Lash_Miller,_University_of_Toronto.jpg",
+      "text": "File:Lecture hall at Lash Miller, University of Toronto.jpg Lecture hall at Lash Miller, University of Toronto  Category:Building interiors of the University of Toronto Category:CC-BY-2.0 Category:February 2008 in Toronto Category:Files with coordinates missing SDC location of creation Category:Lash Miller Building Category:University of Toronto Faculty of Arts and Science Category:University of Toronto St. George Category:Uploads using Flickypedia",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Lecture_theatre%2C_Hull_University_-_geograph.org.uk_-_789440.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Lecture theatre, Hull University - geograph.org.uk - 789440.jpg",
+      "author": "Paul Harrop",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_theatre,_Hull_University_-_geograph.org.uk_-_789440.jpg",
+      "text": "File:Lecture theatre, Hull University - geograph.org.uk - 789440.jpg Lecture theatre, Hull University At the rear of the Applied Science block Category:CC-BY-SA-2.0 Category:Images by Paul Harrop Category:Images from Geograph Britain and Ireland Category:Information field template with formatting Category:University of Hull buildings, Cottingham Road, Newland campus",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Mathematics lecture at the Helsinki University of Technology.jpg",
+      "author": "Tungsten",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg",
+      "text": "File:Mathematics lecture at the Helsinki University of Technology.jpg A mathematics lecture, apparently about linear algebra (calculation of eigenvalues and eigenvectors), at Helsinki University of Technology (HUT) — Teknillinen korkeakoulu (TKK) in Espoo, Finland. Category:Aalto University School of Science and Technology Category:Determinant Category:Handwriting in Finnish Category:Interiors of universities and colleges in Finland Category:Lecture halls in Finland Category:Mathematics lectures Category:Matrices Category:Men at work Category:PD-self Category:Scientists at blackboards Category",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pen_Resource_University%2CEntrance_to_one_of_the_lecture_theaters.jpg/1920px-Pen_Resource_University%2CEntrance_to_one_of_the_lecture_theaters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Pen Resource University,Entrance to one of the lecture theaters.jpg",
+      "author": "Aneesayagi",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pen_Resource_University,Entrance_to_one_of_the_lecture_theaters.jpg",
+      "text": "File:Pen Resource University,Entrance to one of the lecture theaters.jpg Pen Resource University,Entrance to one of the lecture theaters Category:CC-BY-SA-4.0 Category:Files with coordinates missing SDC location of creation Category:Lecture halls Category:Pen Resource University Category:School buildings Category:Self-published work",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg/1920px-Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Stony Brook University Harriman Hall 137 - Lecture Hall.jpg",
+      "author": "Josephng1",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg",
+      "text": "File:Stony Brook University Harriman Hall 137 - Lecture Hall.jpg Stony Brook University Harriman Hall 137 Before Rennovation- Lecture Hall Category:Blackboards Category:Buildings of Stony Brook University Category:CC-BY-SA-3.0 Category:Green chalkboards Category:Lecture halls in the United States Category:Self-published work Category:Taken with Canon Digital IXUS 980 IS",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/University_of_Limpopo_Lecture_Hall.jpg/1920px-University_of_Limpopo_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "University of Limpopo Lecture Hall.jpg",
+      "author": "Nsuku Pius",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Limpopo_Lecture_Hall.jpg",
+      "text": "File:University of Limpopo Lecture Hall.jpg University of Limpopo, Mangkweng, Polokwane Category:CC-BY-4.0 Category:Computer labs in South Africa Category:Files with coordinates missing SDC location of creation Category:Hewlett-Packard monitors Category:Lecture halls Category:Pages with local camera coordinates and mismatching SDC coordinates Category:Self-published work Category:University of Limpopo",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Wageningen_University_Orion_Lecture_Hall.jpg/1920px-Wageningen_University_Orion_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Wageningen University Orion Lecture Hall.jpg",
+      "author": "Bitexbul",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wageningen_University_Orion_Lecture_Hall.jpg",
+      "text": "File:Wageningen University Orion Lecture Hall.jpg The lecture halls at the Orion building at Wageningen University campus are huge. Category:2014 in Gelderland Category:CC-BY-SA-4.0 Category:Lecture halls in the Netherlands Category:Netherlands photographs taken on 2014-09-04 Category:Self-published work Category:Wageningen University",
+      "query": "university lecture"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Western_Lecture_Theatre%2C_University_of_Leeds_West_Campus_%28geograph_6770797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Western Lecture Theatre, University of Leeds West Campus (geograph 6770797).jpg",
+      "author": "Stephen Craven",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Lecture_Theatre,_University_of_Leeds_West_Campus_(geograph_6770797).jpg",
+      "text": "File:Western Lecture Theatre, University of Leeds West Campus (geograph 6770797).jpg Western Lecture Theatre, University of Leeds West Campus Category:2021 at the University of Leeds Category:CC-BY-SA-2.0 Category:Images from Geograph Britain and Ireland Category:Information field template with formatting Category:March 2021 in Leeds Category:Photographs by Stephen Craven Category:United Kingdom photographs taken on 2021-03-05 Category:Western Lecture Theatre, University of Leeds",
+      "query": "university lecture"
+     }
+    ]
    }
   },
   "10.1186/s41239-019-0176-8": {
@@ -1564,7 +3128,31 @@
   {
    "at": "2026-12-23T08:49:43+00:00",
    "msg": "Updated (new_photo): 10.1007/s11858-026-01878-1"
+  },
+  {
+   "at": "2026-12-23T08:56:56+00:00",
+   "msg": "Updated (new_photo): 10.1016/j.tate.2026.105951"
+  },
+  {
+   "at": "2026-12-23T08:57:09+00:00",
+   "msg": "Updated (new_photo): 10.1186/s40594-026-00670-7"
+  },
+  {
+   "at": "2026-12-23T08:57:21+00:00",
+   "msg": "Updated (new_photo): 10.1007/s11858-026-01879-0"
+  },
+  {
+   "at": "2026-12-23T08:58:11+00:00",
+   "msg": "Updated (new_photo): 10.1038/s41539-026-00478-8"
+  },
+  {
+   "at": "2026-12-23T08:58:12+00:00",
+   "msg": "Updated (next_photo): 10.1007/s11858-026-01883-4"
+  },
+  {
+   "at": "2026-12-23T08:58:24+00:00",
+   "msg": "Updated (new_photo): 10.1186/s41239-023-00392-8"
   }
  ],
- "updated": "2026-12-23T08:49:43+00:00"
+ "updated": "2026-12-23T08:58:24+00:00"
 }
