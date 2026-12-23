@@ -846,8 +846,8 @@
    "post": {
     "intro": "Designing good collaborative learning is hard. Before a lesson begins, it is difficult to know how students will talk, where they might get stuck, or how a group will work together. Teachers also have few safe places to practise. Yu Yan, Changhao Liang and Hiroaki Ogata ask whether an AI simulation can give teachers a space to rehearse their group work designs.\n\nMany training tools ask teachers to take part in role-play themselves. This study takes a different approach. The teacher acts as a supervising designer, while simulated students, powered by a large language model and grounded in real learner data, interact with one another over several turns. Teachers can watch how the group dynamics unfold and then rethink their plans.\n\nThe researchers ran a mixed-methods pilot study with 22 in-service mathematics teachers. In surveys, the system improved teachers' design self-efficacy (their confidence in their ability to design), perceived usefulness and intention to use it, compared with a baseline system. It also remained easy to use. In the qualitative findings, teachers described refining strategies in the simulation, applying them in real teaching, and returning to refine them further. The authors see this as a potential cycle of improvement.\n\nWhy does this matter? A low-stakes rehearsal space lets teachers test ideas without ethical concerns for real students. The system also offers possible explanations for simulated student errors, which may help teachers form hunches about what is going wrong and consider other strategies. The authors suggest it may have a place in professional development, including support for decisions about grouping. As this was a small pilot, the results are an encouraging early step. The reported gains concern teachers' perceptions, and the abstract does not report measures of student learning.\n\nOver to you: if you could rehearse one group activity with simulated students before trying it in class, which would you choose, and what would you watch for?",
     "title": "Rehearsing Group Work with AI-Simulated Students: A Teacher Pilot",
-    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
-    "image_index": 0,
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg",
+    "image_index": 1,
     "hashtags": [
      "#EducationalResearch",
      "#ResearchDigest",
@@ -860,7 +860,7 @@
     "image": "images/10-1111-bjet-70105.jpg",
     "writer": "claude",
     "footer": "Paper: Yu Yan, Changhao Liang, Hiroaki Ogata (2026). Beyond role‐play: A data‐grounded cognitive LLM simulation to enhance teacher self‐efficacy in collaborative learning design. British Journal of Educational Technology.\nRead it: https://doi.org/10.1111/bjet.70105",
-    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_credit": "Photo: LBM1948, CC BY-SA 4.0, via Wikimedia Commons.",
     "image_candidates": [
      {
       "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -959,9 +959,8 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T08:47:20+00:00",
-    "image_version": 1,
-    "rerender": "next_photo"
+    "updated": "2026-12-23T08:48:08+00:00",
+    "image_version": 2
    }
   },
   "10.1038/s41539-026-00478-8": {
@@ -1968,7 +1967,11 @@
   {
    "at": "2026-12-23T08:41:33+00:00",
    "msg": "Drafted: 10.1186/s41239-019-0176-8"
+  },
+  {
+   "at": "2026-12-23T08:48:08+00:00",
+   "msg": "Updated (next_photo): 10.1111/bjet.70105"
   }
  ],
- "updated": "2026-12-23T08:47:17+00:00"
+ "updated": "2026-12-23T08:48:08+00:00"
 }
