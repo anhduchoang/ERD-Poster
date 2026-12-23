@@ -48,11 +48,11 @@ writing:
   claude_model: ""
 
 brand:
-  # Colours taken from the Page logo (assets/logo.png)
+  # Crimson from the Page logo (assets/logo.png); yellow line and quote mark; white text
   crimson: "#9C0217"
   crimson_dark: "#6A0110"
-  yellow: "#F8C458"
-  white: "#FEF0E0"
+  yellow: "#FFD23F"
+  white: "#FFFFFF"
   width: 1080
   height: 1350
   font_bold: "assets/fonts/BeVietnamPro-Bold.ttf"

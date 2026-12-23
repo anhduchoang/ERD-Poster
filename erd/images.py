@@ -396,29 +396,32 @@ def render(settings: dict, *, title: str, meta: str, credit: str, badge: str, ki
         x = M + 104 + 24
     d.text((x, 84), settings["site_name"], font=serif(44), fill=cream, anchor="lm")
 
-    # Picture, set inside a thin gold line
-    px0, px1 = M - 20, W - M + 20
-    area_w, area_h = px1 - px0, pic_bottom - top
-    d.rectangle((px0, top, px1, pic_bottom), fill=dark)
+    # Picture across the full width, with the yellow line under it (the earlier layout)
+    area_w, area_h = W, pic_bottom - top
+    d.rectangle((0, top, W, pic_bottom), fill=dark)
     if picture is not None:
-        img.paste(_cover(picture, area_w, area_h), (px0, top))
+        img.paste(_cover(picture, area_w, area_h), (0, top))
+        grad = Image.new("L", (1, 120))  # darken the bottom edge slightly so the line reads cleanly
+        for yy in range(120):
+            grad.putpixel((0, yy), int(150 * yy / 119))
+        img.paste(Image.new("RGB", (W, 120), dark), (0, pic_bottom - 120), grad.resize((W, 120)))
     else:
         card = Image.new("RGB", (area_w, area_h), dark)  # quiet diagonal pattern for the plain card
         cd = ImageDraw.Draw(card)
         for i in range(-area_h, area_w, 46):
             cd.line((i, area_h, i + area_h, 0), fill=tuple(min(255, c + 12) for c in dark), width=3)
-        img.paste(card, (px0, top))
-        d.text(((px0 + px1) // 2, (top + pic_bottom) // 2 + 40), "\u201C", font=serif(300), fill=gold, anchor="mm")
-    d.rectangle((px0 - 6, top - 6, px1 + 6, pic_bottom + 6), outline=gold, width=3)
+        img.paste(card, (0, top))
+        d.text((W // 2, (top + pic_bottom) // 2 + 40), "\u201C", font=serif(300), fill=crimson, anchor="mm")
+    d.rectangle((0, pic_bottom, W, pic_bottom + 8), fill=gold)
 
     # Badge on the picture
     if badge:
         bf = sans_b(26)
         tw = d.textlength(badge, font=bf)
-        d.rounded_rectangle((px0 + 22, top + 22, px0 + 22 + tw + 34, top + 70), radius=24, fill=gold)
-        d.text((px0 + 22 + 17, top + 46), badge, font=bf, fill=crimson, anchor="lm")
+        d.rounded_rectangle((M, top + 26, M + tw + 34, top + 74), radius=10, fill=gold)
+        d.text((M + 17, top + 50), badge, font=bf, fill=crimson, anchor="lm")
 
-    # Gold opening quote, then the whole paper title in cream serif
+    # Yellow opening quote, then the whole paper title and the lines below it in white
     d.text((M - 4, pic_bottom + 22), "\u201C", font=serif(110), fill=gold)
     tf, lh = serif(size), int(size * 1.18)
     y = pic_bottom + TITLE_GAP
@@ -427,7 +430,7 @@ def render(settings: dict, *, title: str, meta: str, credit: str, badge: str, ki
         y += lh
     y += 16
     for ml in meta_lines:
-        d.text((M, y), ml, font=meta_f, fill=gold)
+        d.text((M, y), ml, font=meta_f, fill=cream)
         y += 38
 
     # Credit line
@@ -435,7 +438,7 @@ def render(settings: dict, *, title: str, meta: str, credit: str, badge: str, ki
     credit_lines = _wrap(d, credit, cf, max_w)[:2]
     cy = H - 36 - 25 * len(credit_lines)
     for cl in credit_lines:
-        d.text((M, cy), cl, font=cf, fill=(240, 215, 200))
+        d.text((M, cy), cl, font=cf, fill=cream)
         cy += 25
 
     out.parent.mkdir(parents=True, exist_ok=True)
