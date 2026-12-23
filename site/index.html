@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Educational Research Digest · Studio</title>
+<meta name="claude:search" content="An editing studio for a Facebook page that introduces education research papers. You pick this week's papers, edit drafted posts with crimson branded photos, approve them and copy them out to post. It works like a small social media content planner.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="brand-name">Educational Research Digest</span>
+    <span class="brand-sub">Studio</span>
+  </div>
+  <nav id="tabs">
+    <button data-tab="week" class="active">This week</button>
+    <button data-tab="drafts">Drafts</button>
+    <button data-tab="backlog">Backlog</button>
+    <button data-tab="find">Find papers</button>
+    <button data-tab="custom">Custom post</button>
+    <button data-tab="cfp">Calls for papers</button>
+    <button data-tab="shared">Shared</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<main>
+  <section id="tab-week" class="tab active"></section>
+  <section id="tab-drafts" class="tab"></section>
+  <section id="tab-backlog" class="tab"></section>
+  <section id="tab-find" class="tab"></section>
+  <section id="tab-custom" class="tab"></section>
+  <section id="tab-cfp" class="tab"></section>
+  <section id="tab-shared" class="tab"></section>
+  <section id="tab-settings" class="tab"></section>
+</main>
+
+<footer class="foot">
+  Educational Research Digest Studio · © 2026 Anh-Duc Hoang (A.-D. Hoang) ·
+  paper data from <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> (CC0)
+</footer>
+<div id="toast" class="toast" hidden></div>
+<script src="app.js"></script>
+</body>
+</html>

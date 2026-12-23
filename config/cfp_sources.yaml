@@ -1,0 +1,31 @@
+# Pages the call-for-papers scan reads twice a month (1st and 15th, see .github/workflows/cfp.yml).
+# Each page is searched for links to calls for papers or special issues; each call's own page is
+# then read for its title and deadlines. Pages that refuse automated readers (often ScienceDirect)
+# are listed in the Studio under "Could not check", with a link to look by hand.
+# Add any page: {journal: "...", url: "..."}. Use {q} in a URL for the journal name.
+lookahead_months: 18        # ignore deadlines further away than this
+max_calls_per_source: 8     # call pages opened per source each run
+keywords: ["call for papers", "call for proposals", "call for submissions", "special issue",
+           "special section", "thematic issue", "topical collection", "collection"]
+sources:
+  # Elsevier (ScienceDirect journal pages)
+  - {journal: "Computers & Education", url: "https://www.sciencedirect.com/journal/computers-and-education/about/call-for-papers"}
+  - {journal: "Educational Research Review", url: "https://www.sciencedirect.com/journal/educational-research-review/about/call-for-papers"}
+  - {journal: "Learning and Instruction", url: "https://www.sciencedirect.com/journal/learning-and-instruction/about/call-for-papers"}
+  - {journal: "Contemporary Educational Psychology", url: "https://www.sciencedirect.com/journal/contemporary-educational-psychology/about/call-for-papers"}
+  - {journal: "Teaching and Teacher Education", url: "https://www.sciencedirect.com/journal/teaching-and-teacher-education/about/call-for-papers"}
+  - {journal: "The Internet and Higher Education", url: "https://www.sciencedirect.com/journal/the-internet-and-higher-education/about/call-for-papers"}
+  - {journal: "Early Childhood Research Quarterly", url: "https://www.sciencedirect.com/journal/early-childhood-research-quarterly/about/call-for-papers"}
+  # Springer journal update pages
+  - {journal: "Educational Psychology Review", url: "https://link.springer.com/journal/10648/updates"}
+  - {journal: "Educational Studies in Mathematics", url: "https://link.springer.com/journal/10649/updates"}
+  - {journal: "ZDM Mathematics Education", url: "https://link.springer.com/journal/11858/updates"}
+  - {journal: "International Journal of Educational Technology in Higher Education", url: "https://link.springer.com/journal/41239/updates"}
+  - {journal: "International Journal of STEM Education", url: "https://link.springer.com/journal/40594/updates"}
+  # Taylor & Francis call-for-papers site, searched by journal name
+  - {journal: "Educational Psychologist", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}
+  - {journal: "Journal of the Learning Sciences", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}
+  - {journal: "Learning, Media and Technology", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}
+  - {journal: "Mathematical Thinking and Learning", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}
+  - {journal: "Studies in Higher Education", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}
+  - {journal: "Teaching in Higher Education", url: "https://callforpapers.taylorandfrancis.com/?s={q}"}

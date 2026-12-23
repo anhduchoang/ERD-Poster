@@ -1,0 +1,29 @@
+name: Weekly scan
+on:
+  schedule:
+    - cron: "0 1 * * 1"      # Mondays 01:00 UTC = 08:00 Vietnam time
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: library
+  cancel-in-progress: false
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Scan journals
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: python -m erd scan
+      - name: Save results
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: bash scripts/commit.sh "Weekly scan" "python -m erd scan"

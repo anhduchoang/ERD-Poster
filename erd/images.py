@@ -1,0 +1,329 @@
+"""Branded photos: one crimson frame with an open-licensed, non-AI photo (or a plain card) inside it.
+
+Pictures never come from the paper itself (no title-page snapshots): only Wikimedia Commons and
+Openverse photos under CC0, public domain, CC BY or CC BY-SA, with AI-made images filtered out.
+"""
+from __future__ import annotations
+
+import html
+import io
+import re
+from pathlib import Path
+
+from PIL import Image, ImageDraw, ImageFont
+
+from .common import IMAGES_DIR, ROOT, http_get, slugify
+
+AI_WORDS = ["ai-generated", "ai generated", "ai-art", "ai art", "midjourney", "dall-e", "dalle", "dall·e",
+            "stable diffusion", "stablediffusion", "generative ai", "text-to-image", "adobe firefly",
+            "flux.1", "imagen", "leonardo.ai", "made with ai", "artificial intelligence generated"]
+
+FALLBACK_BOLD = ["/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf",
+                 "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "DejaVuSans-Bold.ttf"]
+FALLBACK_REG = ["/System/Library/Fonts/Supplemental/Arial.ttf", "/Library/Fonts/Arial.ttf",
+                "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "DejaVuSans.ttf"]
+
+
+def _font(path: str, fallbacks: list[str], size: int) -> ImageFont.FreeTypeFont:
+    for f in [str(ROOT / path)] + fallbacks:
+        try:
+            return ImageFont.truetype(f, size)
+        except OSError:
+            continue
+    return ImageFont.load_default(size)
+
+
+def _hex(c: str) -> tuple[int, int, int]:
+    c = c.lstrip("#")
+    return tuple(int(c[i:i + 2], 16) for i in (0, 2, 4))
+
+
+def _wrap(draw, text, font, width):
+    lines, line = [], ""
+    for word in text.split():
+        test = f"{line} {word}".strip()
+        if draw.textlength(test, font=font) <= width:
+            line = test
+        else:
+            if line:
+                lines.append(line)
+            line = word
+    if line:
+        lines.append(line)
+    return lines
+
+
+def _cover(img: Image.Image, w: int, h: int) -> Image.Image:
+    img = img.convert("RGB")
+    scale = max(w / img.width, h / img.height)
+    img = img.resize((max(w, int(img.width * scale)), max(h, int(img.height * scale))), Image.LANCZOS)
+    left, upper = (img.width - w) // 2, (img.height - h) // 3
+    return img.crop((left, upper, left + w, upper + h))
+
+
+# --- picture sources --------------------------------------------------------------------------
+
+def _license_code(name: str) -> str | None:
+    n = (name or "").lower().replace("-", " ").strip()
+    if n.startswith("cc0") or "cc zero" in n:
+        return "cc0"
+    if "public domain" in n or n in ("pd", "pdm"):
+        return "pdm"
+    if n.startswith("cc by sa"):
+        return "by-sa"
+    if n.startswith("cc by") and "nc" not in n and "nd" not in n:
+        return "by"
+    return None
+
+
+def _has_ai_words(*texts: str) -> bool:
+    hay = " ".join(t or "" for t in texts).lower()
+    return any(w in hay for w in AI_WORDS)
+
+
+def commons_search(query: str, allowed: list[str], limit: int = 20) -> list[dict]:
+    r = http_get("https://commons.wikimedia.org/w/api.php", {
+        "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{query} filetype:bitmap",
+        "gsrnamespace": 6, "gsrlimit": limit, "prop": "imageinfo|categories", "cllimit": "max",
+        "iiprop": "url|extmetadata|commonmetadata|timestamp", "iiurlwidth": 1400,
+    })
+    if r.status_code != 200:
+        return []
+    out = []
+    for page in (r.json().get("query", {}).get("pages") or {}).values():
+        info = (page.get("imageinfo") or [{}])[0]
+        meta = info.get("extmetadata") or {}
+        cats = " ".join(c["title"] for c in page.get("categories", []))
+        lic = _license_code(meta.get("LicenseShortName", {}).get("value", ""))
+        desc = re.sub(r"<[^>]+>", "", meta.get("ImageDescription", {}).get("value", ""))
+        if not lic or lic not in allowed or _has_ai_words(page.get("title", ""), desc, cats):
+            continue
+        common = {m["name"]: m.get("value") for m in info.get("commonmetadata") or [] if isinstance(m, dict)}
+        has_camera = bool(common.get("Make") or common.get("Model"))
+        if not has_camera and (info.get("timestamp") or "9999") >= "2022-01-01":
+            continue  # no camera data and uploaded in the generative-AI era: skip
+        artist = html.unescape(re.sub(r"<[^>]+>", "", meta.get("Artist", {}).get("value", ""))).strip() or "Unknown"
+        out.append({
+            "url": info.get("thumburl") or info.get("url"), "title": page.get("title", "").replace("File:", ""),
+            "author": artist[:80], "license": meta.get("LicenseShortName", {}).get("value", lic),
+            "source": "Wikimedia Commons", "source_url": info.get("descriptionurl"),
+        })
+    return out
+
+
+def openverse_search(query: str, allowed: list[str], limit: int = 20) -> list[dict]:
+    r = http_get("https://api.openverse.org/v1/images/", {
+        "q": query, "license": ",".join(allowed), "source": "flickr,wikimedia", "page_size": limit,
+        "mature": "false", "category": "photograph",
+    })
+    if r.status_code != 200:
+        return []
+    out = []
+    for it in r.json().get("results", []):
+        tags = " ".join(t.get("name", "") for t in it.get("tags") or [])
+        if _has_ai_words(it.get("title", ""), tags):
+            continue
+        lic = it.get("license", "")
+        out.append({
+            "url": it.get("url"), "title": it.get("title") or "", "author": (it.get("creator") or "Unknown")[:80],
+            "license": f"CC {lic.upper()} {it.get('license_version') or ''}".strip() if lic not in ("cc0", "pdm") else lic.upper(),
+            "source": f"Openverse ({it.get('source')})", "source_url": it.get("foreign_landing_url"),
+        })
+    return out
+
+
+def photo_query(p: dict, settings: dict) -> str:
+    hay = " ".join([p.get("title", "")] + p.get("keywords", []) + p.get("topics", [])).lower()
+    for key, q in settings["images"]["photo_queries"].items():
+        if key in hay:
+            return q
+    return settings["images"]["default_photo_query"]
+
+
+def find_photos(p: dict, settings: dict) -> list[dict]:
+    q = photo_query(p, settings)
+    allowed = settings["images"]["allowed_licenses"]
+    found = []
+    for src in settings["images"]["photo_sources"]:
+        try:
+            found += commons_search(q, allowed) if src == "wikimedia" else openverse_search(q, allowed)
+        except Exception as e:
+            print(f"Photo search {src} failed: {e}")
+    return found[:12]
+
+
+def fetch_image(url: str) -> Image.Image | None:
+    try:
+        r = http_get(url, timeout=60)
+        if r.status_code == 200:
+            return Image.open(io.BytesIO(r.content)).convert("RGB")
+    except Exception as e:
+        print(f"Image download failed: {e}")
+    return None
+
+
+# --- the frame ---------------------------------------------------------------------------------
+
+PIC_BOTTOMS = [820, 780, 740, 700, 660, 620, 580, 540]
+
+
+def fit_title(measure, title: str, bold, max_w: int, H: int, meta_count: int):
+    """Choose a font size and picture height so the WHOLE title fits; nothing is ever cut.
+
+    Prefers a big picture and a readable size; shrinks the picture before going below 40 px.
+    Returns (lines, size, pic_bottom).
+    """
+    title = " ".join((title or "").split())
+    bottom_limit = H - 120                      # room left for the credit line
+    meta_h = 14 + 38 * meta_count
+    for min_size in (40, 26):
+        for pic_bottom in PIC_BOTTOMS:
+            for size in range(64, min_size - 1, -2):
+                lines = _wrap_m(measure, title, bold(size), max_w)
+                if pic_bottom + 50 + len(lines) * int(size * 1.2) + meta_h <= bottom_limit:
+                    return lines, size, pic_bottom
+    return _wrap_m(measure, title, bold(24), max_w), 24, PIC_BOTTOMS[-1]
+
+
+def _wrap_m(measure, text, font, width):
+    lines, line = [], ""
+    for word in text.split():
+        test = f"{line} {word}".strip()
+        if measure(test, font) <= width or not line:
+            line = test
+        else:
+            lines.append(line)
+            line = word
+    if line:
+        lines.append(line)
+    return lines
+
+
+def render(settings: dict, *, title: str, meta: str, credit: str, badge: str, kind: str,
+           picture: Image.Image | None, out: Path) -> Path:
+    b = settings["brand"]
+    W, H = b["width"], b["height"]
+    crimson, dark, yellow, white = (_hex(b[k]) for k in ("crimson", "crimson_dark", "yellow", "white"))
+    img = Image.new("RGB", (W, H), crimson)
+    d = ImageDraw.Draw(img)
+    bold = lambda s: _font(b["font_bold"], FALLBACK_BOLD, s)
+    reg = lambda s: _font(b["font_regular"], FALLBACK_REG, s)
+
+    top = 140
+    max_w = W - 120
+    meta_f = reg(30)
+    meta_lines = _wrap(d, meta, meta_f, max_w)[:2] if meta else []
+    title_lines, size, pic_bottom = fit_title(lambda t, f: d.textlength(t, font=f), title, bold, max_w,
+                                              H, len(meta_lines))
+    # Header band
+    d.text((60, 44), settings["site_name"].upper(), font=bold(40), fill=white)
+    d.rectangle((60, 108, 180, 114), fill=yellow)
+
+    # Picture area
+    area_w, area_h = W, pic_bottom - top
+    d.rectangle((0, top, W, pic_bottom), fill=dark)
+    if picture is not None:
+        img.paste(_cover(picture, area_w, area_h), (0, top))
+        # darken the bottom edge slightly so the band reads cleanly
+        grad = Image.new("L", (1, 120))
+        for y in range(120):
+            grad.putpixel((0, y), int(150 * y / 119))
+        grad = grad.resize((W, 120))
+        img.paste(Image.new("RGB", (W, 120), dark), (0, pic_bottom - 120), grad)
+    else:
+        for i in range(-area_h, W, 46):  # quiet diagonal pattern for the plain card
+            d.line((i, pic_bottom, i + area_h, top), fill=tuple(min(255, c + 14) for c in dark), width=3)
+        d.text((W // 2, (top + pic_bottom) // 2), "“", font=bold(320), fill=crimson, anchor="mm")
+
+    # Badge
+    if badge:
+        bf = bold(28)
+        tw = d.textlength(badge, font=bf)
+        d.rounded_rectangle((60, top + 30, 60 + tw + 36, top + 82), radius=10, fill=yellow)
+        d.text((60 + 18, top + 56), badge, font=bf, fill=crimson, anchor="lm")
+
+    d.rectangle((0, pic_bottom, W, pic_bottom + 8), fill=yellow)
+
+    # Title: always the whole title, made smaller (and the picture shorter) until it fits
+    tf, lh = bold(size), int(size * 1.2)
+    y = pic_bottom + 50
+    for line in title_lines:
+        d.text((60, y), line, font=tf, fill=yellow)
+        y += lh
+    y += 14
+    for ml in meta_lines:
+        d.text((60, y), ml, font=meta_f, fill=white)
+        y += 38
+
+    # Credit line
+    cf = reg(20)
+    credit_lines = _wrap(d, credit, cf, max_w)[:2]
+    cy = H - 40 - 26 * len(credit_lines)
+    for cl in credit_lines:
+        d.text((60, cy), cl, font=cf, fill=(255, 235, 238))
+        cy += 26
+
+    out.parent.mkdir(parents=True, exist_ok=True)
+    img.save(out, "JPEG", quality=90)
+    return out
+
+
+def badge_for(p: dict) -> str:
+    if p.get("source") == "older":
+        return "MODERN CLASSIC"
+    if p.get("type") == "review":
+        return "RESEARCH REVIEW"
+    return "NEW STUDY"
+
+
+def paper_title(p: dict) -> str:
+    """The paper's own full title, as published (the post's catchy title stays in the caption)."""
+    return " ".join((p.get("title") or "").split()).rstrip(".")
+
+
+def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None = None,
+                force_kind: str | None = None) -> dict:
+    """Make the framed photo for a post and return the image fields to store with it."""
+    if p.get("kind") == "custom":
+        return build_custom_image(p, post, settings)
+    meta = f"{p.get('journal', '')} · {p.get('year', '')}".strip(" ·")
+    name = f"{slugify(p['doi'], 60)}.jpg"
+    out = IMAGES_DIR / name
+    cands = post.get("image_candidates")
+    title = paper_title(p)
+
+    if force_kind in (None, "photo", "title_page"):
+        if cands is None:
+            cands = find_photos(p, settings)
+        start = photo_index or 0
+        for i in range(start, len(cands)):
+            pic = fetch_image(cands[i]["url"])
+            if pic is None:
+                continue
+            c = cands[i]
+            credit = f"Photo: {c['author']}, {c['license']}, via {c['source']}."
+            render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p),
+                   kind="photo", picture=pic, out=out)
+            return {"image": f"images/{name}", "image_kind": "photo", "image_credit": credit,
+                    "image_index": i, "image_source_url": c.get("source_url"), "image_candidates": cands}
+
+    credit = "Educational Research Digest"
+    render(settings, title=title, meta=meta, credit=credit, badge=badge_for(p), kind="plain",
+           picture=None, out=out)
+    return {"image": f"images/{name}", "image_kind": "plain", "image_credit": credit, "image_candidates": cands or []}
+
+
+def build_custom_image(p: dict, post: dict, settings: dict) -> dict:
+    """Custom posts (events, calls for papers): same frame, your own photo or a plain card."""
+    name = f"{slugify(p['id'], 60)}.jpg"
+    pic = None
+    if post.get("custom_image") and (ROOT / post["custom_image"]).exists():
+        try:
+            pic = Image.open(ROOT / post["custom_image"]).convert("RGB")
+        except Exception as e:
+            print(f"Custom photo unreadable: {e}")
+    credit = post.get("photo_credit") or settings["site_name"]
+    render(settings, title=post["title"], meta=post.get("meta_line", ""), credit=credit,
+           badge=(post.get("badge") or "EVENT").upper(), kind="photo" if pic else "plain", picture=pic,
+           out=IMAGES_DIR / name)
+    return {"image": f"images/{name}", "image_kind": "custom_photo" if pic else "plain", "image_credit": credit}

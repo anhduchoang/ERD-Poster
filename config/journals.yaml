@@ -1,0 +1,40 @@
+# Journals scanned every week. Edit freely: add a journal with its ISSN-L,
+# remove one, or change its weight (1.0 = normal, higher = shown more often).
+# ISSN-L values were checked in OpenAlex on 2026-12-23.
+journals:
+  # Reviews and general research
+  - {name: "Review of Educational Research", issn: "0034-6543", area: "Reviews and general research", weight: 1.0}
+  - {name: "Educational Research Review", issn: "1747-938X", area: "Reviews and general research", weight: 1.0}
+  - {name: "Review of Research in Education", issn: "0091-732X", area: "Reviews and general research", weight: 1.0}
+  - {name: "American Educational Research Journal", issn: "0002-8312", area: "Reviews and general research", weight: 1.0}
+  - {name: "Educational Researcher", issn: "0013-189X", area: "Reviews and general research", weight: 1.0}
+  # Learning and educational psychology
+  - {name: "Educational Psychologist", issn: "0046-1520", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "Educational Psychology Review", issn: "1040-726X", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "Journal of Educational Psychology", issn: "0022-0663", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "Learning and Instruction", issn: "0959-4752", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "Contemporary Educational Psychology", issn: "0361-476X", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "Journal of the Learning Sciences", issn: "1050-8406", area: "Learning and educational psychology", weight: 1.0}
+  - {name: "npj Science of Learning", issn: "2056-7936", area: "Learning and educational psychology", weight: 1.0}
+  # Teachers and teaching
+  - {name: "Teaching and Teacher Education", issn: "0742-051X", area: "Teachers and teaching", weight: 1.0}
+  - {name: "Journal of Teacher Education", issn: "0022-4871", area: "Teachers and teaching", weight: 1.0}
+  # Technology
+  - {name: "Computers & Education", issn: "0360-1315", area: "Technology", weight: 1.0}
+  - {name: "British Journal of Educational Technology", issn: "0007-1013", area: "Technology", weight: 1.0}
+  - {name: "The Internet and Higher Education", issn: "1096-7516", area: "Technology", weight: 1.0}
+  - {name: "International Journal of Educational Technology in Higher Education", issn: "2365-9440", area: "Technology", weight: 1.0}
+  - {name: "Learning, Media and Technology", issn: "1743-9884", area: "Technology", weight: 1.0}
+  # Mathematics and STEM
+  - {name: "Journal for Research in Mathematics Education", issn: "0021-8251", area: "Mathematics and STEM", weight: 1.0}
+  - {name: "Educational Studies in Mathematics", issn: "0013-1954", area: "Mathematics and STEM", weight: 1.0}
+  - {name: "ZDM Mathematics Education", issn: "1863-9690", area: "Mathematics and STEM", weight: 1.0}
+  - {name: "Mathematical Thinking and Learning", issn: "1098-6065", area: "Mathematics and STEM", weight: 1.0}
+  - {name: "International Journal of STEM Education", issn: "2196-7822", area: "Mathematics and STEM", weight: 1.0}
+  - {name: "Journal of Research in Science Teaching", issn: "0022-4308", area: "Mathematics and STEM", weight: 1.0}
+  # Policy, levels and literacy
+  - {name: "Educational Evaluation and Policy Analysis", issn: "0162-3737", area: "Policy, levels and literacy", weight: 1.0}
+  - {name: "Sociology of Education", issn: "0038-0407", area: "Policy, levels and literacy", weight: 1.0}
+  - {name: "Studies in Higher Education", issn: "0307-5079", area: "Policy, levels and literacy", weight: 1.0}
+  - {name: "Early Childhood Research Quarterly", issn: "0885-2006", area: "Policy, levels and literacy", weight: 1.0}
+  - {name: "Reading Research Quarterly", issn: "0034-0553", area: "Policy, levels and literacy", weight: 1.0}

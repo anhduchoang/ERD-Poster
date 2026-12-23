@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+_site/
+.venv/
+data/.lock
+logs/
+assets/fonts/

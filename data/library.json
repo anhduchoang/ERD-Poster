@@ -1,0 +1,529 @@
+{
+ "papers": {
+  "10.1016/j.tate.2026.105951": {
+   "doi": "10.1016/j.tate.2026.105951",
+   "openalex": "W7250377884",
+   "title": "Exploring Student Teachers’ Capacity for Developing Their Self-Assessment Literacy",
+   "authors": [
+    "Johanna Kainulainen",
+    "Mirja Tarnanen",
+    "Emma Kostiainen",
+    "Reeta Neittaanmäki"
+   ],
+   "journal": "Teaching and Teacher Education",
+   "issn": "0742-051X",
+   "year": 2026,
+   "publication_date": "2026-12-11",
+   "type": "article",
+   "abstract": "This mixed-methods study examined the capacity of Finnish student teachers (STs) to develop self-assessment literacy (SAL) by analysing the accuracy of their self-assessments and the level of reflection they demonstrated. SAL refers to the ability to examine one's competence and development through reflection, utilising self-assessment criteria, assessment data, and feedback, while drawing on self-regulation, metacognition and learning-to-learn skills to support lifelong learning and professional development. Quantitative data consisted of the self-assessments and teacher assessments of 253 students and the reflections of a selected focus group (N = 28) collected before and after the teacher assessment. The quantitative results showed that self-assessment accuracy increased with competence level, though even high-performing STs demonstrated some miscalibration. A data-driven but theory-based content analysis of the reflections revealed deficiencies in the ST’ levels of reflection, even though they had external feedback to support their reflection. The results indicate a need to develop teacher education around SAL.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005755/pdf",
+   "landing_url": "https://doi.org/10.1016/j.tate.2026.105951",
+   "topics": [
+    "Student Assessment and Feedback",
+    "Reflective Practices in Education",
+    "Teacher Education and Leadership Studies"
+   ],
+   "keywords": [
+    "pre-service teachers",
+    "self-assessment accuracy",
+    "metacognition",
+    "reflection",
+    "self-regulation",
+    "teacher professional development"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 4.7,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": "2026-12-24T20:00:00+07:00"
+  },
+  "10.1186/s40594-026-00670-7": {
+   "doi": "10.1186/s40594-026-00670-7",
+   "openalex": "W7252485543",
+   "title": "A design-based model for integrated STEM teacher professional development",
+   "authors": [
+    "Teruni de Silva Lamberg",
+    "Travis Olson",
+    "Rebecca Boncoddo",
+    "Mitchell Nathan"
+   ],
+   "journal": "International Journal of STEM Education",
+   "issn": "2196-7822",
+   "year": 2026,
+   "publication_date": "2026-12-15",
+   "type": "article",
+   "abstract": "Background Real-world global challenges require interdisciplinary STEM (iSTEM) solutions; however, science and mathematics are often taught independently in K–8 classrooms, limiting opportunities for coherent integration. Teachers frequently lack interdisciplinary content knowledge, pedagogical content knowledge (PCK), and structured support for implementing iSTEM approaches. Responding to these challenges, this study investigates a multi-site professional development (PD) model developed through iterative design-based research to support teachers’ interdisciplinary learning. Nanoscience served as an authentic scientific context through which mathematics and science connections could be made explicit. Methods Using a design-based research (DBR) methodology, the PD engaged 107 K–8 teachers across four sites in a western U.S. state. The design emphasized authentic integration, interdisciplinary discourse, inquiry-based investigations, intentional sequencing of disciplinary foregrounding, and pedagogy embedded within content-rich learning. Data sources included pre- and post-assessments of integrated science–mathematics knowledge and qualitative analyses of video recordings, teacher reflections, instructional artifacts, and researcher field notes. Results Teachers demonstrated statistically significant gains in integrated science–mathematics knowledge across all sites (t = 4.50–8.11, p < .001; Cohen’s d = 1.00–1.61). Qualitative analyses documented interdisciplinary sensemaking in which mathematical reasoning supported explanations of scientific phenomena and scientific contexts gave purpose to mathematical ideas. These patterns were associated with scaffolded task design, authentic contexts, technological tools, and sequenced disciplinary emphasis. Participants also reported increased confidence and identified concrete possibilities for classroom application. Conclusions The study contributes two empirically grounded frameworks—the Content Integration Framework and the Pedagogical Integration PD Framework—which articulate design principles for interdisciplinary STEM professional development. Rather than prescribing a single model, these frameworks describe how authentic contexts, intentional sequencing, disciplinary practices, and embedded pedagogical scaffolds may be coordinated to support teacher learning. Findings illustrate the value of design-based research for examining how interdisciplinary PD design features operate together across implementation contexts.",
+   "oa_status": "gold",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1186/s40594-026-00670-7.pdf",
+   "landing_url": "https://doi.org/10.1186/s40594-026-00670-7",
+   "topics": [
+    "Science Education and Pedagogy",
+    "Mathematics Education and Teaching Techniques",
+    "Teacher Education and Leadership Studies"
+   ],
+   "keywords": [
+    "STEM integration",
+    "teacher professional development",
+    "pedagogical content knowledge",
+    "nanoscience",
+    "K-8 teachers",
+    "interdisciplinary discourse"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 4.7,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": "2026-12-25T20:00:00+07:00"
+  },
+  "10.1007/s11858-026-01879-0": {
+   "doi": "10.1007/s11858-026-01879-0",
+   "openalex": "W7252537888",
+   "title": "Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi",
+   "authors": [
+    "Arne Jakobsen",
+    "Mercy Kazima"
+   ],
+   "journal": "ZDM",
+   "issn": "1615-679X",
+   "year": 2026,
+   "publication_date": "2026-12-16",
+   "type": "article",
+   "abstract": "This study reports from the North–South collaboration project Strengthening Numeracy in the Early Years of Primary Education through Professional Development of Teachers (2016–2022), which aimed to strengthen mathematics teaching in Malawi through professional development using Lesson Study (LS). The project involved 138 teachers from a rural area in Malawi. Drawing on Ball et al.’s framework of the mathematical tasks of teaching and sociocultural perspectives of learning, particularly boundary crossing and boundary objects, the study investigates what professional knowledge became visible and how it developed through LS across four collaborative levels. Teachers’ lesson plans, notebook reflections, and written reflections from project team members were analysed thematically. The study addresses four research questions concerning professional knowledge development in (1) teacher–teacher LS collaboration within LS groups, (2) collaboration between teachers from different LS groups, (3) collaboration between teachers and the project team, and (4) collaboration between the Norwegian and Malawian project teams. The findings show that LS functions as a hybrid collaborative boundary space where participants engage with different professional perspectives. Within LS groups, teachers moved from transmissive views of teaching towards approaches emphasising learners’ active engagement with mathematical tasks. Cross-group sharing of research lessons enabled teachers to learn instructional strategies and reflect on their practices. Collaboration between teachers and the project team refined lesson design and highlighted context-specific practices. Collaboration between the Norwegian and Malawian project teams fostered reciprocal learning about LS implementation and mathematics teaching in resource-constrained contexts. Overall, the study demonstrates the potential of LS to support professional learning in international teacher education collaborations.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11858-026-01879-0.pdf",
+   "landing_url": "https://doi.org/10.1007/s11858-026-01879-0",
+   "topics": [
+    "Mathematics Education and Teaching Techniques",
+    "Teacher Education and Leadership Studies",
+    "History and Theory of Mathematics"
+   ],
+   "keywords": [
+    "lesson study",
+    "teacher professional development",
+    "North-South cooperation",
+    "mathematics education",
+    "early elementary education",
+    "boundary crossing"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 4.7,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1007/s11858-026-01876-3": {
+   "doi": "10.1007/s11858-026-01876-3",
+   "openalex": "W7252609783",
+   "title": "Primary teachers’ personal orientations toward using GenAI in programming activities for mathematics: the case of Norway",
+   "authors": [
+    "Melih Turğut",
+    "Iveta Kohanová",
+    "Eirini Geraniou",
+    "Alison Clark‐Wilson"
+   ],
+   "journal": "ZDM",
+   "issn": "1615-679X",
+   "year": 2026,
+   "publication_date": "2026-12-16",
+   "type": "article",
+   "abstract": "As programming becomes part of school mathematics internationally, little is known about how primary teachers orient themselves toward the use of generative artificial intelligence (GenAI) in programming activities. This study addresses this gap through the case of Norway, where programming is integrated into mathematics from the primary years. Drawing on the Personal Orientations component of the Pedagogical Technology Knowledge framework, the study used a survey comprising two Likert-type item sets and three open-ended questions. Responses from 85 in-service Norwegian primary teachers were analysed using Rasch models, descriptive statistics, and reflexive thematic analysis. Results indicate that teachers generally evaluated GenAI favourably in terms of pedagogical relevance, instructional usefulness, task accessibility, and support when pupils became stuck. However, responses were more mixed regarding problem solving, generalisation, conceptual learning, and productive struggle. The qualitative findings similarly positioned GenAI as supporting pupils’ engagement and teachers’ planning and task adaptation, while revealing concerns about independent mathematical reasoning, verification, overreliance on generated solutions, and limited teacher knowledge and experience. Teachers also rarely specified the mathematical content or learning goals of GenAI-supported programming activities. Overall, teachers recognised GenAI’s immediate supportive and planning-related value while remaining cautious about its perceived implications for the mathematical purposes of programming activities. The study provides exploratory evidence on primary teachers’ orientations regarding the evolving role of programming in mathematics education in Norway in the era of GenAI.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11858-026-01876-3.pdf",
+   "landing_url": "https://doi.org/10.1007/s11858-026-01876-3",
+   "topics": [
+    "Teaching and Learning Programming",
+    "Mathematics Education and Teaching Techniques",
+    "Artificial Intelligence in Education"
+   ],
+   "keywords": [
+    "generative AI",
+    "programming in mathematics education",
+    "primary school teachers",
+    "teacher orientation",
+    "in-service teachers",
+    "mathematical problem solving"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.9,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1016/j.tate.2026.105960": {
+   "doi": "10.1016/j.tate.2026.105960",
+   "openalex": "W7252850532",
+   "title": "Different Routes to Differentiated Instruction (DI): Teacher Beliefs and Classroom Practice in Secondary Education",
+   "authors": [
+    "Berber Nadia Langelaan",
+    "Izaak Dekker",
+    "Wouter Smets",
+    "Lisa Gaikhorst"
+   ],
+   "journal": "Teaching and Teacher Education",
+   "issn": "0742-051X",
+   "year": 2026,
+   "publication_date": "2026-12-18",
+   "type": "article",
+   "abstract": "Differentiated instruction (DI) is widely promoted, yet its classroom uptake remains uneven. This study explores how 16 secondary school teachers made sense of DI during a school-wide professional development initiative. Drawing on semi-structured interviews, we analyzed the interplay between teachers' reported DI practices and their underlying beliefs. DI enactment varied along two intersecting dimensions: teachers' educational beliefs, ranging from human flourishing to evidence-informed, and their perceived structural conditions, ranging from constraint-sensitive to professionally agentic. These dimensions help explain why teachers within the same school enacted DI differently. We synthesize these patterns into a conceptual model of four teacher positions. The study contributes to a more differentiated understanding of DI uptake and suggests that teacher professional development should engage with teachers’ educational aims, evidentiary orientations, and perceived room for action, rather than assuming a single route to DI enactment.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0742051X26005846/pdf",
+   "landing_url": "https://doi.org/10.1016/j.tate.2026.105960",
+   "topics": [
+    "Teacher Education and Leadership Studies",
+    "Mathematics Education and Teaching Techniques",
+    "Evaluation of Teaching Practices"
+   ],
+   "keywords": [
+    "differentiated instruction",
+    "teacher beliefs",
+    "teacher professional development",
+    "secondary school teachers",
+    "teaching practice",
+    "teacher agency"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.9,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1111/bjet.70105": {
+   "doi": "10.1111/bjet.70105",
+   "openalex": "W7252738583",
+   "title": "Beyond role‐play: A data‐grounded cognitive LLM simulation to enhance teacher self‐efficacy in collaborative learning design",
+   "authors": [
+    "Yu Yan",
+    "Changhao Liang",
+    "Hiroaki Ogata"
+   ],
+   "journal": "British Journal of Educational Technology",
+   "issn": "0007-1013",
+   "year": 2026,
+   "publication_date": "2026-12-16",
+   "type": "article",
+   "abstract": "Designing effective collaborative learning remains challenging for teachers, primarily due to the opacity of emergent student interactions and the lack of safe environments for practice. Existing training tools often rely on ‘Human‐in‐the‐loop’ role‐playing, which limits the teacher's ability to observe autonomous group dynamics. To address this, we propose a ‘Human‐on‐the‐loop’ diagnostic rehearsal paradigm, implemented via a Data‐Grounded Cognitive simulation system. By integrating authentic learner data with an LLM‐driven cognitive architecture, the system simulates autonomous, multi‐turn collaborative trajectories, allowing teachers to rehearse their collaborative learning designs. We conducted a mixed‐methods pilot study with 22 in‐service mathematics teachers to evaluate the system. Quantitative survey results indicate that the DGC system improved teachers' design self‐efficacy and perceived usefulness, and intention to use compared to a baseline system, while maintaining high ease of use. Qualitative analysis further identifies a conceptual Double‐Loop Recursive Mechanism, illustrating a potential recursive cycle, where teachers described refining strategies within the simulation, applying them in real‐world teaching contexts, and returning to the system for further refinement. This work highlights the potential of Generative AI to transcend reactive role‐playing, serving instead as a sandbox for teachers to proactively engineer complex instructional designs. Practitioner notes What is already known about this topic Designing effective collaborative learning is cognitively demanding for teachers due to the difficulty of understanding student interactions. Existing teacher training simulation systems primarily use ‘Human‐in‐the‐loop’ simulations where teachers must participate by themselves, limiting their ability to observe autonomous group dynamics. Standard generative artificial intelligence simulation systems often rely on superficial personas and lack the cognitive depth to reflect authentic student misconceptions. What this paper adds Proposes a ‘Human‐on‐the‐loop’ paradigm that empowers teachers to operate as supervisory designers who orchestrate autonomous group dynamics for diagnostic rehearsal. Introduces the Data‐Grounded Cognitive architecture, which anchors agent behaviours in real‐world student data and explicit cognitive cycles. Evaluates the simulation system through a mixed‐methods study and identifies a ‘Double‐Loop Recursive Mechanism’ illustrating teachers' perceived translation of simulated insights into their intended classroom practices. Implications for practice and/or policy The simulation system provides a low‐stakes, safe practice environment for teachers to test pedagogical strategies without ethical concerns for real students. The simulation system presents possible explanations for simulated student errors, helping teachers develop diagnostic hypotheses and consider alternative teaching strategies. Integration of the simulation system into Teacher Professional Development may support teachers' design self‐efficacy and inform their grouping strategies.",
+   "oa_status": "closed",
+   "is_oa": false,
+   "license": null,
+   "pdf_url": null,
+   "landing_url": "https://doi.org/10.1111/bjet.70105",
+   "topics": [
+    "Intelligent Tutoring Systems and Adaptive Learning",
+    "Artificial Intelligence in Education",
+    "Teacher Education and Leadership Studies"
+   ],
+   "keywords": [
+    "collaborative learning design",
+    "teacher self-efficacy",
+    "teacher professional development",
+    "mathematics teachers",
+    "double-loop learning",
+    "student misconceptions"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.4,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1038/s41539-026-00478-8": {
+   "doi": "10.1038/s41539-026-00478-8",
+   "openalex": "W7253178815",
+   "title": "Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies",
+   "authors": [
+    "HuanHuan Yin",
+    "Kaidan Deng",
+    "Xiaoqing Gu"
+   ],
+   "journal": "npj Science of Learning",
+   "issn": "2056-7936",
+   "year": 2026,
+   "publication_date": "2026-12-21",
+   "type": "review",
+   "abstract": "Generative artificial intelligence (GenAI) is increasingly integrated into embodied learning, yet evidence on its educational applications, design configurations, and outcomes remains fragmented. We systematically reviewed 39 empirical studies identified through searches of four databases and citation tracking. All included studies were published in 2025 or 2026, and nearly three-quarters of studies were conducted in higher education. Three recurrent design configurations were identified: AI-mediated simulation and role enactment, AI-scaffolded exploration and inquiry, and AI-enabled feedback and regulation. GenAI most often functioned as an instructional scaffold or situated role-play partner in virtual environments, whereas higher-degree sensorimotor embodiment remained uncommon. Studies were predominantly experimental, used small to medium samples, and involved brief interventions. Cognitive and perception-related outcomes were reported most frequently, and behavioral outcomes were assessed less often. This review characterizes the design and evaluation of GenAI-augmented embodied learning and highlights the need to examine how learners’ actions and use of GenAI support during embodied tasks relate to longer-term learning outcomes.",
+   "oa_status": "gold",
+   "is_oa": true,
+   "license": "cc-by-nc-nd",
+   "pdf_url": "https://www.nature.com/articles/s41539-026-00478-8_reference.pdf",
+   "landing_url": "https://doi.org/10.1038/s41539-026-00478-8",
+   "topics": [
+    "Artificial Intelligence in Education",
+    "Augmented Reality Applications",
+    "Intelligent Tutoring Systems and Adaptive Learning"
+   ],
+   "keywords": [
+    "generative AI",
+    "embodied learning",
+    "AI-augmented learning",
+    "educational technology"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.4,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1007/s10649-026-10596-0": {
+   "doi": "10.1007/s10649-026-10596-0",
+   "openalex": "W7154632430",
+   "title": "Mathematics teachers’ circulation and initiation patterns: responding to instructional obligations",
+   "authors": [
+    "Mitchelle Mbete Wambua",
+    "Maria Nielsen Stewart",
+    "Samuel Otten",
+    "Zandra de Araujo",
+    "Amber G. Candela"
+   ],
+   "journal": "Educational Studies in Mathematics",
+   "issn": "0013-1954",
+   "year": 2026,
+   "publication_date": "2026-12-11",
+   "type": "article",
+   "abstract": "Teacher circulation is a common yet understudied practice in mathematics classes. In this study, we examined classroom observation data focused on teacher circulation and initiation patterns in 51 Algebra classrooms across diverse contexts within the US. We also analyzed the teachers’ interview data using the practical rationality framework to understand their justifications for how they circulate and initiate discussions during student work time. We found that the majority of teachers were up and moving around (circulating), and they engaged in both proactive and reactive initiation of conversations with students. The teachers shared varied justifications for their circulation and initiation patterns, including their obligation to support students’ learning by meeting individual student needs, addressing disciplinary norms of correctness, managing interpersonal obligations to ensure that students collaborate productively and ensuring that students stay on task. We situate these findings in existing literature on teacher classroom movement and offer directions for future work.",
+   "oa_status": "green",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://www.researchsquare.com/article/rs-9236705/latest.pdf",
+   "landing_url": "https://doi.org/10.1007/s10649-026-10596-0",
+   "topics": [
+    "Mathematics Education and Teaching Techniques",
+    "Teacher Education and Leadership Studies",
+    "Communication in Education and Healthcare"
+   ],
+   "keywords": [
+    "mathematics education",
+    "teachers' movement",
+    "practical rationality",
+    "teacher obligations",
+    "classroom discourse",
+    "student cooperation"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.1,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1007/s11858-026-01883-4": {
+   "doi": "10.1007/s11858-026-01883-4",
+   "openalex": "W7224009090",
+   "title": "E-didactical contracts in students’ interactions with feedback-providing systems",
+   "authors": [
+    "George Kinnear",
+    "Igor’ Kontorovich"
+   ],
+   "journal": "ZDM",
+   "issn": "1615-679X",
+   "year": 2026,
+   "publication_date": "2026-12-21",
+   "type": "article",
+   "abstract": "Digital assessment systems offer new possibilities for providing feedback in mathematics, yet little is known about how students interact with such systems. This study examines undergraduate students’ interactions with feedback in STACK – an interactive e-assessment environment based on example-generation tasks. Drawing on the construct of didactical contract from the theory of didactical situations, we introduce the notion of e-didactical contracts to capture the approaches that students adopt when working with feedback-providing systems. Our analysis of think-aloud interviews with 17 undergraduate mathematics students in the UK and New Zealand identified three types of contracts: Affirmation, Guidance, and Outsourcing. The contracts differ in the roles the students ascribe to the system and themselves, the locus of mathematical knowledge, and the anticipated interaction with the system. Students also shifted between contracts within a session, and these shifts co-occurred with the demands of particular tasks and the affordances of the system. Our findings show that students can interact in ways that challenge task designers’ assumptions, thereby informing research on feedback and e-assessment.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": null,
+   "landing_url": "https://doi.org/10.1007/s11858-026-01883-4",
+   "topics": [
+    "Student Assessment and Feedback",
+    "Mathematics Education and Teaching Techniques",
+    "Intelligent Tutoring Systems and Adaptive Learning"
+   ],
+   "keywords": [
+    "didactical contract",
+    "online assessment",
+    "stacks",
+    "mathematics education",
+    "student-technology interaction",
+    "think-aloud interviews"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.1,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1007/s11858-026-01878-1": {
+   "doi": "10.1007/s11858-026-01878-1",
+   "openalex": "W7250330168",
+   "title": "Who produces and who validates the graph? Students’ graphicacy when working with generative AI",
+   "authors": [
+    "Aldo Peres Campos e Lopes"
+   ],
+   "journal": "ZDM",
+   "issn": "1615-679X",
+   "year": 2026,
+   "publication_date": "2026-12-11",
+   "type": "article",
+   "abstract": "Generative artificial intelligence (GenAI) lets students produce and refine graphs quickly, but little is known about whether, when modelling with it, they question, adapt and justify these representations or reproduce them uncritically. This mixed-methods study examines how engineering students’ graphicacy, including its critical dimension, articulates with their interaction with GenAI in mathematical modelling, and how computational thinking (CT) relates to graphicacy. Graphicacy (Graph Literacy Scale, Mini-VLAT) and CT (Computational Thinking Scale) were measured in 129 students, and the productions of seven groups with contrasting profiles were analysed by reading levels and human–GenAI interaction configurations. CT correlated positively, weakly to moderately, with both graphicacy measures. High-performing groups tended to produce more elaborate representations and use GenAI for refinement and validation; in low-performing groups, descriptive readings tended to co-occur with passive dependence on the tool. In heterogeneous cases, this relationship was less predictable: high scores coexisted with uncritical reproduction of generated content, and one group’s critical reading appeared only in its oral presentation. The study articulates graphicacy and human–GenAI interaction configurations through epistemic control and integrates individual scores and collective productions through the modelling task. It suggests, as a proposition for further examination, that the central demand on students may shift from constructing graphs to validating graphs and interpretations produced with GenAI.",
+   "oa_status": "hybrid",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s11858-026-01878-1.pdf",
+   "landing_url": "https://doi.org/10.1007/s11858-026-01878-1",
+   "topics": [
+    "Statistics Education and Methodologies",
+    "Teaching and Learning Programming",
+    "Mathematics Education and Teaching Techniques"
+   ],
+   "keywords": [
+    "graphicacy",
+    "generative AI",
+    "mathematical modeling",
+    "computational thinking",
+    "graph literacy",
+    "human-AI interaction"
+   ],
+   "cited_by": 0,
+   "source": "scan",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 3.1,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  },
+  "10.1186/s41239-023-00392-8": {
+   "doi": "10.1186/s41239-023-00392-8",
+   "openalex": "W4366783381",
+   "title": "Artificial intelligence in higher education: the state of the field",
+   "authors": [
+    "Helen Crompton",
+    "Diane Burke"
+   ],
+   "journal": "International Journal of Educational Technology in Higher Education",
+   "issn": "2365-9440",
+   "year": 2023,
+   "publication_date": "2023-04-24",
+   "type": "article",
+   "abstract": "This systematic review provides unique findings with an up-to-date examination of artificial intelligence (AI) in higher education (HE) from 2016 to 2022. Using PRISMA principles and protocol, 138 articles were identified for a full examination. Using a priori, and grounded coding, the data from the 138 articles were extracted, analyzed, and coded. The findings of this study show that in 2021 and 2022, publications rose nearly two to three times the number of previous years. With this rapid rise in the number of AIEd HE publications, new trends have emerged. The findings show that research was conducted in six of the seven continents of the world. The trend has shifted from the US to China leading in the number of publications. Another new trend is in the researcher affiliation as prior studies showed a lack of researchers from departments of education. This has now changed to be the most dominant department. Undergraduate students were the most studied students at 72%. Similar to the findings of other studies, language learning was the most common subject domain. This included writing, reading, and vocabulary acquisition. In examination of who the AIEd was intended for 72% of the studies focused on students, 17% instructors, and 11% managers. In answering the overarching question of how AIEd was used in HE, grounded coding was used. Five usage codes emerged from the data: (1) Assessment/Evaluation, (2) Predicting, (3) AI Assistant, (4) Intelligent Tutoring System (ITS), and (5) Managing Student Learning. This systematic review revealed gaps in the literature to be used as a springboard for future researchers, including new tools, such as Chat GPT.",
+   "oa_status": "diamond",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": "https://educationaltechnologyjournal.springeropen.com/counter/pdf/10.1186/s41239-023-00392-8",
+   "landing_url": "https://doi.org/10.1186/s41239-023-00392-8",
+   "topics": [
+    "Artificial Intelligence in Education",
+    "Intelligent Tutoring Systems and Adaptive Learning",
+    "Artificial Intelligence in Healthcare and Education"
+   ],
+   "keywords": [
+    "artificial intelligence in higher education",
+    "artificial intelligence in education",
+    "intelligent tutoring systems",
+    "AI assistants",
+    "assessment and evaluation",
+    "student learning management"
+   ],
+   "cited_by": 5337,
+   "source": "older",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 8.25,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": "2026-12-26T20:00:00+07:00"
+  },
+  "10.1186/s41239-019-0176-8": {
+   "doi": "10.1186/s41239-019-0176-8",
+   "openalex": "W3014646985",
+   "title": "Mapping research in student engagement and educational technology in higher education: a systematic evidence map",
+   "authors": [
+    "Melissa Bond",
+    "Katja Buntins",
+    "Svenja Bedenlier",
+    "Olaf Zawacki‐Richter",
+    "Michael Kerres"
+   ],
+   "journal": "International Journal of Educational Technology in Higher Education",
+   "issn": "2365-9440",
+   "year": 2020,
+   "publication_date": "2020-01-22",
+   "type": "article",
+   "abstract": "Digital technology has become a central aspect of higher education, inherently affecting all aspects of the student experience. It has also been linked to an increase in behavioural, affective and cognitive student engagement, the facilitation of which is a central concern of educators. In order to delineate the complex nexus of technology and student engagement, this article systematically maps research from 243 studies published between 2007 and 2016. Research within the corpus was predominantly undertaken within the United States and the United Kingdom, with only limited research undertaken in the Global South, and largely focused on the fields of Arts & Humanities, Education, and Natural Sciences, Mathematics & Statistics. Studies most often used quantitative methods, followed by mixed methods, with little qualitative research methods employed. Few studies provided a definition of student engagement, and less than half were guided by a theoretical framework. The courses investigated used blended learning and text-based tools (e.g. discussion forums) most often, with undergraduate students as the primary target group. Stemming from the use of educational technology, behavioural engagement was by far the most often identified dimension, followed by affective and cognitive engagement. This mapping article provides the grounds for further exploration into discipline-specific use of technology to foster student engagement.",
+   "oa_status": "diamond",
+   "is_oa": true,
+   "license": "cc-by",
+   "pdf_url": null,
+   "landing_url": "https://doi.org/10.1186/s41239-019-0176-8",
+   "topics": [
+    "Online and Blended Learning",
+    "Educational Technology in Learning",
+    "Online Learning and Analytics"
+   ],
+   "keywords": [
+    "student engagement",
+    "educational technology",
+    "higher education",
+    "behavioral engagement",
+    "emotional engagement",
+    "cognitive engagement"
+   ],
+   "cited_by": 2438,
+   "source": "older",
+   "added": "2026-12-23T06:53:26+00:00",
+   "score": 6.98,
+   "status": "suggested",
+   "week": "2026-W52",
+   "proposed_date": null
+  }
+ },
+ "weeks": {
+  "2026-W52": {
+   "candidates": [
+    "10.1016/j.tate.2026.105951",
+    "10.1186/s40594-026-00670-7",
+    "10.1007/s11858-026-01879-0",
+    "10.1007/s11858-026-01876-3",
+    "10.1016/j.tate.2026.105960",
+    "10.1111/bjet.70105",
+    "10.1038/s41539-026-00478-8",
+    "10.1007/s10649-026-10596-0",
+    "10.1007/s11858-026-01883-4",
+    "10.1007/s11858-026-01878-1",
+    "10.1186/s41239-023-00392-8",
+    "10.1186/s41239-019-0176-8"
+   ],
+   "slots": [
+    "2026-12-24T20:00:00+07:00",
+    "2026-12-25T20:00:00+07:00",
+    "2026-12-26T20:00:00+07:00"
+   ],
+   "scanned": "2026-12-23T13:53:24.525616+07:00",
+   "confirmed": false
+  }
+ },
+ "log": [
+  {
+   "at": "2026-12-23T06:53:26+00:00",
+   "msg": "Scan 2026-W52: 65 recent works found, 12 suggested (2 older)."
+  }
+ ],
+ "updated": "2026-12-23T06:53:26+00:00"
+}

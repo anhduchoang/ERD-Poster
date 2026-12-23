@@ -1,0 +1,81 @@
+# Educational Research Digest: main settings. Edit and commit; every Action reads this file.
+config_version: 2                  # bumped when an update must replace this file (old one is kept as a backup)
+
+site_name: "Educational Research Digest"
+timezone_offset: "+07:00"          # Vietnam time; publish times below are in this zone
+
+scan:
+  window_days: 14                  # how far back the weekly scan looks
+  max_candidates: 12               # papers shown in the weekly pick list
+  older_papers: 2                  # well-cited older papers mixed in each week
+  older_min_years: 3
+  older_max_years: 10
+  types: ["article", "review"]
+  require_abstract: true
+  focus_keywords:                  # papers matching these rank higher
+    - mathematics education
+    - mathematics teaching
+    - teacher professional development
+    - teacher education
+    - lifelong learning
+    - assessment
+    - educational technology
+    - artificial intelligence
+    - primary school
+    - early childhood
+
+schedule:
+  # Proposed publish slots each week (weekday 0 = Monday) at a local time.
+  slots:
+    - {weekday: 0, time: "20:00"}
+    - {weekday: 1, time: "20:00"}
+    - {weekday: 3, time: "20:00"}
+    - {weekday: 4, time: "20:00"}
+    - {weekday: 5, time: "20:00"}
+
+writing:
+  language: "en"
+  min_words: 200
+  max_words: 400
+  fixed_hashtags: ["#EducationalResearch", "#ResearchDigest"]
+  max_topic_hashtags: 4
+  # Who writes the post text:
+  #   "claude"   = your Claude, through Claude Code. On GitHub it needs the CLAUDE_CODE_OAUTH_TOKEN
+  #                repository secret (made with `claude setup-token`); it uses your Claude plan's usage.
+  #   "template" = no AI, built from the abstract only
+  # If Claude is missing or fails, the template is used, so a draft is always made.
+  provider: "claude"
+  claude_model: ""
+
+brand:
+  crimson: "#9E1B32"
+  crimson_dark: "#6E1023"
+  yellow: "#FFD23F"
+  white: "#FFFFFF"
+  width: 1080
+  height: 1350
+  font_bold: "assets/fonts/BeVietnamPro-Bold.ttf"
+  font_regular: "assets/fonts/BeVietnamPro-Regular.ttf"
+
+images:
+  # Picture inside the frame: an open-licensed, non-AI photo, or a plain card. Never a snapshot of the paper.
+  photo_sources: ["wikimedia", "openverse"]
+  allowed_licenses: ["cc0", "pdm", "by", "by-sa"]
+  default_photo_query: "classroom"
+  # Visual search words for photos, matched against the paper's keywords and topics.
+  photo_queries:
+    mathematics: "mathematics classroom"
+    teacher: "teacher classroom"
+    early childhood: "kindergarten children"
+    higher education: "university lecture"
+    university: "university students"
+    reading: "children reading books"
+    literacy: "children reading books"
+    technology: "students laptops classroom"
+    online: "student laptop studying"
+    science: "science class laboratory school"
+    assessment: "students exam"
+    policy: "school building"
+    motivation: "students studying"
+    language: "language class"
+
