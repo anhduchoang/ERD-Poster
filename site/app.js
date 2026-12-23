@@ -170,6 +170,25 @@ async function loadRepoImages(root) {
     } catch (_) { /* leave the published copy */ }
   }
 }
+/* While a photo or text is being remade on GitHub, check every 20 seconds and show the result
+   as soon as the Action has saved it (no page reload needed). */
+let watching = null;
+function watchRerenders() {
+  if (watching || state.mode !== "github") return;
+  const started = Date.now();
+  watching = setInterval(async () => {
+    const waiting = Object.values(state.lib.papers || {}).some((p) => p.post && p.post.rerender);
+    if (!waiting || Date.now() - started > 10 * 60 * 1000) { clearInterval(watching); watching = null; return; }
+    try {
+      const c = cfg();
+      const f = await gh(`/repos/${c.repo}/contents/data/library.json?ref=${c.branch}`);
+      if (f.sha === state.sha) return;
+      const typing = document.activeElement && ["INPUT", "TEXTAREA"].includes(document.activeElement.tagName);
+      if (typing) return; // don't redraw under the cursor; try again next time
+      state.lib = JSON.parse(b64ToUtf8(f.content)); state.sha = f.sha; renderAll();
+    } catch (_) { /* try again next time */ }
+  }, 20000);
+}
 function banner(html) { const b = $("#banner"); b.innerHTML = html; b.hidden = false; }
 
 /* ---------- OpenAlex in the browser (search and DOI) ---------- */
@@ -324,11 +343,12 @@ function renderDrafts() {
     if (!p.post) return `<div class="card">${paperHead(p)}<p class="meta">Picked for ${esc(fmtDate(p.proposed_date))}. The draft is being built; reload in a few minutes.</p></div>`;
     const po = p.post, n = words(po.intro), key = p.week || currentWeekKey();
     return `<div class="card" data-doi="${esc(pid(p))}"><div class="draft">
-      <div><img src="${esc(imageUrl(p))}" data-path="${esc(po.image || "")}" data-v="${esc(po.image_version || 0)}" alt="Post photo" loading="lazy">
+      <div class="photo-box${po.rerender ? " pending" : ""}"><img src="${esc(imageUrl(p))}" data-path="${esc(po.image || "")}" data-v="${esc(po.image_version || 0)}" alt="Post photo" loading="lazy">
+        ${po.rerender ? `<div class="photo-wait">Making a new photo… it appears here by itself in about two minutes.</div>` : ""}
         <div class="meta" style="margin-top:6px">${esc(po.image_credit || "")}${po.image_source_url ? ` · <a href="${esc(po.image_source_url)}" target="_blank" rel="noopener">source</a>` : ""}</div>
         <div class="actions">
-          ${p.kind === "custom" ? "" : `<button data-act="next_photo">Next photo</button>`}
-          <button data-act="plain">${p.kind === "custom" ? "Rebuild photo" : "Plain card"}</button>
+          ${p.kind === "custom" ? "" : `<button data-act="next_photo" ${po.rerender ? "disabled" : ""}>Next photo</button>`}
+          <button data-act="plain" ${po.rerender ? "disabled" : ""}>${p.kind === "custom" ? "Rebuild photo" : "Plain card"}</button>
           <a class="btn" href="${esc(imageUrl(p))}" download="${esc((po.image || "photo.jpg").split("/").pop())}">Download photo</a></div></div>
       <div>${paperHead(p)}
         <label>Post title</label><input type="text" data-f="title" value="${esc(po.title)}">
@@ -379,7 +399,8 @@ function draftAction(card, act, btn) {
     case "unapprove": return mutate(`unapprove ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].status = "drafted"; });
     case "rewrite": return mutate(`rewrite text ${doi}`, (lib) => { lib.papers[doi].post.rerender = "both"; });
     case "next_photo": case "title_page": case "plain":
-      return mutate(`photo (${act}) ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].post.rerender = lib.papers[doi].kind === "custom" ? "image" : act; });
+      return mutate(`photo (${act}) ${doi}`, (lib) => { apply(lib.papers[doi]); lib.papers[doi].post.rerender = lib.papers[doi].kind === "custom" ? "image" : act; })
+        .then(() => { toast(act === "next_photo" ? "Finding another photo. It replaces this one here in about two minutes." : "Making the plain card. It shows here in about two minutes.", 5000); watchRerenders(); });
     case "copy": navigator.clipboard.writeText(fullText(d)).then(() => toast("Post text copied"), () => toast("Copying is blocked here; select the text and copy it by hand.")); return;
     case "posted": return mutate(`mark posted ${doi}`, (lib) => { const p = lib.papers[doi]; apply(p); p.status = "posted"; p.posted_at = nowIso(); });
     case "drop": if (!askTwice(btn, "Click again to move back")) return;
@@ -560,6 +581,7 @@ async function boot() {
     if (notes.length) banner(esc(notes.join(" ")));
   } else if (state.mode === "preview") banner(`Preview mode: edits are kept in this browser only. Add your repository and token in <a href="#" data-goto="settings">Settings</a> to save them to GitHub.`);
   renderAll(); renderFind(); renderCustom();
+  watchRerenders();
 }
 /* On the Mac: notice when background work finishes, and offer to refresh without losing typing. */
 setInterval(async () => {

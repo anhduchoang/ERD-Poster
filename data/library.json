@@ -64,6 +64,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg/1920px-A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:a public high school math teacher in a classroom in the united states",
      "title:a public high school math teacher in a classroom in the united states 11"
     ],
     "image_candidates": [
@@ -394,6 +395,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(41258590985).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2841258590985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
      "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 41258590985"
     ],
     "image_candidates": [
@@ -607,7 +609,8 @@
       "text": "File:東京女子高等師範学校数学教室.jpg 東京女子高等師範学校数学教室 Category:Classrooms in Japan Category:Japan in the 1930s Category:Mathematical education in Japan Category:PD-1996 (with a reason) Category:PD-Japan-oldphoto Category:Template Unknown (author) Category:Tokyo Women's Higher Normal School",
       "query": "mathematics classroom"
      }
-    ]
+    ],
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -672,6 +675,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
      "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954959071"
     ],
     "image_candidates": [
@@ -1046,7 +1050,13 @@
      }
     ],
     "updated": "2026-12-23T08:40:42+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+     "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "series:barchart math classroom",
+     "title:barchart math classroom 001"
+    ]
    }
   },
   "10.1016/j.tate.2026.105960": {
@@ -1211,6 +1221,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:classroom in nesin matematik k y",
      "title:classroom in nesin matematik k y"
     ]
    }
@@ -1372,7 +1383,13 @@
      }
     ],
     "updated": "2026-12-23T08:48:08+00:00",
-    "image_version": 2
+    "image_version": 2,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg",
+     "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:classroom blackboard at cornell university ithaca ny",
+     "title:classroom blackboard at cornell university ithaca ny 25"
+    ]
    }
   },
   "10.1038/s41539-026-00478-8": {
@@ -1436,6 +1453,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_high_school_classroom_in_North_Carolina_04.jpg/1920px-A_high_school_classroom_in_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:a high school classroom in north carolina",
      "title:a high school classroom in north carolina 04"
     ],
     "image_candidates": [
@@ -2295,6 +2313,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg",
      "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "series:classroom scene in washington d c elementary school children working with blocks and at blackboard in mathematics class lccn",
      "title:classroom scene in washington d c elementary school children working with blocks and at blackboard in mathematics class lccn2001703711"
     ]
    }
@@ -2459,8 +2478,10 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
      "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954960421"
-    ]
+    ],
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -2622,8 +2643,10 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:hunt hall north carolina school of science and mathematics watts hillandale durham nc",
      "title:hunt hall north carolina school of science and mathematics watts hillandale durham nc 48954419543"
-    ]
+    ],
+    "rerender": "new_photo"
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -2688,6 +2711,7 @@
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7122).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg/1920px-2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+     "series:joseph fisher public lecture at adelaide university dscf",
      "title:2026 joseph fisher public lecture at adelaide university dscf7122"
     ],
     "image_candidates": [
@@ -3023,7 +3047,13 @@
      }
     ],
     "updated": "2026-12-23T08:41:33+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "image_keys": [
+     "https://commons.wikimedia.org/wiki/File:Anatomy_Lecture_Theatre,_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg",
+     "https://upload.wikimedia.org/wikipedia/commons/f/f6/Anatomy_Lecture_Theatre%2C_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+     "series:anatomy lecture theatre edinburgh university geograph org uk",
+     "title:anatomy lecture theatre edinburgh university geograph org uk 1518594"
+    ]
    }
   }
  },

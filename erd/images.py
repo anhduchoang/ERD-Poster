@@ -185,6 +185,10 @@ def photo_key(c: dict) -> set[str]:
     t = re.sub(r"[^a-z0-9]+", " ", t).strip()
     if len(t) >= 8:
         keys.add("title:" + t)
+        # Photo series ("Hunt Hall ... 01", "... 02") count as the same picture.
+        series = re.sub(r"\s+", " ", re.sub(r"\d+", " ", t)).strip()
+        if len(series) >= 12:
+            keys.add("series:" + series)
     return keys
 
 
