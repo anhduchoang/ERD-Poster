@@ -38,9 +38,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-24T20:00:00+07:00"
+   "proposed_date": "2026-12-24T20:00:00+07:00",
+   "post": {
+    "intro": "Teachers are expected to keep learning throughout their careers, and that depends partly on being able to take an honest, thoughtful look at their own strengths and gaps. Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen and Reeta Neittaanmäki explore this in Teaching and Teacher Education (2026). They ask about Finnish student teachers' capacity to develop self-assessment literacy: the ability to reflect on one's competence and development using assessment criteria, assessment data and feedback.\n\nThe researchers used mixed methods, looking at both accuracy and reflection. They analysed self-assessments and teacher assessments of 253 students. They also examined reflections from a selected focus group of 28, collected before and after the teacher assessment.\n\nSelf-assessment accuracy increased with competence level. However, even high-performing student teachers showed some miscalibration, meaning their own judgements did not fully match their competence as assessed. The reflections also revealed deficiencies in the student teachers' levels of reflection, even though they had external feedback to support them.\n\nFor those of us who work with future teachers, this is a useful reminder that giving feedback may not be enough on its own to prompt deeper reflection. The authors conclude that teacher education needs further development around self-assessment literacy. This is something to consider when planning how students work with criteria, assessment information and feedback.\n\nHow do you help student teachers, or your own colleagues and learners, move from receiving feedback to really reflecting on it? Share your experiences in the comments.",
+    "title": "How Well Can Student Teachers Assess Their Own Competence?",
+    "image_source_url": "https://www.flickr.com/photos/46021126@N00/15226908608",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#TeacherEducation",
+     "#SelfAssessment",
+     "#ReflectivePractice",
+     "#AssessmentLiteracy"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1016-j-tate-2026-105951.jpg",
+    "writer": "claude",
+    "footer": "Paper: Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen et al. (2026). Exploring Student Teachers’ Capacity for Developing Their Self-Assessment Literacy. Teaching and Teacher Education.\nRead it: https://doi.org/10.1016/j.tate.2026.105951 (open access)",
+    "image_credit": "Photo: IQRemix, CC BY-SA 2.0, via Openverse (flickr).",
+    "image_candidates": [
+     {
+      "url": "https://live.staticflickr.com/2942/15226908608_576e751cd7_b.jpg",
+      "title": "Fort Edmonton Park",
+      "author": "IQRemix",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/46021126@N00/15226908608"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51366783642_67b0294ed5_b.jpg",
+      "title": "202108009-FNS-UNC-0006",
+      "author": "USDAgov",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/41284017@N08/51366783642"
+     },
+     {
+      "url": "https://live.staticflickr.com/7589/16983099235_b7f70ff23b_b.jpg",
+      "title": "mathcamp",
+      "author": "SFU - Communications & Marketing",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/45160304@N02/16983099235"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52427672245_0f3fbe86ff_b.jpg",
+      "title": "WBHS-Academics-MatricArtExhibition (25)",
+      "author": "wynbergmedia",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/156338908@N08/52427672245"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52427502589_506bfe6b67_b.jpg",
+      "title": "WBHS-Academics-MatricArtExhibition (17)",
+      "author": "wynbergmedia",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/156338908@N08/52427502589"
+     },
+     {
+      "url": "https://live.staticflickr.com/3927/15228532850_f989b5b542_b.jpg",
+      "title": "Anne Gillies: Unconscious Bias",
+      "author": "OregonDOT",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/28364885@N02/15228532850"
+     },
+     {
+      "url": "https://live.staticflickr.com/2815/13629397974_892793eff9_b.jpg",
+      "title": "Classroom scene with teacher Sally B. Tripp and students",
+      "author": "Boston City Archives",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/48039697@N05/13629397974"
+     },
+     {
+      "url": "https://live.staticflickr.com/3727/13629400924_8f36a4ede2_b.jpg",
+      "title": "Classroom scene with teacher Kate Hobart showing students how to use mirrors to assist speech-learning",
+      "author": "Boston City Archives",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/48039697@N05/13629400924"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51782754708_45eeb84a23_b.jpg",
+      "title": "Washington Township School, 1913 - Porter County, Indiana",
+      "author": "Shook Photos",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/24724221@N07/51782754708"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52315991746_e2f2a77164_b.jpg",
+      "title": "20220525-FNS-LSC-0221",
+      "author": "USDAgov",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/41284017@N08/52315991746"
+     },
+     {
+      "url": "https://live.staticflickr.com/5476/14543751146_205a8cf1f7_b.jpg",
+      "title": "GearUP Sessions: LEAN & TEAM",
+      "author": "startup_mena",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/123943225@N07/14543751146"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52317244717_72a1aefbed_b.jpg",
+      "title": "20220526-FNS-LSC-0092",
+      "author": "USDAgov",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/41284017@N08/52317244717"
+     }
+    ],
+    "updated": "2026-12-23T08:40:24+00:00",
+    "image_version": 1
+   }
   },
   "10.1186/s40594-026-00670-7": {
    "doi": "10.1186/s40594-026-00670-7",
@@ -80,9 +199,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-25T20:00:00+07:00"
+   "proposed_date": "2026-12-25T20:00:00+07:00",
+   "post": {
+    "intro": "Many real-world challenges call for science, technology, engineering and mathematics to work together. Yet in K–8 classrooms, science and math are often taught separately, and teachers frequently lack the knowledge and structured support needed to bring them together. So how might professional development help teachers make meaningful connections between them?\n\nTeruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo and Mitchell Nathan explored this question in the International Journal of STEM Education (2026). Using design-based research, an approach in which a design is developed and refined iteratively, they studied a professional development model with 107 K–8 teachers at four sites in a western U.S. state. Nanoscience provided an authentic setting for making links between math and science visible. The researchers compared teachers' integrated science and math knowledge before and after, and analyzed videos, reflections, instructional artifacts and field notes.\n\nTeachers showed statistically significant knowledge gains at all four sites. The qualitative findings showed mathematical reasoning helping to explain scientific phenomena, while science gave math ideas a sense of purpose. These patterns were associated with scaffolded tasks, authentic contexts, technological tools and a planned sequence for bringing each discipline to the foreground. Teachers also reported greater confidence and identified concrete possibilities for their classrooms.\n\nFor those planning professional learning, the study offers two frameworks, one for content integration and one for pedagogical integration. They are not a single recipe. Instead, they describe how context, sequencing, disciplinary practices and teaching supports might be coordinated, with pedagogy embedded in rich content.\n\n**Over to you:** Where have you seen science and math connect in a way that truly deepened understanding of both, and what made it work?",
+    "title": "Connecting Science and Math: What Helped K–8 Teachers Learn",
+    "image_source_url": "https://www.flickr.com/photos/66944824@N05/16790311779",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#STEMEducation",
+     "#TeacherProfessionalDevelopment",
+     "#MathEducation",
+     "#ScienceEducation"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1186-s40594-026-00670-7.jpg",
+    "writer": "claude",
+    "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
+    "image_credit": "Photo: Ittmust, CC BY 2.0, via Openverse (flickr).",
+    "image_candidates": [
+     {
+      "url": "https://live.staticflickr.com/7613/16790311779_da4f982cff_b.jpg",
+      "title": "'J'emmerde le racisme, et l'islamophobie, et l'antisémitisme, et le sexisme et l'homophobie, et la lesbophobie et la transphobie.... ET LE CAPITALISME' Paris 2015",
+      "author": "Ittmust",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/66944824@N05/16790311779"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
+      "title": "RI-01644 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52770780865"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52769830152_ac7dbd0c6b_b.jpg",
+      "title": "RI-01645 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52769830152"
+     },
+     {
+      "url": "https://live.staticflickr.com/3929/15222255720_919e9c23c8_b.jpg",
+      "title": "namnlöst-7",
+      "author": "LeWeb14",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/86704644@N00/15222255720"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52770293126_c0b3f1ebbc_b.jpg",
+      "title": "RI_0465 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52770293126"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53375412874_79b88443ce_b.jpg",
+      "title": "President visited metro school in Kharkiv and talked to pupils.",
+      "author": "President Of Ukraine",
+      "license": "CC0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/165930373@N06/53375412874"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/54439501589_d76fd2a6a5_b.jpg",
+      "title": "2025 Teacher Night",
+      "author": "Jefferson Lab",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/53950384@N02/54439501589"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/54438450917_3601966263_b.jpg",
+      "title": "2025 Teacher Night",
+      "author": "Jefferson Lab",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/53950384@N02/54438450917"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51972975740_4080a14976_b.jpg",
+      "title": "Franklin W. Olin Hall, Centre College, Walnut Street, Danville, KY",
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/59081381@N03/51972975740"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53375538565_78a0052d70_b.jpg",
+      "title": "President visited metro school in Kharkiv and talked to pupils.",
+      "author": "President Of Ukraine",
+      "license": "CC0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/165930373@N06/53375538565"
+     },
+     {
+      "url": "https://live.staticflickr.com/3928/15220559489_ff3b656d51_b.jpg",
+      "title": "Menu for The Whole Beast, Market Street's The Hall",
+      "author": "Gary Soup",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/87117631@N00/15220559489"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53759546125_65332119ce_b.jpg",
+      "title": "Summer school Fluid Dynamics for Sustainability and the Environment",
+      "author": "Ecole polytechnique / Paris / France",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/117994717@N06/53759546125"
+     }
+    ],
+    "updated": "2026-12-23T08:40:31+00:00",
+    "image_version": 1
+   }
   },
   "10.1007/s11858-026-01879-0": {
    "doi": "10.1007/s11858-026-01879-0",
@@ -120,9 +358,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-24T20:00:00+07:00"
+   "proposed_date": "2026-12-24T20:00:00+07:00",
+   "post": {
+    "intro": "How does teachers' professional knowledge grow when they plan, discuss and reflect on lessons together, especially across schools, roles and countries? In a new article in ZDM, Arne Jakobsen and Mercy Kazima explore this question through Lesson Study, an approach to professional development built around collaborative work on lessons.\n\nThe study draws on a North–South collaboration between Norwegian and Malawian project teams, which ran from 2016 to 2022 and aimed to strengthen mathematics teaching in the early years of primary education in Malawi. The project involved 138 teachers from a rural area. The authors analysed teachers' lesson plans and notebook reflections, along with written reflections from project team members. They looked at learning at four levels: within Lesson Study groups, between groups, between teachers and the project team, and between the two national teams.\n\nThe findings show learning at each level. Within their groups, teachers moved from seeing teaching mainly as passing on knowledge towards approaches that emphasise learners' active engagement with mathematical tasks. Sharing research lessons across groups helped teachers pick up instructional strategies and reflect on their own practice. Working with the project team refined lesson design and brought context-specific practices to light. The Norwegian and Malawian teams also learned from each other about carrying out Lesson Study and teaching mathematics where resources are limited.\n\nWhy does this matter? The study highlights Lesson Study as a shared space where people with different professional perspectives can meet and learn from one another. For school leaders and teacher educators, it suggests that opportunities for exchange beyond a single teacher group may be worth planning for. It also shows the potential of Lesson Study in international teacher education partnerships, where learning can travel in more than one direction.\n\nOver to you: when you have worked with colleagues on a lesson, whose perspective changed your thinking the most, and what did you do differently afterwards?",
+    "title": "What Can Teachers Learn Together Through Lesson Study in Malawi?",
+    "image_source_url": "https://www.flickr.com/photos/66944824@N05/16790311779",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#LessonStudy",
+     "#MathematicsEducation",
+     "#TeacherProfessionalDevelopment",
+     "#PrimaryEducation"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1007-s11858-026-01879-0.jpg",
+    "writer": "claude",
+    "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
+    "image_credit": "Photo: Ittmust, CC BY 2.0, via Openverse (flickr).",
+    "image_candidates": [
+     {
+      "url": "https://live.staticflickr.com/7613/16790311779_da4f982cff_b.jpg",
+      "title": "'J'emmerde le racisme, et l'islamophobie, et l'antisémitisme, et le sexisme et l'homophobie, et la lesbophobie et la transphobie.... ET LE CAPITALISME' Paris 2015",
+      "author": "Ittmust",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/66944824@N05/16790311779"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
+      "title": "RI-01644 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52770780865"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52769830152_ac7dbd0c6b_b.jpg",
+      "title": "RI-01645 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52769830152"
+     },
+     {
+      "url": "https://live.staticflickr.com/3929/15222255720_919e9c23c8_b.jpg",
+      "title": "namnlöst-7",
+      "author": "LeWeb14",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/86704644@N00/15222255720"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52770293126_c0b3f1ebbc_b.jpg",
+      "title": "RI_0465 - SSV Oliver Hazard Perry",
+      "author": "archer10 (Dennis)",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22490717@N02/52770293126"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53375412874_79b88443ce_b.jpg",
+      "title": "President visited metro school in Kharkiv and talked to pupils.",
+      "author": "President Of Ukraine",
+      "license": "CC0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/165930373@N06/53375412874"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/54439501589_d76fd2a6a5_b.jpg",
+      "title": "2025 Teacher Night",
+      "author": "Jefferson Lab",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/53950384@N02/54439501589"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/54438450917_3601966263_b.jpg",
+      "title": "2025 Teacher Night",
+      "author": "Jefferson Lab",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/53950384@N02/54438450917"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51972975740_4080a14976_b.jpg",
+      "title": "Franklin W. Olin Hall, Centre College, Walnut Street, Danville, KY",
+      "author": "w_lemay",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/59081381@N03/51972975740"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53375538565_78a0052d70_b.jpg",
+      "title": "President visited metro school in Kharkiv and talked to pupils.",
+      "author": "President Of Ukraine",
+      "license": "CC0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/165930373@N06/53375538565"
+     },
+     {
+      "url": "https://live.staticflickr.com/3928/15220559489_ff3b656d51_b.jpg",
+      "title": "Menu for The Whole Beast, Market Street's The Hall",
+      "author": "Gary Soup",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/87117631@N00/15220559489"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53759546125_65332119ce_b.jpg",
+      "title": "Summer school Fluid Dynamics for Sustainability and the Environment",
+      "author": "Ecole polytechnique / Paris / France",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/117994717@N06/53759546125"
+     }
+    ],
+    "updated": "2026-12-23T08:40:37+00:00",
+    "image_version": 1
+   }
   },
   "10.1007/s11858-026-01876-3": {
    "doi": "10.1007/s11858-026-01876-3",
@@ -162,9 +519,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.9,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-25T20:00:00+07:00"
+   "proposed_date": "2026-12-25T20:00:00+07:00",
+   "post": {
+    "intro": "Programming is becoming part of school mathematics in many countries. But how do primary teachers feel about using generative AI (GenAI) in programming activities? A new paper in ZDM by Melih Turğut, Iveta Kohanová, Eirini Geraniou and Alison Clark-Wilson explores this question in Norway, where programming is part of mathematics from the primary years.\n\nThe researchers surveyed 85 in-service primary teachers, using two sets of rating-scale items and three open-ended questions. They analysed the responses with Rasch models, descriptive statistics and reflexive thematic analysis.\n\nTeachers generally saw GenAI favourably: as pedagogically relevant, useful for instruction, helpful in making tasks accessible and a support when pupils got stuck. They also saw value for pupils' engagement and for their own planning and task adaptation.\n\nViews were more mixed on problem solving, generalisation, conceptual learning and productive struggle. Teachers raised concerns about pupils' independent mathematical reasoning, checking answers, overreliance on generated solutions, and teachers' own limited knowledge and experience. They also rarely specified the mathematical content or learning goals of GenAI-supported programming activities.\n\nThe study is exploratory, but it offers a useful prompt for practice: when planning a GenAI-supported programming task, it may help to ask what mathematics pupils should learn, and where they still need to think and struggle for themselves.\n\nOver to you: how would you make sure GenAI supports pupils who are stuck without doing the mathematical thinking for them?",
+    "title": "How Do Primary Teachers View GenAI in Maths Programming?",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#MathsEducation",
+     "#GenerativeAI",
+     "#PrimaryTeaching",
+     "#Programming"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1007-s11858-026-01876-3.jpg",
+    "writer": "claude",
+    "footer": "Paper: Melih Turğut, Iveta Kohanová, Eirini Geraniou et al. (2026). Primary teachers’ personal orientations toward using GenAI in programming activities for mathematics: the case of Norway. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01876-3 (open access)",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:40:42+00:00",
+    "image_version": 1
+   }
   },
   "10.1016/j.tate.2026.105960": {
    "doi": "10.1016/j.tate.2026.105960",
@@ -204,9 +680,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.9,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-25T20:00:00+07:00"
+   "proposed_date": "2026-12-25T20:00:00+07:00",
+   "post": {
+    "intro": "Differentiated instruction is widely promoted, but it doesn't take hold in every classroom in the same way. Why might teachers who work in the same school, and take part in the same professional development, put it into practice differently? That is the puzzle explored by Berber Nadia Langelaan, Izaak Dekker, Wouter Smets and Lisa Gaikhorst in Teaching and Teacher Education (2026).\n\nThe researchers conducted semi-structured interviews with 16 secondary school teachers during a school-wide professional development initiative. They looked at how teachers made sense of differentiated instruction, and at how the practices teachers described related to their underlying beliefs.\n\nTwo intersecting dimensions stood out. The first concerned teachers' educational beliefs, ranging from a focus on human flourishing to an evidence-informed orientation. The second concerned how teachers perceived their working conditions, ranging from being highly sensitive to constraints to feeling professionally able to act. Together, these dimensions help explain the differences between colleagues, and the authors bring them together in a conceptual model of four teacher positions.\n\nWhy does this matter? The study suggests that professional development shouldn't assume there is one route to differentiated instruction. It may help to engage with what teachers are trying to achieve through education, how they view evidence, and how much room they feel they have to act. For school leaders and teacher educators, that could mean starting with a conversation about these things. Keep in mind that this is an exploratory study, based on interviews with a small group of teachers about their reported practice.\n\nWhat about you? When you think about differentiating your teaching, what shapes your approach most: your educational aims, the evidence, or the room you feel you have to act? Share your experience in the comments.",
+    "title": "Same School, Different Routes: How Teachers Approach Differentiated Instruction",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#DifferentiatedInstruction",
+     "#TeacherProfessionalDevelopment",
+     "#TeacherBeliefs",
+     "#SecondaryEducation"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1016-j-tate-2026-105960.jpg",
+    "writer": "claude",
+    "footer": "Paper: Berber Nadia Langelaan, Izaak Dekker, Wouter Smets et al. (2026). Different Routes to Differentiated Instruction (DI): Teacher Beliefs and Classroom Practice in Secondary Education. Teaching and Teacher Education.\nRead it: https://doi.org/10.1016/j.tate.2026.105960 (open access)",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:40:48+00:00",
+    "image_version": 1
+   }
   },
   "10.1111/bjet.70105": {
    "doi": "10.1111/bjet.70105",
@@ -245,9 +840,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.4,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-25T20:00:00+07:00"
+   "proposed_date": "2026-12-25T20:00:00+07:00",
+   "post": {
+    "intro": "Designing good collaborative learning is hard. Before a lesson begins, it is difficult to know how students will talk, where they might get stuck, or how a group will work together. Teachers also have few safe places to practise. Yu Yan, Changhao Liang and Hiroaki Ogata ask whether an AI simulation can give teachers a space to rehearse their group work designs.\n\nMany training tools ask teachers to take part in role-play themselves. This study takes a different approach. The teacher acts as a supervising designer, while simulated students, powered by a large language model and grounded in real learner data, interact with one another over several turns. Teachers can watch how the group dynamics unfold and then rethink their plans.\n\nThe researchers ran a mixed-methods pilot study with 22 in-service mathematics teachers. In surveys, the system improved teachers' design self-efficacy (their confidence in their ability to design), perceived usefulness and intention to use it, compared with a baseline system. It also remained easy to use. In the qualitative findings, teachers described refining strategies in the simulation, applying them in real teaching, and returning to refine them further. The authors see this as a potential cycle of improvement.\n\nWhy does this matter? A low-stakes rehearsal space lets teachers test ideas without ethical concerns for real students. The system also offers possible explanations for simulated student errors, which may help teachers form hunches about what is going wrong and consider other strategies. The authors suggest it may have a place in professional development, including support for decisions about grouping. As this was a small pilot, the results are an encouraging early step. The reported gains concern teachers' perceptions, and the abstract does not report measures of student learning.\n\nOver to you: if you could rehearse one group activity with simulated students before trying it in class, which would you choose, and what would you watch for?",
+    "title": "Rehearsing Group Work with AI-Simulated Students: A Teacher Pilot",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#CollaborativeLearning",
+     "#TeacherProfessionalDevelopment",
+     "#AIinEducation",
+     "#MathsEducation"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1111-bjet-70105.jpg",
+    "writer": "claude",
+    "footer": "Paper: Yu Yan, Changhao Liang, Hiroaki Ogata (2026). Beyond role‐play: A data‐grounded cognitive LLM simulation to enhance teacher self‐efficacy in collaborative learning design. British Journal of Educational Technology.\nRead it: https://doi.org/10.1111/bjet.70105",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:40:55+00:00",
+    "image_version": 1
+   }
   },
   "10.1038/s41539-026-00478-8": {
    "doi": "10.1038/s41539-026-00478-8",
@@ -284,9 +998,96 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.4,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-26T20:00:00+07:00"
+   "proposed_date": "2026-12-26T20:00:00+07:00",
+   "post": {
+    "intro": "What happens when generative AI meets embodied learning, where learners' actions and experiences are part of how they learn? HuanHuan Yin, Kaidan Deng and Xiaoqing Gu ask how GenAI is being used in this area, how these learning experiences are designed, and what outcomes researchers are measuring. Their review appears in npj Science of Learning (2026).\n\nThe authors systematically reviewed 39 empirical studies, found by searching four databases and tracking citations. All were published in 2025 or 2026, and nearly three-quarters took place in higher education.\n\nThree design patterns kept appearing: AI-mediated simulation and role-play, AI-scaffolded exploration and inquiry, and AI-enabled feedback and regulation. GenAI most often acted as an instructional support or as a role-play partner in virtual settings. Richer forms of physical, sensory and movement-based engagement remained uncommon.\n\nThe studies were mostly experimental, used small to medium samples and involved brief interventions. They most often reported cognitive and perception-related outcomes, while behaviour was assessed less often.\n\nWhy does this matter for practice? The three patterns offer a useful vocabulary for planning or discussing activities: are learners rehearsing a role, investigating something, or receiving feedback to guide what they do? The review also invites care. With so much of the research based in higher education and on brief interventions, we should be cautious about assuming the same applies in other settings or lasts over time. The authors highlight the need to examine how learners' actions and use of AI support during these tasks relate to longer-term learning.\n\n💬 Where could an AI role-play partner, inquiry support or feedback tool fit into your teaching, and what would you want learners to actually do?",
+    "title": "Generative AI and Embodied Learning: What Do 39 Studies Show?",
+    "image_source_url": "https://www.flickr.com/photos/88876166@N00/51938459461",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#GenerativeAI",
+     "#EmbodiedLearning",
+     "#EdTech",
+     "#TeachingAndLearning"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1038-s41539-026-00478-8.jpg",
+    "writer": "claude",
+    "footer": "Paper: HuanHuan Yin, Kaidan Deng, Xiaoqing Gu (2026). Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies. npj Science of Learning.\nRead it: https://doi.org/10.1038/s41539-026-00478-8 (open access)",
+    "image_credit": "Photo: Phil Roeder, CC BY 2.0, via Openverse (flickr).",
+    "image_candidates": [
+     {
+      "url": "https://live.staticflickr.com/65535/51938459461_3e8d7e0f40_b.jpg",
+      "title": "13,600",
+      "author": "Phil Roeder",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/88876166@N00/51938459461"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51938536053_bf873da24d_b.jpg",
+      "title": "13,600",
+      "author": "Phil Roeder",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/88876166@N00/51938536053"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51938536768_b460f4c607_b.jpg",
+      "title": "13,600",
+      "author": "Phil Roeder",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/88876166@N00/51938536768"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51938777489_9287dedc1d_b.jpg",
+      "title": "13,600",
+      "author": "Phil Roeder",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/88876166@N00/51938777489"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/51938535743_00afcfc34b_b.jpg",
+      "title": "13,600",
+      "author": "Phil Roeder",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/88876166@N00/51938535743"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53567647597_2a41983e81_b.jpg",
+      "title": "Trust Me Documentary Visualization",
+      "author": "Wesley Fryer",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/31442459@N00/53567647597"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53406444848_03c6e289fb_b.jpg",
+      "title": "EdTechSR Ep 305 USB-C Apple Evolution",
+      "author": "Wesley Fryer",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/31442459@N00/53406444848"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/53418169411_fdc28520fa_b.jpg",
+      "title": "EdTechSR Ep 309 AI Integration Explored",
+      "author": "Wesley Fryer",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/31442459@N00/53418169411"
+     }
+    ],
+    "updated": "2026-12-23T08:41:02+00:00",
+    "image_version": 1
+   }
   },
   "10.1007/s10649-026-10596-0": {
    "doi": "10.1007/s10649-026-10596-0",
@@ -327,9 +1128,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-26T20:00:00+07:00"
+   "proposed_date": "2026-12-26T20:00:00+07:00",
+   "post": {
+    "intro": "Students are working on a task, and the teacher begins to move around the room. Who do they stop to talk with, and do they wait to be asked? Teacher circulation is common in mathematics lessons, yet it has received relatively little study. Mitchelle Mbete Wambua, Maria Nielsen Stewart, Samuel Otten, Zandra de Araujo and Amber G. Candela explore how teachers circulate and start conversations during student work time, and how they explain these choices.\n\nThe researchers examined classroom observation data from 51 Algebra classrooms in diverse contexts across the United States. They also analysed teacher interviews using the practical rationality framework, which here helps to shed light on the professional obligations behind teachers' justifications.\n\nMost teachers were up and moving around. They started conversations both proactively (approaching students) and reactively (responding when students sought them out). Their reasons varied. They spoke of supporting learning by meeting individual students' needs, attending to mathematical norms of correctness, helping students collaborate productively and keeping them on task.\n\nFor teachers, teacher educators and school leaders, this is a useful reminder that walking around the room can involve many professional judgements at once. The findings offer a language for reflecting on those choices in coaching, lesson observations or conversations with colleagues. The abstract does not report which patterns lead to better learning, so these results are best read as insight into what teachers do and why, rather than a recipe for how to circulate.\n\nWhat about you? When your students are working, what usually prompts you to stop and start a conversation: a raised hand, something you notice, or something else?",
+    "title": "Why Do Maths Teachers Circulate? Looking Inside Algebra Classrooms",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#MathsEducation",
+     "#TeacherPractice",
+     "#AlgebraTeaching",
+     "#ClassroomResearch"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1007-s10649-026-10596-0.jpg",
+    "writer": "claude",
+    "footer": "Paper: Mitchelle Mbete Wambua, Maria Nielsen Stewart, Samuel Otten et al. (2026). Mathematics teachers’ circulation and initiation patterns: responding to instructional obligations. Educational Studies in Mathematics.\nRead it: https://doi.org/10.1007/s10649-026-10596-0 (open access)",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:41:08+00:00",
+    "image_version": 1
+   }
   },
   "10.1007/s11858-026-01883-4": {
    "doi": "10.1007/s11858-026-01883-4",
@@ -367,9 +1287,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-26T20:00:00+07:00"
+   "proposed_date": "2026-12-26T20:00:00+07:00",
+   "post": {
+    "intro": "Digital assessment systems open up new ways of giving feedback in mathematics. But what do students actually do with it? In a 2026 paper in ZDM, George Kinnear and Igor’ Kontorovich note that we still know little about how students interact with these systems, and set out to explore this question.\n\nThe researchers studied undergraduate students working with feedback in STACK, an interactive e-assessment environment, on tasks that ask students to generate examples. They analysed think-aloud interviews with 17 mathematics students in the UK and New Zealand, in which students voiced their thinking as they worked. To make sense of what they saw, the authors drew on the idea of the “didactical contract” from the theory of didactical situations. They introduce the notion of “e-didactical contracts” to describe the approaches students adopt when working with systems that give feedback.\n\nThree types of contract emerged: Affirmation, Guidance and Outsourcing. They differ in the roles students give to the system and to themselves, where mathematical knowledge is seen to sit, and how students expect to interact with the system. Students did not always stick to one approach. They shifted between contracts within a single session, and these shifts occurred alongside the demands of particular tasks and the features the system offered.\n\nWhy does this matter? The findings show that students can interact with feedback in ways that challenge task designers’ assumptions. If you design or assign online tasks, it is worth asking how students might actually use the feedback, as well as how you intend them to use it. Keep in mind that this was an interview study with undergraduates, so consider carefully how it relates to your own setting.\n\nOver to you: have you seen students use automated feedback in ways you didn’t expect? Tell us what happened in the comments.",
+    "title": "How Do Students Really Use Feedback From Digital Assessment Systems?",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#MathematicsEducation",
+     "#Feedback",
+     "#EAssessment",
+     "#HigherEducation"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1007-s11858-026-01883-4.jpg",
+    "writer": "claude",
+    "footer": "Paper: George Kinnear, Igor’ Kontorovich (2026). E-didactical contracts in students’ interactions with feedback-providing systems. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01883-4 (open access)",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:41:14+00:00",
+    "image_version": 1
+   }
   },
   "10.1007/s11858-026-01878-1": {
    "doi": "10.1007/s11858-026-01878-1",
@@ -406,9 +1445,128 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 3.1,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-25T20:00:00+07:00"
+   "proposed_date": "2026-12-25T20:00:00+07:00",
+   "post": {
+    "intro": "Generative AI lets students produce and polish graphs in very little time. But when they use it for mathematical modelling, do they question, adapt and justify what appears on screen, or simply reproduce it? Aldo Peres Campos e Lopes explores this in a new article in ZDM (2026).\n\nThe mixed-methods study involved 129 engineering students, whose graphicacy (broadly, their ability to read and make sense of graphs) and computational thinking were measured with established scales and tests. The author then analysed the work of seven groups with contrasting profiles, looking at how they read graphs and how they interacted with generative AI.\n\nStudents with stronger computational thinking tended to do somewhat better on both graphicacy measures, although the relationship was weak to moderate. High-performing groups tended to create more elaborate representations and to use AI to refine and validate their work. In low-performing groups, descriptive readings of graphs tended to go hand in hand with passive dependence on the tool. The picture was not always so tidy. In some mixed cases, high scores sat alongside uncritical reproduction of AI-generated content. One group showed critical reading only in its oral presentation.\n\nFor those of us who teach, this is a useful reminder that a polished graph, or a high test score, may not tell the whole story about students' critical thinking. The author suggests, as an idea still to be examined further, that the main demand on students may be shifting from building graphs to validating graphs and interpretations produced with AI. It may be worth asking students to explain why a graph can be trusted, and listening to what they say as well as reading what they submit.\n\n**How do you ask your students to check and justify graphs made with AI? Share your experiences in the comments.**",
+    "title": "When AI Helps Make the Graph, Who Checks It?",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#GraphLiteracy",
+     "#GenerativeAI",
+     "#MathematicsEducation",
+     "#MathematicalModelling"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1007-s11858-026-01878-1.jpg",
+    "writer": "claude",
+    "footer": "Paper: Aldo Peres Campos e Lopes (2026). Who produces and who validates the graph? Students’ graphicacy when working with generative AI. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01878-1 (open access)",
+    "image_credit": "Photo: jimmiehomeschoolmom, CC BY 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Barchart math classroom 001.jpg",
+      "author": "jimmiehomeschoolmom",
+      "license": "CC BY 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom blackboard at Cornell University, Ithaca, NY 25.jpg",
+      "author": "LBM1948",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom in Nesin Matematik Köyü.jpg",
+      "author": "Raicem",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.jpg",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif/lossy-page1-1280px-Classroom_scene_in_Washington%2C_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Classroom scene in Washington, D.C. elementary school - children working with blocks and at blackboard in mathematics class LCCN2001703711.tif",
+      "author": "Johnston, Frances Benjamin, 1864-1952, photographer",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Classroom_scene_in_Washington,_D.C._elementary_school_-_children_working_with_blocks_and_at_blackboard_in_mathematics_class_LCCN2001703711.tif"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hill House, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954318903).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954419543%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954419543).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954419543).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954959071%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954959071).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954959071).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954960421%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954960421).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954960421).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg/1920px-Hunt_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954970641%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Hunt Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48954970641).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hunt_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954970641).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "North Florida Community College Mathematics Classrooms.JPG",
+      "author": "Michael Rivera",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg/1920px-Watts_Hall%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848955023671%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Watts Hall, North Carolina School of Science and Mathematics, Watts-Hillandale, Durham, NC (48955023671).jpg",
+      "author": "Warren LeMay from Cullowhee, NC, United States",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
+     }
+    ],
+    "updated": "2026-12-23T08:41:20+00:00",
+    "image_version": 1
+   }
   },
   "10.1186/s41239-023-00392-8": {
    "doi": "10.1186/s41239-023-00392-8",
@@ -446,9 +1604,128 @@
    "source": "older",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 8.25,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-26T20:00:00+07:00"
+   "proposed_date": "2026-12-26T20:00:00+07:00",
+   "post": {
+    "intro": "Artificial intelligence is a big topic in colleges and universities. But what has research actually been looking at? In their article in the International Journal of Educational Technology in Higher Education (2023), Helen Crompton and Diane Burke ask how AI was used in higher education, and how this field of research has been changing.\n\nThe authors carried out a systematic review of research from 2016 to 2022. Following PRISMA principles and protocol, they identified 138 articles for full examination, then extracted, coded and analyzed information from each one.\n\nThey found rapid growth, with publications in 2021 and 2022 rising to nearly two to three times the number in previous years. Research came from six of the seven continents, and China had overtaken the US in number of publications. Education departments, previously lacking in this research, were now the most common researcher affiliation. Five main uses of AI emerged: assessment and evaluation, predicting, AI assistants, intelligent tutoring systems, and managing student learning.\n\nThe focus of the studies is worth noting. Undergraduates were the most studied group, at 72%. Language learning, including writing, reading and vocabulary, was the most common subject area. In terms of who the AI was intended for, 72% of studies focused on students, 17% on instructors and 11% on managers.\n\nFor educators and leaders, these five uses offer a practical map for discussing where AI might fit in their own setting, and where evidence may need a closer look. The review also points to gaps for future research, including new tools such as ChatGPT. Since it covers work up to 2022, it is best read as a picture of the field during those years.\n\n**Which of the five uses matters most in your teaching or institution, and where would you like to see more research? Share your thoughts in the comments.**",
+    "title": "How Is AI Used in Higher Education? 138 Studies Reviewed",
+    "image_source_url": "https://www.flickr.com/photos/125156892@N05/14560295451",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#ArtificialIntelligence",
+     "#HigherEducation",
+     "#AIinEducation",
+     "#EdTech"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1186-s41239-023-00392-8.jpg",
+    "writer": "claude",
+    "footer": "Paper: Helen Crompton, Diane Burke (2023). Artificial intelligence in higher education: the state of the field. International Journal of Educational Technology in Higher Education.\nRead it: https://doi.org/10.1186/s41239-023-00392-8 (open access)",
+    "image_credit": "Photo: ictyphotos, CC BY 2.0, via Openverse (flickr).",
+    "image_candidates": [
+     {
+      "url": "https://live.staticflickr.com/3919/14560295451_2141dba54b.jpg",
+      "title": "Courtroom 1",
+      "author": "ictyphotos",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/125156892@N05/14560295451"
+     },
+     {
+      "url": "https://live.staticflickr.com/4376/37061956152_1b3b963d72_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/37061956152"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52486860085_1a4dfdd5f0_b.jpg",
+      "title": "221107-N-BD231-1111",
+      "author": "United States Naval Academy Photo Archive",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/49251707@N07/52486860085"
+     },
+     {
+      "url": "https://live.staticflickr.com/217/493670220_63837fcb96_b.jpg",
+      "title": "Linux weeks, books and magazines",
+      "author": "library_mistress",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/33262235@N00/493670220"
+     },
+     {
+      "url": "https://live.staticflickr.com/65535/52486395151_d76fa812bf_b.jpg",
+      "title": "221107-N-BD231-1136",
+      "author": "United States Naval Academy Photo Archive",
+      "license": "PDM",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/49251707@N07/52486395151"
+     },
+     {
+      "url": "https://live.staticflickr.com/4417/37090925611_01bda7b110_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/37090925611"
+     },
+     {
+      "url": "https://live.staticflickr.com/4333/37234218175_07c2d96b00_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/37234218175"
+     },
+     {
+      "url": "https://live.staticflickr.com/4401/36419372183_da3ce2ede5_b.jpg",
+      "title": "Paul Carrese & Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/36419372183"
+     },
+     {
+      "url": "https://live.staticflickr.com/1890/43679970155_3e48668eda_b.jpg",
+      "title": "Classroom - Credit to https://www.semtrio.com/",
+      "author": "Semtrio",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/163837264@N07/43679970155"
+     },
+     {
+      "url": "https://live.staticflickr.com/4427/36396602954_91e5e920fb_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/36396602954"
+     },
+     {
+      "url": "https://live.staticflickr.com/4359/36419411783_9a9402f9d3_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/36419411783"
+     },
+     {
+      "url": "https://live.staticflickr.com/4337/37043607466_1aea325e60_b.jpg",
+      "title": "Clint Bolick",
+      "author": "Gage Skidmore",
+      "license": "CC BY-SA 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/22007612@N05/37043607466"
+     }
+    ],
+    "updated": "2026-12-23T08:41:26+00:00",
+    "image_version": 1
+   }
   },
   "10.1186/s41239-019-0176-8": {
    "doi": "10.1186/s41239-019-0176-8",
@@ -489,9 +1766,128 @@
    "source": "older",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 6.98,
-   "status": "picked",
+   "status": "drafted",
    "week": "2026-W52",
-   "proposed_date": "2026-12-26T20:00:00+07:00"
+   "proposed_date": "2026-12-26T20:00:00+07:00",
+   "post": {
+    "intro": "Digital technology now touches every part of student life in higher education, and it has been linked to greater student engagement. But what has research on the two actually looked at? In their 2020 article in the International Journal of Educational Technology in Higher Education, Melissa Bond, Katja Buntins, Svenja Bedenlier, Olaf Zawacki-Richter and Michael Kerres set out to map this territory.\n\nThe authors produced a systematic evidence map of 243 studies published between 2007 and 2016. Research came predominantly from the United States and the United Kingdom, with only limited work from the Global South. Quantitative methods were the most common, followed by mixed methods, while qualitative research was little used. The courses studied most often involved blended learning and text-based tools such as discussion forums, and undergraduates were the main focus.\n\nWhen it came to engagement linked to technology use, behavioural engagement was identified by far the most often, followed by affective (emotional) and then cognitive engagement. Notably, few studies defined student engagement, and less than half were guided by a theoretical framework.\n\nWhy does this matter for practice? If you are drawing on this research to shape your teaching, it helps to ask what a study means by “engagement”, which kind it observed, and whether its setting resembles yours. A map like this shows where research has concentrated and where it is thinner. It should not be read as a verdict on which tools work best. The authors see it as groundwork for further exploring how technology can foster engagement in particular disciplines.\n\nOver to you: when you use technology in your teaching, what tells you that students are truly engaged, in what they do, how they feel or how deeply they think? Share your experience in the comments.",
+    "title": "Technology and Student Engagement: Mapping 243 Higher Education Studies",
+    "image_source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_Lecture_Theatre,_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg",
+    "image_index": 0,
+    "hashtags": [
+     "#EducationalResearch",
+     "#ResearchDigest",
+     "#StudentEngagement",
+     "#EducationalTechnology",
+     "#HigherEducation",
+     "#BlendedLearning"
+    ],
+    "image_kind": "photo",
+    "image": "images/10-1186-s41239-019-0176-8.jpg",
+    "writer": "claude",
+    "footer": "Paper: Melissa Bond, Katja Buntins, Svenja Bedenlier et al. (2020). Mapping research in student engagement and educational technology in higher education: a systematic evidence map. International Journal of Educational Technology in Higher Education.\nRead it: https://doi.org/10.1186/s41239-019-0176-8 (open access)",
+    "image_credit": "Photo: ronnie leask, CC BY-SA 2.0, via Wikimedia Commons.",
+    "image_candidates": [
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Anatomy_Lecture_Theatre%2C_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Anatomy Lecture Theatre, Edinburgh University - geograph.org.uk - 1518594.jpg",
+      "author": "ronnie leask",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Anatomy_Lecture_Theatre,_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/CBN_Lecture_Theatre%2C_University_of_Ibadan.jpg/1920px-CBN_Lecture_Theatre%2C_University_of_Ibadan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "CBN Lecture Theatre, University of Ibadan.jpg",
+      "author": "IamMKO",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:CBN_Lecture_Theatre,_University_of_Ibadan.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7138%29.jpg/1920px-Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7138%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Carolyn Hewson at the 2026 Joseph Fisher Public Lecture at Adelaide University (DSCF7138).jpg",
+      "author": "Yu Chu Chin",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Carolyn_Hewson_at_the_2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7138).jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Innopolis_University_Lecture_Hall.jpg/1920px-Innopolis_University_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Innopolis University Lecture Hall.jpg",
+      "author": "WWELNUR",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Innopolis_University_Lecture_Hall.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Lakeside_lecture_theatre%2C_University_of_Ibadan.jpg/1920px-Lakeside_lecture_theatre%2C_University_of_Ibadan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lakeside lecture theatre, University of Ibadan.jpg",
+      "author": "IamMKO",
+      "license": "CC0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lakeside_lecture_theatre,_University_of_Ibadan.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Lecture_hall_2%2C_Henan_University_of_Chinese_Medicine.jpg/1920px-Lecture_hall_2%2C_Henan_University_of_Chinese_Medicine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Lecture hall 2, Henan University of Chinese Medicine.jpg",
+      "author": "ARandomName123",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Lecture_hall_2,_Henan_University_of_Chinese_Medicine.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Mathematics lecture at the Helsinki University of Technology.jpg",
+      "author": "Tungsten",
+      "license": "Public domain",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Mathematics_lecture_at_the_Helsinki_University_of_Technology.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Pen_Resource_University%2CEntrance_to_one_of_the_lecture_theaters.jpg/1920px-Pen_Resource_University%2CEntrance_to_one_of_the_lecture_theaters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Pen Resource University,Entrance to one of the lecture theaters.jpg",
+      "author": "Aneesayagi",
+      "license": "CC BY-SA 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Pen_Resource_University,Entrance_to_one_of_the_lecture_theaters.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg/1920px-Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "Stony Brook University Harriman Hall 137 - Lecture Hall.jpg",
+      "author": "Josephng1",
+      "license": "CC BY-SA 3.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Stony_Brook_University_Harriman_Hall_137_-_Lecture_Hall.jpg"
+     },
+     {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/University_of_Limpopo_Lecture_Hall.jpg/1920px-University_of_Limpopo_Lecture_Hall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "title": "University of Limpopo Lecture Hall.jpg",
+      "author": "Nsuku Pius",
+      "license": "CC BY 4.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:University_of_Limpopo_Lecture_Hall.jpg"
+     },
+     {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Western_Lecture_Theatre%2C_University_of_Leeds_West_Campus_%28geograph_6770797%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "title": "Western Lecture Theatre, University of Leeds West Campus (geograph 6770797).jpg",
+      "author": "Stephen Craven",
+      "license": "CC BY-SA 2.0",
+      "source": "Wikimedia Commons",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Western_Lecture_Theatre,_University_of_Leeds_West_Campus_(geograph_6770797).jpg"
+     },
+     {
+      "url": "https://live.staticflickr.com/3919/14560295451_2141dba54b.jpg",
+      "title": "Courtroom 1",
+      "author": "ictyphotos",
+      "license": "CC BY 2.0",
+      "source": "Openverse (flickr)",
+      "source_url": "https://www.flickr.com/photos/125156892@N05/14560295451"
+     }
+    ],
+    "updated": "2026-12-23T08:41:33+00:00",
+    "image_version": 1
+   }
   }
  },
  "weeks": {
@@ -523,7 +1919,55 @@
   {
    "at": "2026-12-23T06:53:26+00:00",
    "msg": "Scan 2026-W52: 65 recent works found, 12 suggested (2 older)."
+  },
+  {
+   "at": "2026-12-23T08:40:24+00:00",
+   "msg": "Drafted: 10.1016/j.tate.2026.105951"
+  },
+  {
+   "at": "2026-12-23T08:40:31+00:00",
+   "msg": "Drafted: 10.1186/s40594-026-00670-7"
+  },
+  {
+   "at": "2026-12-23T08:40:37+00:00",
+   "msg": "Drafted: 10.1007/s11858-026-01879-0"
+  },
+  {
+   "at": "2026-12-23T08:40:42+00:00",
+   "msg": "Drafted: 10.1007/s11858-026-01876-3"
+  },
+  {
+   "at": "2026-12-23T08:40:48+00:00",
+   "msg": "Drafted: 10.1016/j.tate.2026.105960"
+  },
+  {
+   "at": "2026-12-23T08:40:55+00:00",
+   "msg": "Drafted: 10.1111/bjet.70105"
+  },
+  {
+   "at": "2026-12-23T08:41:02+00:00",
+   "msg": "Drafted: 10.1038/s41539-026-00478-8"
+  },
+  {
+   "at": "2026-12-23T08:41:08+00:00",
+   "msg": "Drafted: 10.1007/s10649-026-10596-0"
+  },
+  {
+   "at": "2026-12-23T08:41:14+00:00",
+   "msg": "Drafted: 10.1007/s11858-026-01883-4"
+  },
+  {
+   "at": "2026-12-23T08:41:20+00:00",
+   "msg": "Drafted: 10.1007/s11858-026-01878-1"
+  },
+  {
+   "at": "2026-12-23T08:41:26+00:00",
+   "msg": "Drafted: 10.1186/s41239-023-00392-8"
+  },
+  {
+   "at": "2026-12-23T08:41:33+00:00",
+   "msg": "Drafted: 10.1186/s41239-019-0176-8"
   }
  ],
- "updated": "2026-12-23T08:39:48+00:00"
+ "updated": "2026-12-23T08:41:33+00:00"
 }
