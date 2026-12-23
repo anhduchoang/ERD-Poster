@@ -518,9 +518,11 @@ function renderSettings() {
       <div class="actions"><button class="primary" id="sSave">Save and connect</button><button id="sForget">Forget token</button></div>
       <p class="meta">Status: ${state.mode === "github" ? "connected, edits are saved to the repository" : "preview mode, edits stay in this browser"}</p>
       <p class="meta">Post text is written by your Claude when the repository secret CLAUDE_CODE_OAUTH_TOKEN is set, and from the abstract otherwise. You post to Facebook yourself: Copy text, Download photo, then Mark as posted.</p></div>
+    ${lockSettingsCard()}
     <div class="card"><h3>Preview mode tools</h3><p class="meta">Use these when testing without a token.</p>
       <div class="actions"><button id="sExport">Export library.json</button><button id="sReset">Discard browser edits</button></div></div>
     <div class="card"><h3>Recent activity</h3><table>${(state.lib.log || []).slice(-15).reverse().map((l) => `<tr><td class="meta">${esc(fmtDate(l.at))}</td><td>${esc(l.msg)}</td></tr>`).join("") || "<tr><td>No activity yet.</td></tr>"}</table></div>`;
+  wireLockSettings(el);
   $("#sSave", el).onclick = () => {
     localStorage.setItem(LS.repo, $("#sRepo").value.trim()); localStorage.setItem(LS.branch, $("#sBranch").value.trim() || "main");
     const t = $("#sToken").value.trim(); if (t && !t.startsWith("•")) localStorage.setItem(LS.token, t);
@@ -579,7 +581,7 @@ document.addEventListener("click", (e) => {
   document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("active", b.dataset.tab === tab));
   document.querySelectorAll(".tab").forEach((s) => s.classList.toggle("active", s.id === `tab-${tab}`));
 });
-boot();
+lockGate().then(boot);
 
 /* ---------- Calls for papers ---------- */
 async function loadCfp() {

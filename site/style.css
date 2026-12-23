@@ -80,3 +80,17 @@ th { color: var(--muted); font-weight: 600; font-size: 13px; }
   .draft, .grid2, .grid4 { grid-template-columns: 1fr; }
   main { padding: 14px; }
 }
+
+/* login screen */
+body.locked > header, body.locked > main, body.locked > #banner, body.locked > footer { display: none !important; }
+#lock { position: fixed; inset: 0; background: #9E1B32; display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 50; }
+.lock-card { background: #fff; color: #222; border-radius: 14px; padding: 28px 28px 22px; width: 100%; max-width: 420px; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+.lock-card h2 { margin: 14px 0 12px; }
+.lock-card label { display: block; margin: 10px 0 4px; font-weight: 600; font-size: 14px; }
+.lock-card input[type=password], .lock-card input[type=text] { width: 100%; box-sizing: border-box; }
+.lock-card button { margin-top: 14px; width: 100%; }
+.lock-brand { font-weight: 700; color: #9E1B32; letter-spacing: .04em; }
+.lock-bar { width: 80px; height: 5px; background: #FFD23F; margin-top: 8px; }
+.lock-check { display: flex !important; gap: 8px; align-items: center; font-weight: 400 !important; }
+.lock-msg { min-height: 1.2em; color: #9E1B32; font-size: 14px; margin: 8px 0 0; }
+.lock-note { font-size: 13px; color: #555; }
