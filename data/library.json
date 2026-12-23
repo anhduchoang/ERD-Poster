@@ -1065,13 +1065,14 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T08:49:43+00:00",
+    "updated": "2026-12-23T08:53:33+00:00",
     "image_version": 2,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Hill_House,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48954318903).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg/1920px-Hill_House%2C_North_Carolina_School_of_Science_and_Mathematics%2C_Watts-Hillandale%2C_Durham%2C_NC_%2848954318903%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "title:hill house north carolina school of science and mathematics watts hillandale durham nc 48954318903"
-    ]
+    ],
+    "rerender": "next_photo"
    }
   },
   "10.1007/s11858-026-01878-1": {
