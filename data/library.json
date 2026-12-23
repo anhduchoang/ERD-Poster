@@ -59,106 +59,9 @@
     "writer": "claude",
     "footer": "Paper: Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen et al. (2026). Exploring Student Teachers’ Capacity for Developing Their Self-Assessment Literacy. Teaching and Teacher Education.\nRead it: https://doi.org/10.1016/j.tate.2026.105951 (open access)",
     "image_credit": "Photo: IQRemix, CC BY-SA 2.0, via Openverse (flickr).",
-    "image_candidates": [
-     {
-      "url": "https://live.staticflickr.com/2942/15226908608_576e751cd7_b.jpg",
-      "title": "Fort Edmonton Park",
-      "author": "IQRemix",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/46021126@N00/15226908608"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51366783642_67b0294ed5_b.jpg",
-      "title": "202108009-FNS-UNC-0006",
-      "author": "USDAgov",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/41284017@N08/51366783642"
-     },
-     {
-      "url": "https://live.staticflickr.com/7589/16983099235_b7f70ff23b_b.jpg",
-      "title": "mathcamp",
-      "author": "SFU - Communications & Marketing",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/45160304@N02/16983099235"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52427672245_0f3fbe86ff_b.jpg",
-      "title": "WBHS-Academics-MatricArtExhibition (25)",
-      "author": "wynbergmedia",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/156338908@N08/52427672245"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52427502589_506bfe6b67_b.jpg",
-      "title": "WBHS-Academics-MatricArtExhibition (17)",
-      "author": "wynbergmedia",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/156338908@N08/52427502589"
-     },
-     {
-      "url": "https://live.staticflickr.com/3927/15228532850_f989b5b542_b.jpg",
-      "title": "Anne Gillies: Unconscious Bias",
-      "author": "OregonDOT",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/28364885@N02/15228532850"
-     },
-     {
-      "url": "https://live.staticflickr.com/2815/13629397974_892793eff9_b.jpg",
-      "title": "Classroom scene with teacher Sally B. Tripp and students",
-      "author": "Boston City Archives",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/48039697@N05/13629397974"
-     },
-     {
-      "url": "https://live.staticflickr.com/3727/13629400924_8f36a4ede2_b.jpg",
-      "title": "Classroom scene with teacher Kate Hobart showing students how to use mirrors to assist speech-learning",
-      "author": "Boston City Archives",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/48039697@N05/13629400924"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51782754708_45eeb84a23_b.jpg",
-      "title": "Washington Township School, 1913 - Porter County, Indiana",
-      "author": "Shook Photos",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/24724221@N07/51782754708"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52315991746_e2f2a77164_b.jpg",
-      "title": "20220525-FNS-LSC-0221",
-      "author": "USDAgov",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/41284017@N08/52315991746"
-     },
-     {
-      "url": "https://live.staticflickr.com/5476/14543751146_205a8cf1f7_b.jpg",
-      "title": "GearUP Sessions: LEAN & TEAM",
-      "author": "startup_mena",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/123943225@N07/14543751146"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52317244717_72a1aefbed_b.jpg",
-      "title": "20220526-FNS-LSC-0092",
-      "author": "USDAgov",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/41284017@N08/52317244717"
-     }
-    ],
     "updated": "2026-12-23T08:40:24+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1186/s40594-026-00670-7": {
@@ -220,111 +123,14 @@
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
     "image_credit": "Photo: archer10 (Dennis), CC BY-SA 2.0, via Openverse (flickr).",
-    "image_candidates": [
-     {
-      "url": "https://live.staticflickr.com/7613/16790311779_da4f982cff_b.jpg",
-      "title": "'J'emmerde le racisme, et l'islamophobie, et l'antisémitisme, et le sexisme et l'homophobie, et la lesbophobie et la transphobie.... ET LE CAPITALISME' Paris 2015",
-      "author": "Ittmust",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/66944824@N05/16790311779"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
-      "title": "RI-01644 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52770780865"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52769830152_ac7dbd0c6b_b.jpg",
-      "title": "RI-01645 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52769830152"
-     },
-     {
-      "url": "https://live.staticflickr.com/3929/15222255720_919e9c23c8_b.jpg",
-      "title": "namnlöst-7",
-      "author": "LeWeb14",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/86704644@N00/15222255720"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52770293126_c0b3f1ebbc_b.jpg",
-      "title": "RI_0465 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52770293126"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53375412874_79b88443ce_b.jpg",
-      "title": "President visited metro school in Kharkiv and talked to pupils.",
-      "author": "President Of Ukraine",
-      "license": "CC0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/165930373@N06/53375412874"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/54439501589_d76fd2a6a5_b.jpg",
-      "title": "2025 Teacher Night",
-      "author": "Jefferson Lab",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/53950384@N02/54439501589"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/54438450917_3601966263_b.jpg",
-      "title": "2025 Teacher Night",
-      "author": "Jefferson Lab",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/53950384@N02/54438450917"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51972975740_4080a14976_b.jpg",
-      "title": "Franklin W. Olin Hall, Centre College, Walnut Street, Danville, KY",
-      "author": "w_lemay",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/59081381@N03/51972975740"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53375538565_78a0052d70_b.jpg",
-      "title": "President visited metro school in Kharkiv and talked to pupils.",
-      "author": "President Of Ukraine",
-      "license": "CC0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/165930373@N06/53375538565"
-     },
-     {
-      "url": "https://live.staticflickr.com/3928/15220559489_ff3b656d51_b.jpg",
-      "title": "Menu for The Whole Beast, Market Street's The Hall",
-      "author": "Gary Soup",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/87117631@N00/15220559489"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53759546125_65332119ce_b.jpg",
-      "title": "Summer school Fluid Dynamics for Sustainability and the Environment",
-      "author": "Ecole polytechnique / Paris / France",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/117994717@N06/53759546125"
-     }
-    ],
     "updated": "2026-12-23T08:49:42+00:00",
     "image_version": 2,
     "image_keys": [
      "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
      "https://www.flickr.com/photos/22490717@N02/52770780865",
      "title:ri 01644 ssv oliver hazard perry"
-    ]
+    ],
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -384,106 +190,9 @@
     "writer": "claude",
     "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
     "image_credit": "Photo: Ittmust, CC BY 2.0, via Openverse (flickr).",
-    "image_candidates": [
-     {
-      "url": "https://live.staticflickr.com/7613/16790311779_da4f982cff_b.jpg",
-      "title": "'J'emmerde le racisme, et l'islamophobie, et l'antisémitisme, et le sexisme et l'homophobie, et la lesbophobie et la transphobie.... ET LE CAPITALISME' Paris 2015",
-      "author": "Ittmust",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/66944824@N05/16790311779"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52770780865_ea9a1dd840_b.jpg",
-      "title": "RI-01644 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52770780865"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52769830152_ac7dbd0c6b_b.jpg",
-      "title": "RI-01645 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52769830152"
-     },
-     {
-      "url": "https://live.staticflickr.com/3929/15222255720_919e9c23c8_b.jpg",
-      "title": "namnlöst-7",
-      "author": "LeWeb14",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/86704644@N00/15222255720"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52770293126_c0b3f1ebbc_b.jpg",
-      "title": "RI_0465 - SSV Oliver Hazard Perry",
-      "author": "archer10 (Dennis)",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22490717@N02/52770293126"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53375412874_79b88443ce_b.jpg",
-      "title": "President visited metro school in Kharkiv and talked to pupils.",
-      "author": "President Of Ukraine",
-      "license": "CC0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/165930373@N06/53375412874"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/54439501589_d76fd2a6a5_b.jpg",
-      "title": "2025 Teacher Night",
-      "author": "Jefferson Lab",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/53950384@N02/54439501589"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/54438450917_3601966263_b.jpg",
-      "title": "2025 Teacher Night",
-      "author": "Jefferson Lab",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/53950384@N02/54438450917"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51972975740_4080a14976_b.jpg",
-      "title": "Franklin W. Olin Hall, Centre College, Walnut Street, Danville, KY",
-      "author": "w_lemay",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/59081381@N03/51972975740"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53375538565_78a0052d70_b.jpg",
-      "title": "President visited metro school in Kharkiv and talked to pupils.",
-      "author": "President Of Ukraine",
-      "license": "CC0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/165930373@N06/53375538565"
-     },
-     {
-      "url": "https://live.staticflickr.com/3928/15220559489_ff3b656d51_b.jpg",
-      "title": "Menu for The Whole Beast, Market Street's The Hall",
-      "author": "Gary Soup",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/87117631@N00/15220559489"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53759546125_65332119ce_b.jpg",
-      "title": "Summer school Fluid Dynamics for Sustainability and the Environment",
-      "author": "Ecole polytechnique / Paris / France",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/117994717@N06/53759546125"
-     }
-    ],
     "updated": "2026-12-23T08:40:37+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -1029,74 +738,9 @@
     "writer": "claude",
     "footer": "Paper: HuanHuan Yin, Kaidan Deng, Xiaoqing Gu (2026). Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies. npj Science of Learning.\nRead it: https://doi.org/10.1038/s41539-026-00478-8 (open access)",
     "image_credit": "Photo: Phil Roeder, CC BY 2.0, via Openverse (flickr).",
-    "image_candidates": [
-     {
-      "url": "https://live.staticflickr.com/65535/51938459461_3e8d7e0f40_b.jpg",
-      "title": "13,600",
-      "author": "Phil Roeder",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/88876166@N00/51938459461"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51938536053_bf873da24d_b.jpg",
-      "title": "13,600",
-      "author": "Phil Roeder",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/88876166@N00/51938536053"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51938536768_b460f4c607_b.jpg",
-      "title": "13,600",
-      "author": "Phil Roeder",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/88876166@N00/51938536768"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51938777489_9287dedc1d_b.jpg",
-      "title": "13,600",
-      "author": "Phil Roeder",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/88876166@N00/51938777489"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/51938535743_00afcfc34b_b.jpg",
-      "title": "13,600",
-      "author": "Phil Roeder",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/88876166@N00/51938535743"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53567647597_2a41983e81_b.jpg",
-      "title": "Trust Me Documentary Visualization",
-      "author": "Wesley Fryer",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/31442459@N00/53567647597"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53406444848_03c6e289fb_b.jpg",
-      "title": "EdTechSR Ep 305 USB-C Apple Evolution",
-      "author": "Wesley Fryer",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/31442459@N00/53406444848"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/53418169411_fdc28520fa_b.jpg",
-      "title": "EdTechSR Ep 309 AI Integration Explored",
-      "author": "Wesley Fryer",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/31442459@N00/53418169411"
-     }
-    ],
     "updated": "2026-12-23T08:41:02+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1007/s10649-026-10596-0": {
@@ -1650,106 +1294,9 @@
     "writer": "claude",
     "footer": "Paper: Helen Crompton, Diane Burke (2023). Artificial intelligence in higher education: the state of the field. International Journal of Educational Technology in Higher Education.\nRead it: https://doi.org/10.1186/s41239-023-00392-8 (open access)",
     "image_credit": "Photo: ictyphotos, CC BY 2.0, via Openverse (flickr).",
-    "image_candidates": [
-     {
-      "url": "https://live.staticflickr.com/3919/14560295451_2141dba54b.jpg",
-      "title": "Courtroom 1",
-      "author": "ictyphotos",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/125156892@N05/14560295451"
-     },
-     {
-      "url": "https://live.staticflickr.com/4376/37061956152_1b3b963d72_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/37061956152"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52486860085_1a4dfdd5f0_b.jpg",
-      "title": "221107-N-BD231-1111",
-      "author": "United States Naval Academy Photo Archive",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/49251707@N07/52486860085"
-     },
-     {
-      "url": "https://live.staticflickr.com/217/493670220_63837fcb96_b.jpg",
-      "title": "Linux weeks, books and magazines",
-      "author": "library_mistress",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/33262235@N00/493670220"
-     },
-     {
-      "url": "https://live.staticflickr.com/65535/52486395151_d76fa812bf_b.jpg",
-      "title": "221107-N-BD231-1136",
-      "author": "United States Naval Academy Photo Archive",
-      "license": "PDM",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/49251707@N07/52486395151"
-     },
-     {
-      "url": "https://live.staticflickr.com/4417/37090925611_01bda7b110_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/37090925611"
-     },
-     {
-      "url": "https://live.staticflickr.com/4333/37234218175_07c2d96b00_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/37234218175"
-     },
-     {
-      "url": "https://live.staticflickr.com/4401/36419372183_da3ce2ede5_b.jpg",
-      "title": "Paul Carrese & Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/36419372183"
-     },
-     {
-      "url": "https://live.staticflickr.com/1890/43679970155_3e48668eda_b.jpg",
-      "title": "Classroom - Credit to https://www.semtrio.com/",
-      "author": "Semtrio",
-      "license": "CC BY 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/163837264@N07/43679970155"
-     },
-     {
-      "url": "https://live.staticflickr.com/4427/36396602954_91e5e920fb_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/36396602954"
-     },
-     {
-      "url": "https://live.staticflickr.com/4359/36419411783_9a9402f9d3_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/36419411783"
-     },
-     {
-      "url": "https://live.staticflickr.com/4337/37043607466_1aea325e60_b.jpg",
-      "title": "Clint Bolick",
-      "author": "Gage Skidmore",
-      "license": "CC BY-SA 2.0",
-      "source": "Openverse (flickr)",
-      "source_url": "https://www.flickr.com/photos/22007612@N05/37043607466"
-     }
-    ],
     "updated": "2026-12-23T08:41:26+00:00",
-    "image_version": 1
+    "image_version": 1,
+    "rerender": "new_photo"
    }
   },
   "10.1186/s41239-019-0176-8": {

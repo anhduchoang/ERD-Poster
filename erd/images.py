@@ -107,6 +107,7 @@ def commons_search(query: str, allowed: list[str], limit: int = 20) -> list[dict
             "url": info.get("thumburl") or info.get("url"), "title": page.get("title", "").replace("File:", ""),
             "author": artist[:80], "license": meta.get("LicenseShortName", {}).get("value", lic),
             "source": "Wikimedia Commons", "source_url": info.get("descriptionurl"),
+            "text": f"{page.get('title', '')} {desc} {cats}"[:600],
         })
     return out
 
@@ -128,6 +129,7 @@ def openverse_search(query: str, allowed: list[str], limit: int = 20) -> list[di
             "url": it.get("url"), "title": it.get("title") or "", "author": (it.get("creator") or "Unknown")[:80],
             "license": f"CC {lic.upper()} {it.get('license_version') or ''}".strip() if lic not in ("cc0", "pdm") else lic.upper(),
             "source": f"Openverse ({it.get('source')})", "source_url": it.get("foreign_landing_url"),
+            "text": f"{it.get('title') or ''} {tags}"[:600],
         })
     return out
 
@@ -138,6 +140,37 @@ def photo_query(p: dict, settings: dict) -> str:
         if key in hay:
             return q
     return settings["images"]["default_photo_query"]
+
+
+# A photo must match the search words AND show something about education, and must not be
+# about one of the off-topic subjects below (ships, courts, protests and the like).
+EDU_WORDS = ["classroom", "class", "school", "schoolhouse", "student", "pupil", "teacher", "teaching", "lesson",
+             "lecture", "university", "college", "campus", "library", "book", "reading", "learning", "education",
+             "kindergarten", "preschool", "nursery", "blackboard", "chalkboard", "whiteboard", "homework", "study",
+             "studying", "exam", "desk", "notebook", "pencil", "mathematics", "math", "maths", "science lab",
+             "laboratory", "seminar", "tutor", "children", "child", "kids", "graduation", "laptop", "computer lab"]
+OFF_TOPIC = ["courtroom", "court", "protest", "demonstration", "rally", "military", "army", "navy", "warship",
+             "ship", "boat", "war", "soldier", "police", "prison", "jail", "weapon", "gun", "racism", "election",
+             "campaign", "politic", "funeral", "cemetery", "accident", "fire", "flood", "church service", "nude",
+             "beer", "bar", "casino", "parliament", "graffiti", "sign", "poster", "banner", "map", "chart of",
+             "diagram", "logo", "screenshot", "document", "letter", "stamp", "coin"]
+_STOP = {"and", "the", "of", "in", "a", "for", "with", "on", "at"}
+
+
+def _has(text: str, word: str) -> bool:
+    return re.search(r"\b" + re.escape(word) + r"(s|es)?\b", text) is not None
+
+
+def relevant(c: dict, query: str) -> bool:
+    """Strict check on a photo's own title, tags, description and categories."""
+    text = " ".join(str(c.get(k) or "") for k in ("title", "text")).lower().replace("_", " ")
+    text = re.sub(r"\.(jpe?g|png|gif|tiff?|webp)\b", " ", text)
+    words = [w for w in re.findall(r"[a-z]+", query.lower()) if w not in _STOP]
+    if words and not any(_has(text, w) for w in words):
+        return False
+    if not any(_has(text, w) for w in EDU_WORDS):
+        return False
+    return not any(_has(text, w) for w in OFF_TOPIC)
 
 
 EXTRA_QUERIES = ["classroom", "students learning", "teacher teaching", "school", "students studying",
@@ -185,8 +218,9 @@ def find_photos(p: dict, settings: dict, more: bool = False) -> list[dict]:
                 continue
             for c in got:
                 k = photo_key(c)
-                if k & seen:
+                if k & seen or not relevant(c, query):
                     continue
+                c["query"] = query
                 seen |= k
                 found.append(c)
         if more and len(found) >= 60:
@@ -347,6 +381,8 @@ def build_image(p: dict, post: dict, settings: dict, *, photo_index: int | None 
                 c = cands[i]
                 if photo_key(c) & avoid:
                     continue  # another post already uses this photo
+                if not relevant(c, c.get("query") or photo_query(p, settings)):
+                    continue  # off topic (checked again for candidates found before the strict search)
                 pic = fetch_image(c["url"])
                 if pic is None:
                     continue
