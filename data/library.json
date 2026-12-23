@@ -59,8 +59,8 @@
     "writer": "claude",
     "footer": "Paper: Johanna Kainulainen, Mirja Tarnanen, Emma Kostiainen et al. (2026). Exploring Student Teachers’ Capacity for Developing Their Self-Assessment Literacy. Teaching and Teacher Education.\nRead it: https://doi.org/10.1016/j.tate.2026.105951 (open access)",
     "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:21:48+00:00",
-    "image_version": 4,
+    "updated": "2026-12-23T09:28:37+00:00",
+    "image_version": 5,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg/1920px-A_public_high_school_math_teacher_in_a_classroom_in_the_United_States_11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -329,8 +329,7 @@
       "query": "teacher classroom"
      }
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1186/s40594-026-00670-7": {
@@ -392,8 +391,8 @@
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
     "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:21:49+00:00",
-    "image_version": 7,
+    "updated": "2026-12-23T09:28:37+00:00",
+    "image_version": 8,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_Hayesville_High_School_classroom_in_Clay_County,_N.C.,_in_2004.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/A_Hayesville_High_School_classroom_in_Clay_County%2C_N.C.%2C_in_2004.jpg/1920px-A_Hayesville_High_School_classroom_in_Clay_County%2C_N.C.%2C_in_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -1092,8 +1091,7 @@
       "query": "university students"
      }
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1007/s11858-026-01879-0": {
@@ -1153,8 +1151,8 @@
     "writer": "claude",
     "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
     "image_credit": "Photo: Johnston, Frances Benjamin, 1864-1952, photographer, Public domain, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:21:49+00:00",
-    "image_version": 5,
+    "updated": "2026-12-23T09:28:38+00:00",
+    "image_version": 6,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
      "https://upload.wikimedia.org/wikipedia/commons/f/f3/Washington%2C_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
@@ -1373,8 +1371,7 @@
       "query": "mathematics classroom"
      }
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1007/s11858-026-01876-3": {
@@ -1534,16 +1531,15 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T09:21:49+00:00",
-    "image_version": 3,
+    "updated": "2026-12-23T09:28:38+00:00",
+    "image_version": 4,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Barchart_math_classroom_001.jpg",
      "https://upload.wikimedia.org/wikipedia/commons/8/87/Barchart_math_classroom_001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "series:barchart math classroom",
      "title:barchart math classroom 001"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1016/j.tate.2026.105960": {
@@ -1703,16 +1699,15 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T09:21:50+00:00",
-    "image_version": 4,
+    "updated": "2026-12-23T09:28:38+00:00",
+    "image_version": 5,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg/1920px-Classroom_in_Nesin_Matematik_K%C3%B6y%C3%BC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:classroom in nesin matematik k y",
      "title:classroom in nesin matematik k y"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1111/bjet.70105": {
@@ -1871,16 +1866,15 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T09:21:50+00:00",
-    "image_version": 4,
+    "updated": "2026-12-23T09:28:39+00:00",
+    "image_version": 5,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Classroom_blackboard_at_Cornell_University,_Ithaca,_NY_25.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg/1920px-Classroom_blackboard_at_Cornell_University%2C_Ithaca%2C_NY_25.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:classroom blackboard at cornell university ithaca ny",
      "title:classroom blackboard at cornell university ithaca ny 25"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1038/s41539-026-00478-8": {
@@ -1939,8 +1933,8 @@
     "writer": "claude",
     "footer": "Paper: HuanHuan Yin, Kaidan Deng, Xiaoqing Gu (2026). Mapping generative AI-augmented embodied learning in education: A systematic review of 39 empirical studies. npj Science of Learning.\nRead it: https://doi.org/10.1038/s41539-026-00478-8 (open access)",
     "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:21:50+00:00",
-    "image_version": 4,
+    "updated": "2026-12-23T09:28:39+00:00",
+    "image_version": 5,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_high_school_classroom_in_North_Carolina_04.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/A_high_school_classroom_in_North_Carolina_04.jpg/1920px-A_high_school_classroom_in_North_Carolina_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -2639,8 +2633,7 @@
       "query": "teacher teaching"
      }
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1007/s10649-026-10596-0": {
@@ -2967,16 +2960,15 @@
       "source_url": "https://commons.wikimedia.org/wiki/File:Watts_Hall,_North_Carolina_School_of_Science_and_Mathematics,_Watts-Hillandale,_Durham,_NC_(48955023671).jpg"
      }
     ],
-    "updated": "2026-12-23T09:21:51+00:00",
-    "image_version": 6,
+    "updated": "2026-12-23T09:28:39+00:00",
+    "image_version": 7,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:North_Florida_Community_College_Mathematics_Classrooms.JPG",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/North_Florida_Community_College_Mathematics_Classrooms.JPG/1920px-North_Florida_Community_College_Mathematics_Classrooms.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:north florida community college mathematics classrooms",
      "title:north florida community college mathematics classrooms"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1007/s11858-026-01878-1": {
@@ -3843,16 +3835,15 @@
       "query": "library books"
      }
     ],
-    "updated": "2026-12-23T09:21:51+00:00",
-    "image_version": 6,
+    "updated": "2026-12-23T09:28:39+00:00",
+    "image_version": 7,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/1920px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
      "series:a public high school teacher in a classroom in the united states",
      "title:a public high school teacher in a classroom in the united states 08"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1186/s41239-023-00392-8": {
@@ -3912,8 +3903,8 @@
     "writer": "claude",
     "footer": "Paper: Helen Crompton, Diane Burke (2023). Artificial intelligence in higher education: the state of the field. International Journal of Educational Technology in Higher Education.\nRead it: https://doi.org/10.1186/s41239-023-00392-8 (open access)",
     "image_credit": "Photo: Yu Chu Chin, CC BY-SA 4.0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:21:51+00:00",
-    "image_version": 4,
+    "updated": "2026-12-23T09:28:40+00:00",
+    "image_version": 5,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_(DSCF7122).jpg",
      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg/1920px-2026_Joseph_Fisher_Public_Lecture_at_Adelaide_University_%28DSCF7122%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
@@ -4092,8 +4083,7 @@
       "query": "university lecture"
      }
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   },
   "10.1186/s41239-019-0176-8": {
@@ -4254,16 +4244,15 @@
       "source_url": "https://www.flickr.com/photos/125156892@N05/14560295451"
      }
     ],
-    "updated": "2026-12-23T09:21:51+00:00",
-    "image_version": 3,
+    "updated": "2026-12-23T09:28:40+00:00",
+    "image_version": 4,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Anatomy_Lecture_Theatre,_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg",
      "https://upload.wikimedia.org/wikipedia/commons/f/f6/Anatomy_Lecture_Theatre%2C_Edinburgh_University_-_geograph.org.uk_-_1518594.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
      "series:anatomy lecture theatre edinburgh university geograph org uk",
      "title:anatomy lecture theatre edinburgh university geograph org uk 1518594"
     ],
-    "image_is_art": false,
-    "rerender": "image"
+    "image_is_art": false
    }
   }
  },
@@ -4504,7 +4493,51 @@
   {
    "at": "2026-12-23T09:21:51+00:00",
    "msg": "Updated (image): 10.1186/s41239-019-0176-8"
+  },
+  {
+   "at": "2026-12-23T09:28:37+00:00",
+   "msg": "Updated (image): 10.1016/j.tate.2026.105951"
+  },
+  {
+   "at": "2026-12-23T09:28:37+00:00",
+   "msg": "Updated (image): 10.1186/s40594-026-00670-7"
+  },
+  {
+   "at": "2026-12-23T09:28:38+00:00",
+   "msg": "Updated (image): 10.1007/s11858-026-01879-0"
+  },
+  {
+   "at": "2026-12-23T09:28:38+00:00",
+   "msg": "Updated (image): 10.1007/s11858-026-01876-3"
+  },
+  {
+   "at": "2026-12-23T09:28:38+00:00",
+   "msg": "Updated (image): 10.1016/j.tate.2026.105960"
+  },
+  {
+   "at": "2026-12-23T09:28:39+00:00",
+   "msg": "Updated (image): 10.1111/bjet.70105"
+  },
+  {
+   "at": "2026-12-23T09:28:39+00:00",
+   "msg": "Updated (image): 10.1038/s41539-026-00478-8"
+  },
+  {
+   "at": "2026-12-23T09:28:39+00:00",
+   "msg": "Updated (image): 10.1007/s11858-026-01883-4"
+  },
+  {
+   "at": "2026-12-23T09:28:39+00:00",
+   "msg": "Updated (image): 10.1007/s11858-026-01878-1"
+  },
+  {
+   "at": "2026-12-23T09:28:40+00:00",
+   "msg": "Updated (image): 10.1186/s41239-023-00392-8"
+  },
+  {
+   "at": "2026-12-23T09:28:40+00:00",
+   "msg": "Updated (image): 10.1186/s41239-019-0176-8"
   }
  ],
- "updated": "2026-12-23T09:21:51+00:00"
+ "updated": "2026-12-23T09:28:40+00:00"
 }
