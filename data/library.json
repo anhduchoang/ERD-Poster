@@ -1131,7 +1131,7 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "drafted",
+   "status": "posted",
    "week": "2026-W52",
    "proposed_date": "2026-12-24T20:00:00+07:00",
    "post": {
@@ -1152,7 +1152,7 @@
     "writer": "claude",
     "footer": "Paper: Arne Jakobsen, Mercy Kazima (2026). Lesson study for teacher professional development in hybrid environments: lessons from a North–South mathematics education collaboration in Malawi. ZDM.\nRead it: https://doi.org/10.1007/s11858-026-01879-0 (open access)",
     "image_credit": "Photo: Johnston, Frances Benjamin, 1864-1952, photographer, Public domain, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:28:38+00:00",
+    "updated": "2026-12-26T00:08:38+00:00",
     "image_version": 6,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:Washington,_D.C._public_school_classroom_scenes_-_%22mathematical_geography%22_LCCN2001703707.jpg",
@@ -1373,7 +1373,8 @@
      }
     ],
     "image_is_art": false
-   }
+   },
+   "posted_at": "2026-12-26T00:08:38+00:00"
   },
   "10.1007/s11858-026-01876-3": {
    "doi": "10.1007/s11858-026-01876-3",
@@ -4540,5 +4541,5 @@
    "msg": "Updated (image): 10.1186/s41239-019-0176-8"
   }
  ],
- "updated": "2026-12-23T14:27:13+00:00"
+ "updated": "2026-12-26T00:08:38+00:00"
 }
