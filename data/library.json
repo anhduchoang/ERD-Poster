@@ -371,7 +371,7 @@
    "source": "scan",
    "added": "2026-12-23T06:53:26+00:00",
    "score": 4.7,
-   "status": "drafted",
+   "status": "posted",
    "week": "2026-W52",
    "proposed_date": "2026-12-25T20:00:00+07:00",
    "post": {
@@ -392,7 +392,7 @@
     "writer": "claude",
     "footer": "Paper: Teruni de Silva Lamberg, Travis Olson, Rebecca Boncoddo et al. (2026). A design-based model for integrated STEM teacher professional development. International Journal of STEM Education.\nRead it: https://doi.org/10.1186/s40594-026-00670-7 (open access)",
     "image_credit": "Photo: Harrison Keely, CC BY 4.0, via Wikimedia Commons.",
-    "updated": "2026-12-23T09:28:37+00:00",
+    "updated": "2026-12-28T06:40:13+00:00",
     "image_version": 8,
     "image_keys": [
      "https://commons.wikimedia.org/wiki/File:A_Hayesville_High_School_classroom_in_Clay_County,_N.C.,_in_2004.jpg",
@@ -1093,7 +1093,8 @@
      }
     ],
     "image_is_art": false
-   }
+   },
+   "posted_at": "2026-12-28T06:40:13+00:00"
   },
   "10.1007/s11858-026-01879-0": {
    "doi": "10.1007/s11858-026-01879-0",
@@ -4541,5 +4542,5 @@
    "msg": "Updated (image): 10.1186/s41239-019-0176-8"
   }
  ],
- "updated": "2026-12-26T00:08:38+00:00"
+ "updated": "2026-12-28T06:40:13+00:00"
 }
