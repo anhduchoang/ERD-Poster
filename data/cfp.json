@@ -461,7 +461,104 @@
      "status": 403
     }
    ]
+  },
+  {
+   "at": "2027-01-01T07:59:33+00:00",
+   "ok": [
+    {
+     "journal": "Educational Psychologist",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Educational+Psychologist%22",
+     "calls": 0
+    },
+    {
+     "journal": "Journal of the Learning Sciences",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Journal+of+the+Learning+Sciences%22",
+     "calls": 0
+    },
+    {
+     "journal": "Learning, Media and Technology",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Learning%2C+Media+and+Technology%22",
+     "calls": 0
+    },
+    {
+     "journal": "Mathematical Thinking and Learning",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Mathematical+Thinking+and+Learning%22",
+     "calls": 0
+    },
+    {
+     "journal": "Studies in Higher Education",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Studies+in+Higher+Education%22",
+     "calls": 0
+    },
+    {
+     "journal": "Teaching in Higher Education",
+     "url": "https://callforpapers.taylorandfrancis.com/?s=%22Teaching+in+Higher+Education%22",
+     "calls": 0
+    }
+   ],
+   "failed": [
+    {
+     "journal": "Computers & Education",
+     "url": "https://www.sciencedirect.com/journal/computers-and-education/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Educational Research Review",
+     "url": "https://www.sciencedirect.com/journal/educational-research-review/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Learning and Instruction",
+     "url": "https://www.sciencedirect.com/journal/learning-and-instruction/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Contemporary Educational Psychology",
+     "url": "https://www.sciencedirect.com/journal/contemporary-educational-psychology/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Teaching and Teacher Education",
+     "url": "https://www.sciencedirect.com/journal/teaching-and-teacher-education/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "The Internet and Higher Education",
+     "url": "https://www.sciencedirect.com/journal/the-internet-and-higher-education/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Early Childhood Research Quarterly",
+     "url": "https://www.sciencedirect.com/journal/early-childhood-research-quarterly/about/call-for-papers",
+     "status": 403
+    },
+    {
+     "journal": "Educational Psychology Review",
+     "url": "https://link.springer.com/journal/10648/updates",
+     "status": 404
+    },
+    {
+     "journal": "Educational Studies in Mathematics",
+     "url": "https://link.springer.com/journal/10649/updates",
+     "status": 404
+    },
+    {
+     "journal": "ZDM Mathematics Education",
+     "url": "https://link.springer.com/journal/11858/updates",
+     "status": 404
+    },
+    {
+     "journal": "International Journal of Educational Technology in Higher Education",
+     "url": "https://link.springer.com/journal/41239/updates",
+     "status": 404
+    },
+    {
+     "journal": "International Journal of STEM Education",
+     "url": "https://link.springer.com/journal/40594/updates",
+     "status": 404
+    }
+   ]
   }
  ],
- "updated": "2026-12-23T07:00:37+00:00"
+ "updated": "2027-01-01T07:59:45+00:00"
 }
